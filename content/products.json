@@ -19224,5 +19224,31 @@
     "material": "lemn",
     "min_quantity": 1,
     "mpn": ""
+  },
+  {
+    "id": "odorizant-dulap-bradut-spiced-winter-punch",
+    "title": "Odorizant de dulap din ceară de soia brăduț Merry – Spiced Winter Punch",
+    "price": 30,
+    "category": "odorizante de dulap",
+    "product_type": "odorizante de dulap",
+    "desc": "Odorizant de dulap din ceară de soia, în formă de brăduț, cu inscripția „merry”, decupaj în formă de steluță și orificiu metalic auriu pentru agățare. Aroma Spiced Winter Punch completează decorul de iarnă și este potrivită pentru parfumarea dulapului, dressingului sau sertarelor. Caracteristici: Material: ceară de soia | Formă: brăduț | Parfum prezentat: Spiced Winter Punch | Dimensiuni: 9 × 8,2 × 1 cm (lungime × lățime × înălțime/grosime) | Greutate: 34 g | Preț: 30 lei/bucată | Conținut: 1 odorizant. Mod de utilizare: agață odorizantul în dulap sau așază-l într-un sertar, evitând contactul direct cu hainele și alte textile. Păstrează-l într-un loc răcoros și uscat, ferit de lumina directă a soarelui și de surse de căldură. Nu utiliza în mașină. Produs necomestibil. Păstrează departe de copii și animale. Fiind realizat manual, aspectul și poziționarea elementelor botanice pot varia ușor. Accesoriile din fundalul fotografiei nu sunt incluse.",
+    "images": [
+      "/images/odorizante/odorizant-bradut-spiced-winter-punch.jpg"
+    ],
+    "tags": [
+      "odorizant dulap",
+      "odorizant de dulap",
+      "ceara de soia",
+      "bradut",
+      "spiced winter punch",
+      "craciun",
+      "cadou parfumat",
+      "odorizante"
+    ],
+    "slug": "odorizant-de-dulap-din-ceara-de-soia-bradut-merry-spiced-winter-punch-odorizan",
+    "google_product_category": "Home & Garden > Household Supplies > Household Cleaning Supplies > Air Fresheners",
+    "material": "ceară de soia",
+    "min_quantity": 1,
+    "mpn": ""
   }
 ]
