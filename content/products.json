@@ -27,6 +27,34 @@
     "slug": "glob-din-lemn-personalizat-cu-fotografie-de-cuplu-melodia-noastra-glob-lem"
   },
   {
+    "id": "glob-lemn-ren-felinar-cadouri-nume",
+    "title": "Glob din lemn personalizat cu nume – Ren cu felinar și cadouri",
+    "price": 25,
+    "category": "craciun",
+    "product_type": "craciun",
+    "desc": "Glob decorativ rotund din lemn, personalizat cu numele dorit. Model de iarnă cu ren zâmbitor cu fular, felinar cu fundiță, brăduți, cadouri, fulgi de zăpadă și steluțe. Detaliile gravate și decorul din lemn în straturi completează un cadou pentru bradul de Crăciun. Personalizarea cu nume este inclusă în prețul de 25 lei/bucată. Scrie numele exact cum dorești să apară. Numele „Ana” din fotografie este un exemplu de prezentare. Pentru nume diferite, adaugă fiecare glob separat în coș. Conținut: 1 glob personalizat cu sistem de agățare. Accesoriile din fundalul fotografiei nu sunt incluse.",
+    "images": [
+      "/images/craciun/glob-ren-felinar-cadouri-nume.jpg"
+    ],
+    "tags": [
+      "craciun",
+      "globuri din lemn",
+      "glob lemn",
+      "ren",
+      "felinar",
+      "cadouri",
+      "nume",
+      "personalizat"
+    ],
+    "google_product_category": "Home & Garden > Decor > Seasonal & Holiday Decorations > Christmas Tree Ornaments",
+    "material": "lemn",
+    "min_quantity": 1,
+    "mpn": "",
+    "personalization_required": true,
+    "personalization_label": "Nume",
+    "slug": "glob-din-lemn-personalizat-cu-nume-ren-cu-felinar-si-cadouri-glob-lem"
+  },
+  {
     "id": "invitatie-nunta-personalizata-arcuita-flori-001",
     "title": "Invitație de Nuntă Personalizată Arcuită cu Flori – Model Floral Elegant",
     "price": 7.5,
