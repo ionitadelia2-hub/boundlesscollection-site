@@ -609,9 +609,9 @@ function pageTemplate(prod) {
   <form id="photoOrnamentOptions" style="text-align:left;margin:20px 0">
     <label for="photoOrnamentFile" style="display:block;font-weight:600;margin-bottom:8px">Încarcă fotografia pentru glob *</label>
     <input id="photoOrnamentFile" type="file" accept="image/jpeg,image/png,image/webp" required style="max-width:100%">
-    <p>Alege o fotografie clară, bine luminată, cu subiectul complet vizibil. JPG, PNG sau WebP, maximum 8 MB. Gravarea fotografiei este inclusă în preț.</p>
+    <p>Alege o fotografie clară, bine luminată, cu subiectul complet vizibil. JPG, PNG sau WebP, maximum 8 MB. ${prod.id === 'glob-lemn-fotografie-melodia-noastra' ? 'Personalizarea cu fotografia este inclusă în preț.' : 'Gravarea fotografiei este inclusă în preț.'}</p>
     <p id="photoOrnamentStatus" role="status" aria-live="polite">Încarcă fotografia înainte să adaugi globul în coș.</p>
-    <img id="photoOrnamentPreview" alt="Fotografia aleasă pentru gravarea globului" hidden style="max-width:180px;max-height:180px;object-fit:contain">
+    <img id="photoOrnamentPreview" alt="Fotografia aleasă pentru personalizarea globului" hidden style="max-width:180px;max-height:180px;object-fit:contain">
     <small>Pentru altă fotografie, încarc-o și adaugă globul separat în coș. Poți verifica sau înlocui fotografia și la finalizarea comenzii.</small>
   </form>` : ""}
   ${prod.id.startsWith("caricatura-personalizata-") ? `
@@ -1193,7 +1193,7 @@ function main() {
       ...(id === "glob-lemn-primul-craciun-casatoriti" ? { personalization_required: true, personalization_label: "Text familie" } : {}),
       ...(id === "glob-lemn-primul-craciun-casa-noua" ? { personalization_required: true, personalization_label: "Text familie" } : {}),
       ...(id === "glob-lemn-familie-turta-dulce" ? { personalization_required: true, personalization_label: "Text familie" } : {}),
-      ...(["glob-lemn-fotografie-gravata", "glob-lemn-fotografie-animalut"].includes(id) ? { photo_required: true } : {}),
+      ...(["glob-lemn-fotografie-gravata", "glob-lemn-fotografie-animalut", "glob-lemn-fotografie-melodia-noastra"].includes(id) ? { photo_required: true } : {}),
       ...(id === "sticker-nume-personalizat-20cm" ? { personalization_required: true } : {}),
       mpn: r.mpn || ""
     };

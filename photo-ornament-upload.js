@@ -1,6 +1,6 @@
 (function () {
   'use strict';
-  const PRODUCTS = new Set(['glob-lemn-fotografie-gravata', 'glob-lemn-fotografie-animalut']);
+  const PRODUCTS = new Set(['glob-lemn-fotografie-gravata', 'glob-lemn-fotografie-animalut', 'glob-lemn-fotografie-melodia-noastra']);
   const TYPES = ['image/jpeg', 'image/png', 'image/webp'];
   function database() {
     return new Promise((resolve, reject) => {

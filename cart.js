@@ -50,7 +50,7 @@ function initAddToCartButtons() {
         const scentLabel = scent ? scentSelect.selectedOptions[0].textContent : "";
         const id = btn.getAttribute("data-id");
         const photoUploadKey = btn.getAttribute("data-photo-upload-key") || "";
-        if (["glob-lemn-fotografie-gravata", "glob-lemn-fotografie-animalut"].includes(id) && !photoUploadKey) {
+        if (["glob-lemn-fotografie-gravata", "glob-lemn-fotografie-animalut", "glob-lemn-fotografie-melodia-noastra"].includes(id) && !photoUploadKey) {
             window.alert("Încarcă fotografia pentru glob înainte de adăugarea în coș.");
             return;
         }
