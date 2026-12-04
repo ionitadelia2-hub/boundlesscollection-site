@@ -1,5 +1,30 @@
 [
   {
+    "id": "glob-lemn-vi-apus-tropical",
+    "title": "Glob de Crăciun din lemn VI cu apus tropical și căciulă de Moș",
+    "price": 12.99,
+    "category": "craciun",
+    "product_type": "craciun",
+    "desc": "Ornament de brad din lemn, în forma cifrei romane VI, decorat cu palmieri, un apus în nuanțe de roz și portocaliu și o căciulă roșie de Moș Crăciun. Are orificiu pentru agățare și aduce o notă de culoare în brad. Pachetul conține un ornament.",
+    "images": [
+      "/images/craciun/glob-lemn-vi-apus-tropical.jpg"
+    ],
+    "tags": [
+      "craciun",
+      "globuri din lemn",
+      "glob lemn",
+      "ornament brad",
+      "apus tropical",
+      "palmieri",
+      "caciula mos craciun"
+    ],
+    "slug": "glob-de-craciun-din-lemn-vi-cu-apus-tropical-si-caciula-de-mos-glob-lem",
+    "google_product_category": "Home & Garden > Decor > Seasonal & Holiday Decorations > Christmas Tree Ornaments",
+    "material": "",
+    "min_quantity": 1,
+    "mpn": ""
+  },
+  {
     "id": "discuri-bebe-girafa-cutie-personalizata",
     "title": "Set 12 plăcuțe lunare din lemn pentru bebeluși, Girafă, cu cutie",
     "price": 124.99,
