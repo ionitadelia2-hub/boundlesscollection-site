@@ -1,5 +1,31 @@
 [
   {
+    "id": "discuri-bebe-girafa-cutie-personalizata",
+    "title": "Set discuri din lemn pentru luni bebe – Girafă și cutie personalizată",
+    "price": 124.99,
+    "category": "articole petreceri copii",
+    "product_type": "articole petreceri copii",
+    "desc": "Păstrează în fotografii fiecare lună din primul an al bebelușului, cu discuri din lemn gravate în limba română. Fiecare disc are o girafă și un contur cu frunzulițe, iar setul vine într-o cutie din lemn cu girafă și numele copilului gravat pe capac. Este un cadou pentru nou-născut, baby shower sau botez. După plasarea comenzii, te contactăm pentru a confirma numele de gravat. Numele „Jules” din fotografii este un exemplu de personalizare. Setul include discurile și cutia personalizată. Accesoriile de decor din fotografii nu sunt incluse.",
+    "images": [
+      "/images/produse-copii/discuri-bebe-girafa-cutie-personalizata.jpg",
+      "/images/produse-copii/discuri-bebe-girafa-detaliu.jpg"
+    ],
+    "tags": [
+      "discuri luni bebe",
+      "discuri lemn bebelus",
+      "primul an bebe",
+      "girafa",
+      "cutie personalizata",
+      "cadou nou-nascut",
+      "articole petreceri copii"
+    ],
+    "slug": "set-discuri-din-lemn-pentru-luni-bebe-girafa-si-cutie-personalizata-discuri",
+    "google_product_category": "Baby & Toddler",
+    "material": "",
+    "min_quantity": 1,
+    "mpn": ""
+  },
+  {
     "id": "glob-lemn-fotografie-melodia-noastra",
     "title": "Glob din lemn personalizat cu fotografie de cuplu – Melodia noastră",
     "price": 49.99,
