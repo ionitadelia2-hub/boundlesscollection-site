@@ -1,5 +1,5 @@
 {
-    "functions": {
+  "functions": {
     "api/send-order.js": {
       "includeFiles": "content/products.json"
     }
@@ -7,10 +7,25 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "rewrites": [
-    { "source": "/produs",      "destination": "/produs.html" },
-    { "source": "/produs/(.*)", "destination": "/produs.html" }
+    {
+      "source": "/produs",
+      "destination": "/produs.html"
+    },
+    {
+      "source": "/produs/(.*)",
+      "destination": "/produs.html"
+    }
   ],
   "redirects": [
-    { "source": "/index", "destination": "/", "permanent": true }
+    {
+      "source": "/index",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/p/set-discuri-din-lemn-pentru-luni-bebe-girafa-si-cutie-personalizata-discuri-",
+      "destination": "/p/set-12-placute-lunare-din-lemn-pentru-bebelusi-girafa-cu-cutie-discuri-",
+      "permanent": true
+    }
   ]
 }

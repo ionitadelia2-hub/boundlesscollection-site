@@ -179,6 +179,7 @@ const CATEGORY_MAP = {
   "tricouri scolare": { name: "Colecția școlară", url: "/tricouri-scolare.html" },
   "tricouri scolare profesori": { name: "Pentru Profesori / Învățători", url: "/tricouri-scolare-profesori.html" },
   "tricouri scolare elevi": { name: "Pentru Elevi / Absolvenți", url: "/tricouri-scolare-elevi.html" },
+  "placute lunare bebelusi": { name: "Primul an al bebelușului", url: "/placute-lunare-bebelusi" },
   "articole petreceri copii": { name: "Petreceri Copii 🎈", url: "/articole-petreceri-copii.html" },
   "stickere oglinda": { name: "Stickere oglindă", url: "/stickere-oglinda.html" },
   "stickere nume": { name: "Stickere cu nume", url: "/stickere-nume.html" },
@@ -265,6 +266,11 @@ const PRODUCTS_DROPDOWN_HTML = `
     <a role="menuitem" href="/tablouri-luminoase.html">Tablouri luminoase</a>
     <a role="menuitem" href="/tablouri-parfumate.html">Tablouri parfumate</a>
     <a role="menuitem" href="/pahare-nunta-personalizate.html">Pahare nuntă personalizate</a>
+  </li>
+
+  <li class="menu-group" role="none">
+    <div class="menu-title">Cadouri pentru bebeluși</div>
+    <a role="menuitem" href="/placute-lunare-bebelusi">Primul an al bebelușului</a>
   </li>
 
   <li class="menu-group" role="none">
@@ -1327,6 +1333,7 @@ const staticPagesForSitemap = [
   "/caricatura-cuplu.html",
   "/lumanari-decorative.html",
   "/articole-petreceri-copii.html",
+  "/placute-lunare-bebelusi",
   "/tablouri-luminoase.html",
   "/tablouri-parfumate.html",
 
@@ -1341,7 +1348,7 @@ const staticPagesForSitemap = [
 const existingStaticPages = staticPagesForSitemap.filter((url) => {
   if (url === "/") return true;
 
-  const filename = url.replace(/^\//, "");
+  const filename = url.replace(/^\//, "") + (url === "/placute-lunare-bebelusi" ? ".html" : "");
   const fullPath = path.join(OUT, filename);
 
   return fs.existsSync(fullPath);
