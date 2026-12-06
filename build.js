@@ -10,6 +10,7 @@ const { expandEnvelopeVariants } = require("./envelope-paper-options.js");
 const { CANDY_BOX_SIZES, CANDY_BOX_PERSONALIZATION_PRICE, expandCandyBoxVariants } = require("./candy-box-variants.js");
 const { WOODEN_ORNAMENT_ID, ORNAMENT_LETTERS, expandWoodenOrnamentVariants } = require("./wooden-ornament-variants.js");
 const { WOODEN_TREE_ID, expandWoodenTreePacks } = require("./wooden-tree-packs.js");
+const { WAX_TREE_ID, expandWaxTreeColors } = require("./wax-tree-colors.js");
 const christmasSeo = require("./content/christmas-seo.json");
 const { FAMILY_STOCKING_ID, expandFamilyStockingVariants } = require("./family-stocking-variants.js");
 
@@ -387,7 +388,7 @@ function pageTemplate(prod) {
   const priceStr = Number(prod.price || 0).toFixed(2);
   const price = priceStr + " RON";
 
-  const relImgs = (prod.images || []);
+  const relImgs = prod.id === WAX_TREE_ID ? (prod.images || []).slice(0, 1) : (prod.images || []);
   const imagesAbsForMeta = (prod.images || []).map(toAbs);
   const ogImg = imagesAbsForMeta[0] || `${ORIGIN}/content/preview.jpg`;
   const firstImg = relImgs[0] || "/content/preview.jpg";
@@ -611,6 +612,14 @@ function pageTemplate(prod) {
   : ""
 }
 
+  ${prod.id === WAX_TREE_ID ? `
+  <form id="waxTreeColors" data-variants="${esc(JSON.stringify(expandWaxTreeColors(prod)))}" style="text-align:left;margin:20px 0">
+    <label for="waxTreeColor" style="display:block;font-weight:600;margin-bottom:8px">Culoare brăduț</label>
+    <select id="waxTreeColor" style="width:100%;padding:12px;border:1px solid #cdbdc2;border-radius:8px;background:#fff">
+      <option value="verde">Verde</option>
+      <option value="alb">Alb</option>
+    </select>
+  </form>` : ""}
   ${prod.photo_required ? `
   <form id="photoOrnamentOptions" style="text-align:left;margin:20px 0">
     <label for="photoOrnamentFile" style="display:block;font-weight:600;margin-bottom:8px">Încarcă fotografia pentru glob *</label>
@@ -786,6 +795,7 @@ ${prod.id === WOODEN_TREE_ID ? '<input type="hidden" id="productQuantity" value=
             ${prod.id === "sticker-nume-personalizat-20cm" ? 'data-options-form="stickerNameOptions"' : ''}
             ${prod.photo_required ? 'data-options-form="photoOrnamentOptions" disabled' : ''}
             ${isFreshener(prod) ? 'data-options-form="freshenerOptions"' : ''}
+            ${prod.id === WAX_TREE_ID ? 'data-options-form="waxTreeColors"' : ''}
             data-id="${esc(prod.id)}"
             data-title="${esc(prod.title)}"
             data-price="${priceStr}"
@@ -817,6 +827,7 @@ ${prod.id === WOODEN_TREE_ID ? '<input type="hidden" id="productQuantity" value=
   </div></footer>
 
   <script src="/cart.js" defer></script>
+  ${prod.id === WAX_TREE_ID ? '<script src="/wax-tree-color-options.js" defer></script>' : ''}
   ${prod.id === FAMILY_STOCKING_ID ? '<script src="/family-stocking-options.js" defer></script>' : ''}
   ${prod.id === "glob-lemn-mickey-initiala-nume" ? '<script src="/mickey-ornament-options.js" defer></script>' : ''}
   ${prod.photo_required ? '<script src="/photo-ornament-upload.js" defer></script>' : ''}
