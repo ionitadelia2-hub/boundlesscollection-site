@@ -1,5 +1,31 @@
 [
   {
+    "id": "vedere-craciun-wax-melt-fetita-turta-dulce",
+    "title": "Vedere de Crăciun cu wax melt fetiță de turtă dulce – Gingerbread Caramel Mousse",
+    "price": 14.99,
+    "category": "craciun",
+    "product_type": "craciun",
+    "desc": "Vedere de Crăciun cu mesajul „Un Crăciun dulce” și o figurină wax melt din ceară de soia în formă de fetiță de turtă dulce, cu aroma Gingerbread Caramel Mousse. Ilustrația cu căsuță de turtă dulce și urarea „Să-ți fie sărbătorile dulci, cu îmbrățișări și zâmbete cât cuprinde!” completează un mic dar de sărbători. Caracteristici: Dimensiuni vedere: 15 × 11,3 cm (lungime × lățime) | Dimensiuni wax melt: 6 × 5 × 1 cm (lungime × lățime × grosime) | Greutate wax melt: 10 g | Material wax melt: ceară de soia | Aromă: Gingerbread Caramel Mousse | Ambalaj: pungă transparentă | Conținut: 1 vedere și 1 wax melt fetiță de turtă dulce. Produs necomestibil. Accesoriile din fundalul fotografiei sunt elemente de decor.",
+    "images": [
+      "/images/craciun/vedere-wax-melt-fetita-turta-dulce.jpg"
+    ],
+    "tags": [
+      "craciun",
+      "wax melts",
+      "vedere craciun",
+      "felicitare craciun",
+      "ceara de soia",
+      "turta dulce",
+      "gingerbread caramel mousse",
+      "cadou craciun"
+    ],
+    "slug": "vedere-de-craciun-cu-wax-melt-fetita-de-turta-dulce-gingerbread-caramel-mousse-vedere-c",
+    "google_product_category": "Home & Garden > Decor > Home Fragrances > Wax Tarts",
+    "material": "",
+    "min_quantity": 1,
+    "mpn": ""
+  },
+  {
     "id": "glob-lemn-albinute-nume-educatoare",
     "title": "Glob de Crăciun din MDF alb cu albinuțe și numele copiilor și educatoarelor",
     "price": 49.99,
