@@ -1,5 +1,31 @@
 [
   {
+    "id": "glob-lemn-albinute-nume-educatoare",
+    "title": "Glob de Crăciun din MDF alb cu albinuțe și numele copiilor și educatoarelor",
+    "price": 49.99,
+    "category": "craciun",
+    "product_type": "craciun",
+    "desc": "Glob decorativ de Crăciun din MDF alb, personalizat cu numele copiilor în jurul ornamentului și numele educatoarelor în centru. Albinuțele, fagurele, florile și inimioara formează un cadou din partea grupei de grădiniță pentru doamnele educatoare. După plasarea comenzii, te contactăm pentru a confirma lista numelor și scrierea lor exactă. Numele din fotografie sunt un exemplu de personalizare. Caracteristici: Material: MDF alb | Dimensiuni: 17 × 18,7 cm (lățime × înălțime, inclusiv prinderea) | Personalizare cu numele copiilor și educatoarelor inclusă | Orificiu pentru agățare | Conținut: 1 ornament personalizat.",
+    "images": [
+      "/images/craciun/glob-albinute-nume-copii-educatoare.jpg"
+    ],
+    "tags": [
+      "craciun",
+      "globuri din lemn",
+      "glob lemn",
+      "personalizat",
+      "albinute",
+      "nume copii",
+      "cadou educatoare",
+      "gradinita"
+    ],
+    "slug": "glob-de-craciun-din-mdf-alb-cu-albinute-si-numele-copiilor-si-educatoarelor-glob-lem",
+    "google_product_category": "Home & Garden > Decor > Seasonal & Holiday Decorations > Christmas Tree Ornaments",
+    "material": "",
+    "min_quantity": 1,
+    "mpn": ""
+  },
+  {
     "id": "glob-lemn-grupa-albinutelor",
     "title": "Glob de Crăciun din MDF alb – Grupa Albinuțelor",
     "price": 49.99,
