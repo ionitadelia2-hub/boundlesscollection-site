@@ -1,5 +1,32 @@
 [
   {
+    "id": "vedere-craciun-wax-melt-bradut",
+    "title": "Vedere de Crăciun cu wax melt brăduț – Bucurie sub brad",
+    "price": 14.99,
+    "category": "craciun",
+    "product_type": "craciun",
+    "desc": "Vedere de Crăciun cu mesajul „Bucurie sub brad” și un wax melt verde din ceară de soia în formă de brăduț, cu aroma Gingerbread Caramel Mousse. Cartonul ilustrat cu crenguțe de brad, fundă verde și ornamente aurii poartă urarea „Sub brad, cele mai frumoase daruri sunt clipele petrecute împreună.” Caracteristici: Dimensiuni vedere: 15 × 11,3 cm (lungime × lățime) | Dimensiuni wax melt: 6 × 5,5 × 0,8 cm (lungime × lățime × grosime) | Greutate wax melt: 10 g | Material wax melt: ceară de soia | Aromă: Gingerbread Caramel Mousse | Ambalaj: pungă transparentă | Conținut: 1 vedere și 1 wax melt brăduț. Produs necomestibil. Accesoriile din fundalul fotografiei sunt elemente de decor.",
+    "images": [
+      "/images/craciun/vedere-wax-melt-bradut-bucurie-sub-brad.jpg"
+    ],
+    "tags": [
+      "craciun",
+      "wax melts",
+      "vedere craciun",
+      "felicitare craciun",
+      "ceara de soia",
+      "gingerbread caramel mousse",
+      "cadou craciun",
+      "bradut",
+      "bucurie sub brad"
+    ],
+    "slug": "vedere-de-craciun-cu-wax-melt-bradut-bucurie-sub-brad-vedere-c",
+    "google_product_category": "Home & Garden > Decor > Home Fragrances > Wax Tarts",
+    "material": "",
+    "min_quantity": 1,
+    "mpn": ""
+  },
+  {
     "id": "vedere-craciun-wax-melt-baietel-turta-dulce",
     "title": "Vedere de Crăciun cu wax melt băiețel de turtă dulce – Gingerbread Caramel Mousse",
     "price": 14.99,
