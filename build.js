@@ -11,6 +11,7 @@ const { CANDY_BOX_SIZES, CANDY_BOX_PERSONALIZATION_PRICE, expandCandyBoxVariants
 const { WOODEN_ORNAMENT_ID, ORNAMENT_LETTERS, expandWoodenOrnamentVariants } = require("./wooden-ornament-variants.js");
 const { WOODEN_TREE_ID, expandWoodenTreePacks } = require("./wooden-tree-packs.js");
 const { WAX_TREE_ID, expandWaxTreeColors } = require("./wax-tree-colors.js");
+const { DAISY_ID, DAISY_COLORS, expandDaisyColors } = require("./daisy-color-variants.js");
 const christmasSeo = require("./content/christmas-seo.json");
 const { FAMILY_STOCKING_ID, expandFamilyStockingVariants } = require("./family-stocking-variants.js");
 
@@ -612,6 +613,31 @@ function pageTemplate(prod) {
   : ""
 }
 
+
+  ${prod.id === DAISY_ID ? `
+  <style>
+    #daisyColors{margin:20px 0;text-align:left}
+    #daisyColors fieldset{border:0;padding:0;margin:0;min-width:0}
+    #daisyColors legend{font-weight:600;margin-bottom:10px}
+    .daisy-pills{display:flex;flex-wrap:wrap;gap:8px}
+    .daisy-pill{position:relative;cursor:pointer}
+    .daisy-pill input{position:absolute;opacity:0;width:1px;height:1px}
+    .daisy-pill span{display:inline-flex;align-items:center;gap:8px;padding:10px 15px;border:1px solid #cdbdc2;border-radius:999px;background:#fff;color:#33252b}
+    .daisy-pill i{width:15px;height:15px;border:1px solid #0002;border-radius:50%;background:var(--swatch)}
+    .daisy-pill input:checked+span{border-color:#9c4c6a;background:#fbeaf1;box-shadow:inset 0 0 0 1px #9c4c6a}
+    .daisy-pill input:focus-visible+span{outline:2px solid #50394a;outline-offset:3px}
+  </style>
+  <form id="daisyColors" data-variants="${esc(JSON.stringify(expandDaisyColors(prod)))}">
+    <fieldset><legend>Culoarea mijlocului florii</legend>
+      <div class="daisy-pills">
+        ${DAISY_COLORS.map((color,i)=>`<label class="daisy-pill">
+          <input type="radio" name="daisyColor" value="${color.id}" ${i===0?'checked':''} required>
+          <span><i style="--swatch:${color.swatch}" aria-hidden="true"></i>${color.label}</span>
+        </label>`).join("")}
+      </div>
+    </fieldset>
+  </form>` : ""}
+
   ${prod.id === WAX_TREE_ID ? `
   <form id="waxTreeColors" data-variants="${esc(JSON.stringify(expandWaxTreeColors(prod)))}" style="text-align:left;margin:20px 0">
     <label for="waxTreeColor" style="display:block;font-weight:600;margin-bottom:8px">Culoare brăduț</label>
@@ -796,6 +822,7 @@ ${prod.id === WOODEN_TREE_ID ? '<input type="hidden" id="productQuantity" value=
             ${prod.photo_required ? 'data-options-form="photoOrnamentOptions" disabled' : ''}
             ${isFreshener(prod) ? 'data-options-form="freshenerOptions"' : ''}
             ${prod.id === WAX_TREE_ID ? 'data-options-form="waxTreeColors"' : ''}
+            ${prod.id === DAISY_ID ? 'data-options-form="daisyColors"' : ''}
             data-id="${esc(prod.id)}"
             data-title="${esc(prod.title)}"
             data-price="${priceStr}"
@@ -828,6 +855,7 @@ ${prod.id === WOODEN_TREE_ID ? '<input type="hidden" id="productQuantity" value=
 
   <script src="/cart.js" defer></script>
   ${prod.id === WAX_TREE_ID ? '<script src="/wax-tree-color-options.js" defer></script>' : ''}
+  ${prod.id === DAISY_ID ? '<script src="/daisy-color-options.js" defer></script>' : ''}
   ${prod.id === FAMILY_STOCKING_ID ? '<script src="/family-stocking-options.js" defer></script>' : ''}
   ${prod.id === "glob-lemn-mickey-initiala-nume" ? '<script src="/mickey-ornament-options.js" defer></script>' : ''}
   ${prod.photo_required ? '<script src="/photo-ornament-upload.js" defer></script>' : ''}
