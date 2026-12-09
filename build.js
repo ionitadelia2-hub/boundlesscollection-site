@@ -387,7 +387,9 @@ function pageTemplate(prod) {
     ? { title: "Mărțișor margaretă – lumânare parfumată din ceară de soia", description: "Mărțișor margaretă handmade, lumânare parfumată din ceară de soia, 20 g. Alege din 7 culori, cu ambalaj de primăvară și șnur alb-roșu, gata de oferit." }
     : prod.id === "martisor-fluturas-celofan-001"
       ? { title: "Mărțișor fluturaș – wax melt parfumat, 10 g", description: "Mărțișor fluturaș handmade din ceară parfumată, wax melt de 10 g, 7 × 9 cm. Ambalat cu mesaj de primăvară și șnur alb-roșu, pentru 1 și 8 Martie." }
-      : prod.category === "craciun" ? christmasSeo[prod.id] : null;
+      : prod.id === "martisor-bujorel-celofan-001"
+        ? { title: "Mărțișor bujorel – wax melt parfumat, 10 g", description: "Mărțișor bujorel roz handmade, wax melt din ceară parfumată, 10 g, 7 × 9 cm. Ambalat cu mesaj de primăvară și șnur alb-roșu, gata de oferit." }
+        : prod.category === "craciun" ? christmasSeo[prod.id] : null;
   const seoTitle = esc(seo?.title || prod.title || "");
   const desc = esc(seo?.description || descPlain);
   const descHtml = formatProductDesc(descPlain);
@@ -874,7 +876,7 @@ ${prod.id === WOODEN_TREE_ID ? '<input type="hidden" id="productQuantity" value=
           ${descHtml}
         </div>
 
-        ${prod.id === "martisor-fluturas-celofan-001" ? `
+        ${["martisor-fluturas-celofan-001", "martisor-bujorel-celofan-001"].includes(prod.id) ? `
         <section class="wax-melt-use" aria-labelledby="waxMeltUseTitle" style="margin-top:24px;text-align:left">
           <h2 id="waxMeltUseTitle">Cum se folosește wax melt-ul parfumat</h2>
           <p>Îndepărtează complet celofanul, cartonașul, șnurul și orice alte accesorii înainte de utilizare. Pune o cantitate potrivită de ceară în vasul curat și uscat al unui aromatizator destinat wax melt-urilor, fără să depășești capacitatea indicată de producător. Dacă este necesar, porționează produsul. Folosește aparatul conform instrucțiunilor sale. Căldura topește ceara și eliberează parfumul. Lasă ceara și vasul să se răcească înainte de curățare.</p>
@@ -1235,7 +1237,9 @@ function main() {
       ? 'lumanare-brad-craciun-straturi-ondulate'
       : id === "martisor-fluturas-celofan-001"
         ? "martisor-fluturas-din-ceara-in-ambalaj-celofan-martisor"
-        : slugify(`${title}-${id.slice(0, 8)}`);
+        : id === "martisor-bujorel-celofan-001"
+          ? "martisor-bujorel-din-ceara-in-ambalaj-celofan-martisor"
+          : slugify(`${title}-${id.slice(0, 8)}`);
 
     const images = (r.images || "")
       .split("|").map(s => s.trim()).filter(Boolean)
