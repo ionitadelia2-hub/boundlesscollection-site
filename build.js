@@ -12,6 +12,7 @@ const { WOODEN_ORNAMENT_ID, ORNAMENT_LETTERS, expandWoodenOrnamentVariants } = r
 const { WOODEN_TREE_ID, expandWoodenTreePacks } = require("./wooden-tree-packs.js");
 const { WAX_TREE_ID, expandWaxTreeColors } = require("./wax-tree-colors.js");
 const { DAISY_ID, DAISY_COLORS, expandDaisyColors } = require("./daisy-color-variants.js");
+const { BUTTERFLY_ID, BUTTERFLY_COLORS, expandButterflyColors } = require("./butterfly-color-variants.js");
 const christmasSeo = require("./content/christmas-seo.json");
 const { FAMILY_STOCKING_ID, expandFamilyStockingVariants } = require("./family-stocking-variants.js");
 
@@ -642,6 +643,30 @@ function pageTemplate(prod) {
     </fieldset>
   </form>` : ""}
 
+${prod.id === BUTTERFLY_ID ? `
+  <style>
+    #butterflyColors{margin:20px 0;text-align:left}
+    #butterflyColors fieldset{border:0;padding:0;margin:0;min-width:0}
+    #butterflyColors legend{font-weight:600;margin-bottom:10px}
+    .butterfly-pills{display:flex;flex-wrap:wrap;gap:8px}
+    .butterfly-pill{position:relative;cursor:pointer}
+    .butterfly-pill input{position:absolute;opacity:0;width:1px;height:1px}
+    .butterfly-pill span{display:inline-flex;align-items:center;gap:8px;padding:10px 15px;border:1px solid #cdbdc2;border-radius:999px;background:#fff;color:#33252b}
+    .butterfly-pill i{width:15px;height:15px;border:1px solid #0002;border-radius:50%;background:var(--swatch)}
+    .butterfly-pill input:checked+span{border-color:#9c4c6a;background:#fbeaf1;box-shadow:inset 0 0 0 1px #9c4c6a}
+    .butterfly-pill input:focus-visible+span{outline:2px solid #50394a;outline-offset:3px}
+  </style>
+  <form id="butterflyColors" data-variants="${esc(JSON.stringify(expandButterflyColors(prod)))}">
+    <fieldset><legend>Culoare fluturaș</legend>
+      <div class="butterfly-pills">
+        ${BUTTERFLY_COLORS.map((color,i)=>`<label class="butterfly-pill">
+          <input type="radio" name="butterflyColor" value="${color.id}" ${i===0?'checked':''} required>
+          <span><i style="--swatch:${color.swatch}" aria-hidden="true"></i>${color.label}</span>
+        </label>`).join("")}
+      </div>
+    </fieldset>
+  </form>` : ""}
+
   ${prod.id === WAX_TREE_ID ? `
   <form id="waxTreeColors" data-variants="${esc(JSON.stringify(expandWaxTreeColors(prod)))}" style="text-align:left;margin:20px 0">
     <label for="waxTreeColor" style="display:block;font-weight:600;margin-bottom:8px">Culoare brăduț</label>
@@ -827,6 +852,7 @@ ${prod.id === WOODEN_TREE_ID ? '<input type="hidden" id="productQuantity" value=
             ${isFreshener(prod) ? 'data-options-form="freshenerOptions"' : ''}
             ${prod.id === WAX_TREE_ID ? 'data-options-form="waxTreeColors"' : ''}
             ${prod.id === DAISY_ID ? 'data-options-form="daisyColors"' : ''}
+            ${prod.id === BUTTERFLY_ID ? 'data-options-form="butterflyColors"' : ''}
             data-id="${esc(prod.id)}"
             data-title="${esc(prod.title)}"
             data-price="${priceStr}"
@@ -880,6 +906,7 @@ ${prod.id === WOODEN_TREE_ID ? '<input type="hidden" id="productQuantity" value=
   <script src="/cart.js" defer></script>
   ${prod.id === WAX_TREE_ID ? '<script src="/wax-tree-color-options.js" defer></script>' : ''}
   ${prod.id === DAISY_ID ? '<script src="/daisy-color-options.js" defer></script>' : ''}
+  ${prod.id === BUTTERFLY_ID ? '<script src="/butterfly-color-options.js" defer></script>' : ''}
   ${prod.id === FAMILY_STOCKING_ID ? '<script src="/family-stocking-options.js" defer></script>' : ''}
   ${prod.id === "glob-lemn-mickey-initiala-nume" ? '<script src="/mickey-ornament-options.js" defer></script>' : ''}
   ${prod.photo_required ? '<script src="/photo-ornament-upload.js" defer></script>' : ''}
