@@ -384,7 +384,9 @@ function pageTemplate(prod) {
   const descPlain = prod.desc || prod.title || "";
   const seo = prod.id === DAISY_ID
     ? { title: "Mărțișor margaretă – lumânare parfumată din ceară de soia", description: "Mărțișor margaretă handmade, lumânare parfumată din ceară de soia, 20 g. Alege din 7 culori, cu ambalaj de primăvară și șnur alb-roșu, gata de oferit." }
-    : prod.category === "craciun" ? christmasSeo[prod.id] : null;
+    : prod.id === "martisor-fluturas-celofan-001"
+      ? { title: "Mărțișor fluturaș – wax melt parfumat, 10 g", description: "Mărțișor fluturaș handmade din ceară parfumată, wax melt de 10 g, 7 × 9 cm. Ambalat cu mesaj de primăvară și șnur alb-roșu, pentru 1 și 8 Martie." }
+      : prod.category === "craciun" ? christmasSeo[prod.id] : null;
   const seoTitle = esc(seo?.title || prod.title || "");
   const desc = esc(seo?.description || descPlain);
   const descHtml = formatProductDesc(descPlain);
@@ -845,6 +847,26 @@ ${prod.id === WOODEN_TREE_ID ? '<input type="hidden" id="productQuantity" value=
         <div class="product-description" style="margin-top:24px">
           ${descHtml}
         </div>
+
+        ${prod.id === "martisor-fluturas-celofan-001" ? `
+        <section class="wax-melt-use" aria-labelledby="waxMeltUseTitle" style="margin-top:24px;text-align:left">
+          <h2 id="waxMeltUseTitle">Cum se folosește wax melt-ul parfumat</h2>
+          <p>Îndepărtează complet celofanul, cartonașul, șnurul și orice alte accesorii înainte de utilizare. Pune o cantitate potrivită de ceară în vasul curat și uscat al unui aromatizator destinat wax melt-urilor, fără să depășești capacitatea indicată de producător. Dacă este necesar, porționează produsul. Folosește aparatul conform instrucțiunilor sale. Căldura topește ceara și eliberează parfumul. Lasă ceara și vasul să se răcească înainte de curățare.</p>
+        </section>
+        <section class="wax-melt-warnings" aria-labelledby="waxMeltWarningsTitle" style="margin-top:20px;padding:18px;border:1px solid #d5bd85;border-radius:12px;background:#fff9ed;text-align:left">
+          <h2 id="waxMeltWarningsTitle">Avertizări și utilizare în siguranță</h2>
+          <ul>
+            <li><strong>PRODUS NECOMESTIBIL. Nu este jucărie.</strong> Nu ingera și păstrează departe de copii și animale.</li>
+            <li>Este wax melt, nu lumânare. Nu aprinde direct produsul și nu îl pune în contact cu flacăra.</li>
+            <li>Folosește numai într-un aromatizator compatibil cu wax melts. Nu încălzi pe aragaz sau în alte aparate neadecvate.</li>
+            <li>Nu adăuga apă. Nu supraîncărca vasul și respectă instrucțiunile aromatizatorului.</li>
+            <li>Nu lăsa aromatizatorul în funcțiune nesupravegheat. Așază-l pe o suprafață stabilă, rezistentă la căldură, departe de materiale inflamabile.</li>
+            <li>Ceara topită și vasul pot provoca arsuri. Nu atinge și nu muta aparatul cât timp sunt fierbinți.</li>
+            <li>Utilizează într-un spațiu bine aerisit. Oprește utilizarea dacă parfumul provoacă disconfort.</li>
+            <li>Păstrează produsul la loc uscat și răcoros, ferit de soare și surse de căldură.</li>
+          </ul>
+        </section>` : ""}
+
         <div class="tags">${(prod.tags || []).map(t => `<span class="tag">${esc(t)}</span>`).join("")}</div>
       </div>
     </section>
@@ -1184,7 +1206,9 @@ function main() {
     // Pagina existentă rămâne acelui produs; varianta simplă primește o adresă proprie.
     const slug  = id === 'lumanare-brad-straturi-craciun-001'
       ? 'lumanare-brad-craciun-straturi-ondulate'
-      : slugify(`${title}-${id.slice(0, 8)}`);
+      : id === "martisor-fluturas-celofan-001"
+        ? "martisor-fluturas-din-ceara-in-ambalaj-celofan-martisor"
+        : slugify(`${title}-${id.slice(0, 8)}`);
 
     const images = (r.images || "")
       .split("|").map(s => s.trim()).filter(Boolean)
