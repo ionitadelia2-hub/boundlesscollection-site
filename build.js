@@ -382,7 +382,9 @@ function pageTemplate(prod) {
   const brand = "Boundless Collection";
   const title = esc(prod.title || "");
   const descPlain = prod.desc || prod.title || "";
-  const seo = prod.category === "craciun" ? christmasSeo[prod.id] : null;
+  const seo = prod.id === DAISY_ID
+    ? { title: "Mărțișor margaretă – lumânare parfumată din ceară de soia", description: "Mărțișor margaretă handmade, lumânare parfumată din ceară de soia, 20 g. Alege din 7 culori, cu ambalaj de primăvară și șnur alb-roșu, gata de oferit." }
+    : prod.category === "craciun" ? christmasSeo[prod.id] : null;
   const seoTitle = esc(seo?.title || prod.title || "");
   const desc = esc(seo?.description || descPlain);
   const descHtml = formatProductDesc(descPlain);
