@@ -2503,3 +2503,66 @@ appearance: textfield;
 .products .catalog-card .slider-dots i{display:block;width:5px;height:5px;border-radius:50%;background:#dfc4d0;cursor:pointer}
 .products .catalog-card .slider-dots i.is-active{background:#85425f}
 @media(prefers-reduced-motion:reduce){.products .catalog-card .slide{transition:none}}
+
+/* Navigare comună: bară compactă și categorii accesibile */
+.header.bc-navigation{border-bottom:1px solid #efdee6;background:rgba(255,255,255,.97);box-shadow:0 3px 18px rgba(90,55,70,.035);overflow:visible}
+.bc-navigation .nav{gap:20px;padding:12px 0;min-height:72px}
+.bc-navigation .brand{gap:9px;min-width:0}
+.bc-navigation .brand-logo{width:42px;height:42px;background:#fff;box-shadow:none;flex-shrink:0}
+.bc-navigation .brand-logo img{width:42px;height:42px;object-fit:contain}
+.bc-navigation .brand-title{font-size:1.24rem;letter-spacing:-.03em}
+.bc-navigation .site-nav{position:static}
+.bc-navigation #mainmenu{gap:4px}
+.bc-navigation #mainmenu>li>a,.bc-navigation #mainmenu>li>.dropbtn{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:42px;padding:9px 13px!important;font-family:"Poppins",sans-serif;font-size:.75rem!important;font-weight:500;letter-spacing:0;line-height:1.5;border:1px solid transparent;border-radius:12px;white-space:nowrap;box-shadow:none}
+.bc-navigation #mainmenu>li>a:hover{background:#fff1f6;color:#783e58}
+.bc-navigation #mainmenu #productsToggle{background:#f8e5ee;border-color:#edcedb;color:#683a4f;font-weight:600}
+.bc-navigation #mainmenu #productsToggle:hover,.bc-navigation #mainmenu #productsToggle[aria-expanded="true"]{background:#f2d5e2;border-color:#dcafc2}
+.bc-navigation .dropbtn::after{content:"";width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);margin:0 0 3px 5px}
+.bc-navigation .dropbtn[aria-expanded="true"]::after{transform:rotate(225deg);margin-bottom:-3px}
+.bc-navigation #mainmenu .cta{background:#fff5f9;border-color:#edcfdd;font-weight:600;color:#75435a}
+.bc-navigation #mainmenu .nav-cart{color:#5d4551;background:transparent}
+.bc-navigation .cart-count-badge{border-radius:999px;background:#85435f;color:#fff;padding:1px 5px;min-width:18px;text-align:center;font-family:"Poppins",sans-serif;font-size:.65rem;line-height:1.5;font-weight:600}
+.bc-navigation .nav-mobile-cart{display:none}
+.bc-navigation .nav-toggle{display:none}
+.bc-navigation a:focus-visible,.bc-navigation button:focus-visible{outline:2px solid #85435f;outline-offset:3px}
+.bc-navigation .menu-group-links[hidden]{display:none!important}
+.bc-navigation .menu-group-toggle{width:100%;text-align:left;background:none;border:0;box-shadow:none}
+.bc-navigation .menu-group-toggle:disabled{opacity:1;color:#85435f;cursor:default}
+.bc-navigation #mainmenu .menu-mega a{font-family:"Poppins",sans-serif;font-weight:400!important;font-size:.76rem!important;line-height:1.5;padding:8px 10px!important;white-space:normal;color:#54434a}
+.bc-navigation #mainmenu .menu-mega a:before{width:5px;height:5px;box-shadow:none;background:#d9afc0}
+.bc-navigation #mainmenu .menu-mega a:hover{background:#faedf3;color:#763d57;transform:none}
+.bc-navigation #mainmenu .menu-mega .menu-group{background:#fff;border:1px solid #f0e2e8;border-radius:12px;padding:10px}
+.bc-navigation #mainmenu .menu-mega .menu-title{font-family:"Poppins",sans-serif;font-size:.69rem;line-height:1.5;font-weight:600;letter-spacing:.06em;text-transform:uppercase;margin:0 0 5px;padding:3px 9px;color:#85435f}
+.bc-navigation .group-chevron{display:none}
+@media(min-width:901px){
+ .bc-navigation #mainmenu{display:flex!important}
+ .bc-navigation .dropdown{position:static}
+ .bc-navigation #mainmenu .menu-mega{position:absolute;top:calc(100% - 1px);right:0;left:auto;transform:none;min-width:0;width:min(760px,calc(100vw - 32px));max-width:none;max-height:min(72vh,600px);padding:14px;margin:0;background:#fff;border:1px solid #ead4de;border-radius:18px;box-shadow:0 20px 50px rgba(69,41,54,.14);display:none;overflow:auto;columns:unset}
+ .bc-navigation #mainmenu .dropdown.open .menu-mega{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:12px}
+ .bc-navigation .menu-stack{display:flex;flex-direction:column;gap:10px;padding:0;list-style:none}
+ .bc-navigation .menu-column{list-style:none;min-width:0}
+}
+@media(max-width:900px){
+ .bc-navigation .nav{gap:9px;padding:9px 0;min-height:62px}
+ .bc-navigation .brand{margin-right:auto;gap:7px}
+ .bc-navigation .brand-title{font-size:clamp(.9rem,3.8vw,1.1rem)}
+ .bc-navigation .brand-logo,.bc-navigation .brand-logo img{width:36px;height:36px}
+ .bc-navigation .nav-mobile-cart{display:flex;position:relative;align-items:center;justify-content:center;flex:0 0 40px;width:40px;height:42px;border:1px solid #efdae3;border-radius:12px;color:#71445a}
+ .bc-navigation .nav-mobile-cart .cart-count-badge{position:absolute;right:-4px;top:-3px}
+ .bc-navigation .nav-toggle{display:flex;width:42px!important;height:42px!important;min-width:42px;margin:0!important;padding:0;border:1px solid #e8c5d5;border-radius:12px!important;background:#fff5f9;box-shadow:none}
+ .bc-navigation #mainmenu{position:absolute!important;top:calc(100% + 6px)!important;right:0!important;left:auto!important;width:min(360px,calc(100vw - 24px))!important;max-width:none!important;min-width:0;max-height:calc(100vh - 92px)!important;max-height:calc(100dvh - 92px)!important;overflow-y:auto!important;overflow-x:hidden!important;margin:0!important;padding:12px!important;border-radius:16px!important;background:#fff;border:1px solid #ecd6e0;box-shadow:0 18px 45px rgba(75,41,56,.14);display:none!important}
+ .menu-open .bc-navigation #mainmenu{display:flex!important}
+ .bc-navigation #mainmenu>li>a,.bc-navigation #mainmenu>li>.dropbtn{justify-content:space-between;width:100%!important;min-height:44px;padding:11px 12px!important;font-size:.84rem!important;border-radius:11px!important}
+ .bc-navigation #mainmenu .nav-cart{justify-content:flex-start}
+ .bc-navigation #mainmenu .nav-cart .cart-count-badge{margin-left:auto}
+ .bc-navigation #mainmenu .dropdown .menu-mega{position:static!important;display:none!important;width:100%!important;min-width:0!important;max-width:none!important;max-height:none!important;margin:8px 0 0!important;padding:0!important;overflow:visible!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;transform:none!important;columns:unset}
+ .bc-navigation #mainmenu .dropdown.open .menu-mega{display:block!important}
+ .bc-navigation #mainmenu .menu-mega .menu-group{margin:0 0 6px!important;padding:0!important;border:1px solid #f0e2e8!important;border-radius:11px!important;background:#fff!important}
+ .bc-navigation #mainmenu .menu-mega .menu-group-toggle{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:44px;padding:12px!important;margin:0!important;font-size:.75rem!important;line-height:1.5;letter-spacing:0;text-transform:none;color:#714458!important;cursor:pointer}
+ .bc-navigation .group-chevron{display:block;width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);margin-right:3px}
+ .bc-navigation .menu-group-toggle[aria-expanded="true"] .group-chevron{transform:rotate(225deg)}
+ .bc-navigation .menu-group-links{padding:0 5px 6px}
+ .bc-navigation #mainmenu .menu-mega a{padding:10px!important;min-height:44px!important;font-size:.76rem!important}
+ .bc-navigation #mainmenu .cta{margin-top:5px!important;width:100%!important}
+}
+@media(prefers-reduced-motion:reduce){.bc-navigation *{transition:none!important}}

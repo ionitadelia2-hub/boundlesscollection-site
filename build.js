@@ -35,12 +35,54 @@ const GOOGLE_TAG = `
 
 
 function versionCatalogAssets(html) {
-  return html.replace(/(href|src)=(["'])\/(style\.css|script\.js)(?:\?[^"']*)?\2/g, (match, attribute, quote, filename) => {
+  return html.replace(/(href|src)=(["'])\/(style\.css|script\.js|navigation\.js)(?:\?[^"']*)?\2/g, (match, attribute, quote, filename) => {
     const source = path.join(ROOT, filename);
     if (!fs.existsSync(source)) return match;
     const version = crypto.createHash("sha256").update(fs.readFileSync(source)).digest("hex").slice(0, 12);
     return attribute + "=" + quote + "/" + filename + "?v=" + version + quote;
   });
+}
+
+
+function refineNavigation(html) {
+  const header = /<header\b[^>]*class=["'][^"']*\bheader\b[^"']*["'][^>]*>[\s\S]*?<\/header>/i;
+  if (!header.test(html)) return html;
+  let index = 0;
+  const menu = PRODUCTS_DROPDOWN_HTML
+    .replace(/\srole="(?:menu|menuitem|none)"/g, "")
+    .replace(/<li class="menu-group"[^>]*>\s*<div class="menu-title">([\s\S]*?)<\/div>([\s\S]*?)<\/li>/g, (_, title, links) => {
+      const id = "nav-category-" + index++;
+      title = ({ Papetarie: "Papetărie", Marturii: "Mărturii", Colectii: "Colecții" })[title] || title;
+      return '<li class="menu-group"><button class="menu-title menu-group-toggle" type="button" aria-expanded="true" aria-controls="' + id + '">' + title + '<span class="group-chevron" aria-hidden="true"></span></button><div class="menu-group-links" id="' + id + '">' + links + '</div></li>';
+    });
+  const cartIcon = '<svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h2l2.2 11.4a2 2 0 0 0 2 1.6h8.9a2 2 0 0 0 2-1.6L21 7H6"/><circle cx="10" cy="21" r="1"/><circle cx="18" cy="21" r="1"/></svg>';
+  const markup = `
+  <header class="header bc-navigation">
+    <div class="container nav">
+      <a class="brand" href="/" aria-label="Boundless Collection – Acasă">
+        <div class="brand-logo"><img src="/images/boundless-collection-logo.png" alt="" width="44" height="44" decoding="async"></div>
+        <span class="brand-title">Boundless Collection</span>
+      </a>
+      <a class="nav-mobile-cart" href="/cart" aria-label="Coșul de cumpărături">${cartIcon}<span class="cart-count-badge" aria-live="polite" style="display:none">0</span></a>
+      <button class="nav-toggle" type="button" aria-controls="mainmenu" aria-expanded="false" aria-label="Deschide meniul"><span></span></button>
+      <nav class="site-nav" aria-label="Meniu principal">
+        <ul id="mainmenu">
+          <li class="dropdown">
+            <button class="dropbtn" id="productsToggle" type="button" aria-controls="productsMenu" aria-expanded="false">Produse</button>
+            ${menu.replace('<ul class="menu menu-mega"', '<ul id="productsMenu" class="menu menu-mega"')}
+          </li>
+          <li><a href="/#produse">Colecții</a></li>
+          <li><a href="/#servicii">Cum comand</a></li>
+          <li><a href="/#despre">Despre</a></li>
+          <li><a class="nav-cart" href="/cart">${cartIcon}<span>Coș</span><span id="cart-count-badge" class="cart-count-badge" aria-live="polite" style="display:none">0</span></a></li>
+          <li><a class="cta" href="https://wa.me/40760617724" target="_blank" rel="noopener">WhatsApp<span class="nav-external" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>`;
+  html = html.replace(header, markup);
+  if (!html.includes('src="/navigation.js"')) html = html.replace(/<\/body>/i, '  <script src="/navigation.js" defer></script>\n</body>');
+  return html;
 }
 
 function injectProductSubtotal(html) {
@@ -1351,7 +1393,7 @@ processedHtml = injectGoogleTag(
   entry
 );
 processedHtml = injectProductSubtotal(processedHtml);
-processedHtml = versionCatalogAssets(injectLiveChat(processedHtml));
+processedHtml = versionCatalogAssets(refineNavigation(injectLiveChat(processedHtml)));
 
       ensureDir(path.dirname(d));
       fs.writeFileSync(d, processedHtml, "utf8");
@@ -1373,7 +1415,7 @@ processedHtml = versionCatalogAssets(injectLiveChat(processedHtml));
   const PAGES_DIR = path.join(OUT, "p");
   ensureDir(PAGES_DIR);
   products.forEach((p) => {
-    fs.writeFileSync(path.join(PAGES_DIR, `${p.slug}.html`), versionCatalogAssets(injectLiveChat(injectProductSubtotal(pageTemplate(p)))), "utf8");
+    fs.writeFileSync(path.join(PAGES_DIR, `${p.slug}.html`), versionCatalogAssets(refineNavigation(injectLiveChat(injectProductSubtotal(pageTemplate(p))))), "utf8");
   });
 
   // 6) sitemap simplu
