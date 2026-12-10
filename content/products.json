@@ -1,5 +1,35 @@
 [
   {
+    "id": "set-toppere-tort-ursuleti-personalizat",
+    "title": "Set toppere tort Ursuleți personalizat cu nume și vârstă – 7 piese",
+    "price": 35,
+    "category": "toppere tort",
+    "product_type": "toppere tort",
+    "desc": "Set de 7 toppere pentru tort cu ursuleți în nuanțe pastel de bleu, verde salvie și crem, personalizat cu numele și vârsta copilului. Potrivit pentru decorarea tortului de prima aniversare sau a altor aniversări cu tematică ursuleți. Setul include un topper central cu ursuleț, nume și vârstă, un ursuleț cu balon, un ursuleț cu papion bleu, un buchet de baloane, cifra aniversară, un cadou cu fundă verde și o lună cu steluțe. Caracteristici: Material: Carton foto glossy 230 g/m² | Realizare: Imprimare într-un singur strat și decupare pe contur | Montare: Pe bețișoare | Conținut: 7 piese | Tematică: ursuleți, baloane, lună și steluțe | Culori: bleu, verde salvie și crem | Personalizare cu nume și vârstă inclusă | Realizat la comandă | Preț pentru întregul set. Completează numele și vârsta în câmpurile de pe pagină înainte de a adăuga setul în coș. Numele „Matei” și cifra 1 din fotografie sunt exemple de personalizare. Tortul, suportul și decorul din fotografie sunt elemente de prezentare și nu sunt incluse. Decorațiuni necomestibile; îndepărtează topperele și bețișoarele înainte de porționarea tortului.",
+    "images": [
+      "/images/toppere/set-toppere-tort-ursuleti-personalizat.webp"
+    ],
+    "tags": [
+      "toppere tort",
+      "toppere tort ursuleti",
+      "topper tort personalizat",
+      "set toppere tort",
+      "topper tort nume si varsta",
+      "topper prima aniversare",
+      "decor tort 1 an",
+      "ursuleti bleu",
+      "aniversare copii"
+    ],
+    "google_product_category": "Arts & Entertainment > Party & Celebration > Party Supplies",
+    "material": "",
+    "min_quantity": 1,
+    "personalization_required": true,
+    "personalization_label": "Personalizare",
+    "personalization_max_length": 100,
+    "mpn": "",
+    "slug": "set-toppere-tort-ursuleti-personalizat-cu-nume-si-varsta-7-piese-set-topp"
+  },
+  {
     "id": "set-4-semne-carte-craciun-ursi-polari",
     "title": "Set 4 semne de carte de Crăciun cu urși polari și păsărele – Laminate 4 × 18 cm",
     "price": 25,
