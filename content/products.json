@@ -15207,10 +15207,12 @@
     "price": 24.99,
     "category": "martisor",
     "product_type": "martisor",
-    "desc": "Mărțișor realizat manual, cu floare din ceară de soia într-un vas decorativ alb, înconjurată de flori uscate. Alege modelul preferat: trandafir roz sau bujor roz. Șnurul tradițional alb-roșu, buburuza și ciucurii completează acest mic cadou de 1 Martie. Prețul este pentru un aranjament, în modelul selectat. Fiind realizate manual, elementele decorative pot prezenta mici variații.",
+    "desc": "Mărțișor realizat manual, cu floare din ceară de soia într-un vas decorativ alb, înconjurată de flori uscate. Alege dintre cele patru aranjamente: bujor cu decor roz și crem, trandafir cu decor fucsia, bujor cu decor crem sau trandafir cu decor roz și crem. Șnurul tradițional alb-roșu, buburuza și ciucurii completează acest mic cadou de 1 Martie. Prețul este pentru un aranjament, în modelul selectat. Fiind realizate manual, elementele decorative pot prezenta mici variații.",
     "images": [
-      "/images/martisor/aranjament-vas-trandafir-roz.png",
-      "/images/martisor/aranjament-vas-bujor-roz.png"
+      "/images/martisor/vas-bujor-decor-roz-crem.webp",
+      "/images/martisor/vas-trandafir-decor-fucsia.webp",
+      "/images/martisor/vas-bujor-decor-crem.webp",
+      "/images/martisor/vas-trandafir-decor-roz-crem.webp"
     ],
     "tags": [
       "martisor",

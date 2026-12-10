@@ -1,13 +1,31 @@
 const FLORAL_POT_ID = "martisor-floral-aranjament-vas-001";
 const FLORAL_POT_MODELS = [
-  { id: "trandafir-roz", label: "Trandafir roz", image: "/images/martisor/aranjament-vas-trandafir-roz.png" },
-  { id: "bujor-roz", label: "Bujor roz", image: "/images/martisor/aranjament-vas-bujor-roz.png" }
+  {
+    "id": "bujor-roz",
+    "label": "Bujor – decor roz și crem",
+    "image": "/images/martisor/vas-bujor-decor-roz-crem.webp"
+  },
+  {
+    "id": "trandafir-fucsia",
+    "label": "Trandafir – decor fucsia",
+    "image": "/images/martisor/vas-trandafir-decor-fucsia.webp"
+  },
+  {
+    "id": "bujor-crem",
+    "label": "Bujor – decor crem",
+    "image": "/images/martisor/vas-bujor-decor-crem.webp"
+  },
+  {
+    "id": "trandafir-roz",
+    "label": "Trandafir – decor roz și crem",
+    "image": "/images/martisor/vas-trandafir-decor-roz-crem.webp"
+  }
 ];
 function expandFloralPotModels(product) {
   if (product.id !== FLORAL_POT_ID) return [product];
-  return FLORAL_POT_MODELS.map((model, index) => ({
+  return FLORAL_POT_MODELS.map(model => ({
     ...product,
-    id: index === 0 ? product.id : product.id + "-" + model.id,
+    id: model.id === "trandafir-roz" ? product.id : product.id + "-" + model.id,
     title: product.title + " — " + model.label,
     images: [model.image],
     model: model.id
