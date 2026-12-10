@@ -51,20 +51,21 @@
         sizes[index] += group.querySelectorAll('a').length + 2;
       });
     }
-    // Capture handles the shared header before older page-level click handlers.
-    products.addEventListener('click', event => {
+    // Shared controls are handled before legacy page listeners.
+    window.addEventListener('click', event => {
+      const target = event.target.closest && event.target.closest('#productsToggle, .nav-toggle');
+      if (!target || !header.contains(target)) return;
       event.preventDefault();
       event.stopImmediatePropagation();
-      setProducts(products.getAttribute('aria-expanded') !== 'true');
-    }, true);
-    toggle.addEventListener('click', event => {
-      event.preventDefault();
-      event.stopImmediatePropagation();
-      const open = !document.body.classList.contains('menu-open');
-      document.body.classList.toggle('menu-open', open);
-      toggle.setAttribute('aria-expanded', String(open));
-      toggle.setAttribute('aria-label', open ? 'Închide meniul' : 'Deschide meniul');
-      if (!open) setProducts(false);
+      if (target === products) {
+        setProducts(products.getAttribute('aria-expanded') !== 'true');
+      } else {
+        const open = !document.body.classList.contains('menu-open');
+        document.body.classList.toggle('menu-open', open);
+        toggle.setAttribute('aria-expanded', String(open));
+        toggle.setAttribute('aria-label', open ? 'Închide meniul' : 'Deschide meniul');
+        if (!open) setProducts(false);
+      }
     }, true);
     groups.forEach(group => {
       const button = group.querySelector('.menu-group-toggle');
@@ -82,16 +83,8 @@
         panel.hidden = !open;
       });
     });
-    // Opening uses click/keyboard consistently, including pages with legacy hover handlers.
+    // A disclosure stays open until another action closes it.
     dropdown.addEventListener('mouseenter', event => event.stopImmediatePropagation(), true);
-    dropdown.addEventListener('mouseleave', () => {
-      if (desktop.matches) leaveTimer = setTimeout(() => {
-        if (!dropdown.contains(document.activeElement)) setProducts(false);
-      }, 180);
-    });
-    header.addEventListener('focusout', () => {
-      setTimeout(() => { if (desktop.matches && !dropdown.contains(document.activeElement)) setProducts(false); }, 0);
-    });
     document.addEventListener('click', event => {
       if (!header.contains(event.target)) closeAll(false);
       else if (event.target.closest('a')) closeAll(false);
