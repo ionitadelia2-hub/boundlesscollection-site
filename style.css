@@ -2566,3 +2566,23 @@ appearance: textfield;
  .bc-navigation #mainmenu .cta{margin-top:5px!important;width:100%!important}
 }
 @media(prefers-reduced-motion:reduce){.bc-navigation *{transition:none!important}}
+
+/* Un singur chevron pentru Produse, peste indicatorul vechi bazat pe text. */
+.bc-navigation #mainmenu #productsToggle::after{
+  content:"";
+  display:block;
+  flex:0 0 6px;
+  width:6px;
+  height:6px;
+  border:0;
+  border-right:1.5px solid currentColor;
+  border-bottom:1.5px solid currentColor;
+  transform:rotate(45deg);
+  margin:0 0 3px 5px;
+  background:none;
+}
+.bc-navigation #mainmenu #productsToggle[aria-expanded="true"]::after{
+  content:"";
+  transform:rotate(225deg);
+  margin:0 0 -3px 5px;
+}
