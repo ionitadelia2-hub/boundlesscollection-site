@@ -6,6 +6,7 @@ import woodenOrnamentVariants from "../wooden-ornament-variants.js";
 import candyBoxVariants from "../candy-box-variants.js";
 import woodenTreePacks from "../wooden-tree-packs.js";
 import waxTreeColors from "../wax-tree-colors.js";
+import miniFloralColors from "../mini-floral-colors.js";
 import floralPotModels from "../floral-pot-variants.js";
 import daisyColors from "../daisy-color-variants.js";
 import butterflyColors from "../butterfly-color-variants.js";
@@ -20,7 +21,7 @@ const catalog = JSON.parse(
 );
 
 const productsById = new Map(
-  catalog.flatMap(envelopePaperOptions.expandEnvelopeVariants).flatMap(candyBoxVariants.expandCandyBoxVariants).flatMap(nicolaeVariants.expandNicolaeVariants).flatMap(woodenOrnamentVariants.expandWoodenOrnamentVariants).flatMap(woodenTreePacks.expandWoodenTreePacks).flatMap(waxTreeColors.expandWaxTreeColors).flatMap(floralPotModels.expandFloralPotModels).flatMap(daisyColors.expandDaisyColors).flatMap(butterflyColors.expandButterflyColors).flatMap(familyStockingVariants.expandFamilyStockingVariants).map(product => [product.id, product])
+  catalog.flatMap(envelopePaperOptions.expandEnvelopeVariants).flatMap(candyBoxVariants.expandCandyBoxVariants).flatMap(nicolaeVariants.expandNicolaeVariants).flatMap(woodenOrnamentVariants.expandWoodenOrnamentVariants).flatMap(woodenTreePacks.expandWoodenTreePacks).flatMap(waxTreeColors.expandWaxTreeColors).flatMap(miniFloralColors.expandMiniFloralColors).flatMap(floralPotModels.expandFloralPotModels).flatMap(daisyColors.expandDaisyColors).flatMap(butterflyColors.expandButterflyColors).flatMap(familyStockingVariants.expandFamilyStockingVariants).map(product => [product.id, product])
 );
 
 const caricatureImagesByTheme = new Map([

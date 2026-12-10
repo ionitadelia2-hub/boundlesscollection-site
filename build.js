@@ -1,3 +1,4 @@
+const { MINI_FLORAL_ID, MINI_FLORAL_COLORS, expandMiniFloralColors } = require("./mini-floral-colors.js");
 const { FRAGRANCES, isFreshener } = require("./freshener-scents.js");
 const { NICOLAE_IDS, expandNicolaeVariants } = require("./nicolae-variants.js");
 // build.js — generează site-ul static în /public din content/products.csv
@@ -680,6 +681,30 @@ function pageTemplate(prod) {
 }
 
 
+  ${prod.id === MINI_FLORAL_ID ? `
+  <style>
+    #miniFloralColors{margin:20px 0;text-align:left}
+    #miniFloralColors fieldset{border:0;padding:0;margin:0;min-width:0}
+    #miniFloralColors legend{font-weight:600;margin-bottom:10px}
+    .mini-floral-pills{display:flex;flex-wrap:wrap;gap:8px}
+    .mini-floral-pill{position:relative;cursor:pointer}
+    .mini-floral-pill input{position:absolute;opacity:0;width:1px;height:1px}
+    .mini-floral-pill span{display:inline-flex;align-items:center;gap:8px;padding:10px 15px;border:1px solid #cdbdc2;border-radius:999px;background:#fff;color:#33252b}
+    .mini-floral-pill i{width:15px;height:15px;border:1px solid #0002;border-radius:50%;background:var(--swatch)}
+    .mini-floral-pill input:checked+span{border-color:#9c4c6a;background:#fbeaf1;box-shadow:inset 0 0 0 1px #9c4c6a}
+    .mini-floral-pill input:focus-visible+span{outline:2px solid #50394a;outline-offset:3px}
+  </style>
+  <form id="miniFloralColors" data-variants="${esc(JSON.stringify(expandMiniFloralColors(prod)))}">
+    <fieldset><legend>Culoarea florii</legend>
+      <div class="mini-floral-pills">
+        ${MINI_FLORAL_COLORS.map((color,i)=>`<label class="mini-floral-pill">
+          <input type="radio" name="miniFloralColor" value="${color.id}" ${i===0?'checked':''} required>
+          <span><i style="--swatch:${color.swatch}" aria-hidden="true"></i>${color.label}</span>
+        </label>`).join("")}
+      </div>
+    </fieldset>
+  </form>` : ""}
+
   ${prod.id === FLORAL_POT_ID ? `
   <style>
     #floralPotModels{margin:20px 0;text-align:left}
@@ -958,6 +983,7 @@ ${prod.id === WOODEN_TREE_ID ? '<input type="hidden" id="productQuantity" value=
             ${isFreshener(prod) ? 'data-options-form="freshenerOptions"' : ''}
             ${prod.id === WAX_TREE_ID ? 'data-options-form="waxTreeColors"' : ''}
             ${topperPersonalization.isPersonalizedTopper(prod) ? 'data-options-form="topperPersonalization"' : ''}
+            ${prod.id === MINI_FLORAL_ID ? 'data-options-form="miniFloralColors"' : ''}
             ${prod.id === FLORAL_POT_ID ? 'data-options-form="floralPotModels"' : ''}
             ${prod.id === DAISY_ID ? 'data-options-form="daisyColors"' : ''}
             ${prod.id === BUTTERFLY_ID ? 'data-options-form="butterflyColors"' : ''}
@@ -1013,6 +1039,7 @@ ${prod.id === WOODEN_TREE_ID ? '<input type="hidden" id="productQuantity" value=
   <script src="/cart.js" defer></script>
   ${prod.id === WAX_TREE_ID ? '<script src="/wax-tree-color-options.js" defer></script>' : ''}
   ${topperPersonalization.isPersonalizedTopper(prod) ? '<script src="/topper-personalization.js" defer></script><script src="/topper-personalization-options.js" defer></script>' : ''}
+  ${prod.id === MINI_FLORAL_ID ? '<script src="/mini-floral-options.js" defer></script>' : ''}
   ${prod.id === FLORAL_POT_ID ? '<script src="/floral-pot-options.js" defer></script>' : ''}
   ${prod.id === DAISY_ID ? '<script src="/daisy-color-options.js" defer></script>' : ''}
   ${prod.id === BUTTERFLY_ID ? '<script src="/butterfly-color-options.js" defer></script>' : ''}
