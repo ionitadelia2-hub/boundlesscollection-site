@@ -1,0 +1,58 @@
+/* Category pages share the product pages' calm rose palette. */
+body[data-category-layout="refined"] #produse{padding-top:24px;padding-bottom:56px}
+body[data-category-layout="refined"] :is(.category-breadcrumb,.martisor-breadcrumb){font:400 .8rem/1.6 'Poppins',sans-serif;color:#79626e;margin:8px 0 20px;text-align:left}
+body[data-category-layout="refined"] :is(.category-breadcrumb,.martisor-breadcrumb) a{color:#87415f;text-decoration:none}
+body[data-category-layout="refined"] .category-hero{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:40px;align-items:center;padding:30px 36px;margin:0 0 28px;background:linear-gradient(115deg,#fff8fb,#f9ebf2);border:1px solid #efdae5;border-radius:24px;overflow:hidden}
+body[data-category-layout="refined"] .category-hero-text-only{grid-template-columns:1fr}
+body[data-category-layout="refined"] .category-eyebrow{font:600 .69rem/1.5 'Poppins',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#9a5677;margin:0 0 10px}
+body[data-category-layout="refined"] .category-hero .section-title{font-size:clamp(1.7rem,2.7vw,2.4rem);line-height:1.2;text-align:left;margin:0 0 14px;max-width:740px}
+body[data-category-layout="refined"] .category-hero-description{font:400 .94rem/1.8 'Poppins',sans-serif;color:#69545f;text-align:left;max-width:710px;margin:0 0 16px}
+body[data-category-layout="refined"] .category-browse-link{display:inline-flex;align-items:center;gap:12px;color:#84375e;text-decoration:none;font:600 .85rem/1.5 'Poppins',sans-serif;border-bottom:1px solid #d5a5bc;padding:4px 0}
+body[data-category-layout="refined"] .category-hero-photo{position:relative;display:block;width:100%;height:230px;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 8px 24px #88456313}
+body[data-category-layout="refined"] .category-hero-photo img{width:100%;height:100%;display:block;object-fit:contain}
+body[data-category-layout="refined"] .category-hero-photo>span{position:absolute;inset:auto 10px 10px;background:#ffffffed;border:1px solid #f0e2e8;border-radius:10px;padding:8px 12px;color:#694354;font:500 .72rem/1.4 'Poppins',sans-serif;display:flex;justify-content:space-between;gap:12px}
+body[data-category-layout="refined"] .category-tools{scroll-margin-top:94px;margin:22px 0}
+body[data-category-layout="refined"] .category-toolbar{display:flex;justify-content:space-between;align-items:end;gap:20px;padding:20px 0;border-top:1px solid #ebdce4;border-bottom:1px solid #ebdce4}
+body[data-category-layout="refined"] #categoryCount{font:500 .85rem/1.6 'Poppins',sans-serif;color:#765366;flex-shrink:0;margin:0 0 12px}
+body[data-category-layout="refined"] .category-toolbar-fields{display:flex;gap:14px;align-items:end;flex-wrap:wrap}
+body[data-category-layout="refined"] .category-toolbar label{display:grid;gap:6px;color:#6b5260;font:500 .72rem/1.5 'Poppins',sans-serif}
+body[data-category-layout="refined"] .category-toolbar :is(input,select){box-sizing:border-box;min-height:44px;background:#fff;border:1px solid #e4d1dc;border-radius:11px;padding:10px 13px;color:#4f3d48;font:400 .82rem/1.4 'Poppins',sans-serif;max-width:100%}
+body[data-category-layout="refined"] .category-search-label input{width:260px}
+body[data-category-layout="refined"] .category-pills{display:flex;flex-wrap:wrap;gap:8px;padding:18px 0 0}
+body[data-category-layout="refined"] .category-pills[hidden]{display:none}
+body[data-category-layout="refined"] :is(.category-pill,.sticker-filter,.filter .pill){box-sizing:border-box;border:1px solid #e7cbd9;background:#fff;color:#795165;padding:10px 16px;border-radius:999px;font:500 .8rem/1.4 'Poppins',sans-serif;min-height:42px;text-decoration:none;cursor:pointer}
+body[data-category-layout="refined"] :is(.category-pill[aria-pressed="true"],.sticker-filter.active,.filter .pill.active){background:#914064;border-color:#914064;color:#fff;box-shadow:0 4px 12px #91406414}
+body[data-category-layout="refined"] :is(.sticker-filter-wrap,.marturii-filter-wrap,.filter){margin:18px 0;text-align:left}
+body[data-category-layout="refined"] .sticker-filter-label{font:500 .8rem/1.5 'Poppins',sans-serif;color:#775768}
+body[data-category-layout="refined"] :is(.sticker-filters,.filter){display:flex;flex-wrap:wrap;gap:8px}
+body[data-category-layout="refined"] :is(.category-editorial,.seo-content,.category-guide,.martisor-guide,.christmas-collection-guide,.category-common-faq,.faq-section,.martisor-faq){box-sizing:border-box;max-width:100%;margin:36px 0!important;padding:clamp(22px,3vw,34px);border:1px solid #eddae4;border-radius:20px;background:#ffffffeb;text-align:left;box-shadow:0 7px 24px #783c5905}
+body[data-category-layout="refined"] :is(.category-editorial,.seo-content,.category-guide,.martisor-guide,.christmas-collection-guide,.category-common-faq,.faq-section,.martisor-faq) :is(p,li){font:400 .93rem/1.85 'Poppins',sans-serif;color:#61505a;overflow-wrap:anywhere}
+body[data-category-layout="refined"] :is(.category-editorial,.seo-content,.category-guide,.martisor-guide,.christmas-collection-guide,.category-common-faq,.faq-section,.martisor-faq) :is(h2,h3){line-height:1.35;text-align:left}
+body[data-category-layout="refined"] :is(.category-editorial,.seo-content,.category-guide,.martisor-guide,.christmas-collection-guide,.category-common-faq,.faq-section,.martisor-faq) h2{font-size:clamp(1.35rem,2.3vw,1.8rem)}
+body[data-category-layout="refined"] .category-editorial :is(.category-intro,.section-sub,.category-description,.section-note,.category-summary){max-width:100%;text-align:left}
+body[data-category-layout="refined"] .category-editorial .benefits-section{margin:24px 0;padding:0}
+body[data-category-layout="refined"] .category-editorial .benefit-card{border:1px solid #efdee7;background:#fff9fc;border-radius:14px;box-shadow:none;padding:18px;font:400 .85rem/1.7 'Poppins',sans-serif}
+body[data-category-layout="refined"] details{border-bottom:1px solid #ebdce4;padding:16px 0}
+body[data-category-layout="refined"] details:last-of-type{border-bottom:0}
+body[data-category-layout="refined"] summary{font:500 .94rem/1.7 'Poppins',sans-serif;color:#543d49;cursor:pointer}
+body[data-category-layout="refined"] summary::marker{color:#914064}
+body[data-category-layout="refined"] details p{margin:12px 0 0}
+body[data-category-layout="refined"] :is(input,select,button,summary,a):focus-visible{outline:3px solid #a34a76;outline-offset:3px}
+@media(max-width:760px){
+ body[data-category-layout="refined"] .category-hero{grid-template-columns:minmax(0,1fr) 170px;padding:24px;gap:22px;border-radius:20px}
+ body[data-category-layout="refined"] .category-hero-photo{height:185px}
+ body[data-category-layout="refined"] .category-toolbar{align-items:start;flex-direction:column;gap:8px}
+ body[data-category-layout="refined"] #categoryCount{margin:0}
+ body[data-category-layout="refined"] .category-toolbar-fields{width:100%}
+ body[data-category-layout="refined"] .category-toolbar-fields label{flex:1;min-width:0}
+ body[data-category-layout="refined"] .category-toolbar :is(input,select){width:100%;min-width:0}
+}
+@media(max-width:520px){
+ body[data-category-layout="refined"] .category-hero{grid-template-columns:1fr;padding:22px;gap:18px}
+ body[data-category-layout="refined"] .category-hero-photo{height:160px;width:100%;background:#fff}
+ body[data-category-layout="refined"] .category-hero-photo img{object-fit:contain}
+ body[data-category-layout="refined"] .category-toolbar-fields{display:grid;grid-template-columns:1fr;gap:12px}
+ body[data-category-layout="refined"] .category-pills{gap:7px}
+ body[data-category-layout="refined"] .category-pill{padding:9px 13px}
+ body[data-category-layout="refined"] :is(.category-editorial,.seo-content,.category-guide,.martisor-guide,.christmas-collection-guide,.category-common-faq,.faq-section,.martisor-faq){border-radius:16px;margin:26px 0!important;padding:21px}
+}

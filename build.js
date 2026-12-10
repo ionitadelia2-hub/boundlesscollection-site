@@ -17,6 +17,7 @@ const christmasSeo = require("./content/christmas-seo.json");
 const { FAMILY_STOCKING_ID, expandFamilyStockingVariants } = require("./family-stocking-variants.js");
 const topperPersonalization = require("./topper-personalization.js");
 const productDetails = require("./product-details.js");
+const categoryPages = require("./category-page.js");
 
 const ROOT = __dirname;                         // rădăcina repo-ului
 const OUT  = path.join(ROOT, "public");         // directorul servit de hosting (web root)
@@ -37,7 +38,7 @@ const GOOGLE_TAG = `
 
 
 function versionCatalogAssets(html) {
-  return html.replace(/(href|src)=(["'])\/(style\.css|product-page\.css|script\.js|navigation\.js)(?:\?[^"']*)?\2/g, (match, attribute, quote, filename) => {
+  return html.replace(/(href|src)=(["'])\/(style\.css|product-page\.css|category-page\.css|category-catalog\.js|script\.js|navigation\.js)(?:\?[^"']*)?\2/g, (match, attribute, quote, filename) => {
     const source = path.join(ROOT, filename);
     if (!fs.existsSync(source)) return match;
     const version = crypto.createHash("sha256").update(fs.readFileSync(source)).digest("hex").slice(0, 12);
@@ -1420,6 +1421,7 @@ processedHtml = injectGoogleTag(
   entry
 );
 processedHtml = injectProductSubtotal(processedHtml);
+processedHtml = categoryPages.enhance(processedHtml, entry, products);
 processedHtml = versionCatalogAssets(refineNavigation(injectLiveChat(processedHtml)));
 
       ensureDir(path.dirname(d));

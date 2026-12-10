@@ -23,6 +23,7 @@
   const filterBtns = $$('.filter .pill, .sticker-filter');
 let PRODUCTS = [];
 let activeFilter = 'toate';
+let categoryExperience = null;
 
 // Filtre speciale pagina Marturii
 let activeMarturiiEvent = 'toate';
@@ -579,7 +580,7 @@ if (filterKey === 'tricouri scolare') {
     if (!grid) return;
     const term = norm(q?.value || '');
 
-    const filtered = PRODUCTS.filter((p) => {
+    let filtered = PRODUCTS.filter((p) => {
       const hay = norm([p.title, p.desc, p.category, ...(p.tags || [])].join(' '));
       const hitTerm = !term || hay.includes(term);
 
@@ -620,11 +621,15 @@ if (PAGE_FILTER === 'stickere oglinda') {
       return hitTerm && hitCatToggle && hitPage;
     });
 
+    if (categoryExperience) {
+      filtered = categoryExperience.apply(filtered);
+      categoryExperience.update(filtered.length);
+    }
     const visible = PAGINATION_ENABLED ? filtered.slice(0, visibleCount) : filtered;
 
     grid.innerHTML = visible.length
       ? visible.map(card).join('')
-      : emptyState('Nu am găsit produse pentru această categorie.');
+      : emptyState(categoryExperience ? 'Nu am găsit produse pentru selecția ta. Încearcă altă căutare sau modifică filtrele.' : 'Nu am găsit produse pentru această categorie.');
 
     if (loadMoreBtn) {
       const hasMore = PAGINATION_ENABLED && filtered.length > visibleCount;
@@ -746,6 +751,10 @@ if (PAGE_FILTER === 'stickere oglinda') {
     if (grid) {
       await loadProducts();
       updateChristmasFilters();
+      if (PAGE_FILTER && window.CategoryCatalog) {
+        const collection = PRODUCTS.filter(p => matchesCategoryGroup(p.categoryKey, PAGE_FILTER, p.tagsKey) && (!window.WOODEN_ORNAMENT_COLLECTION || christmasProductType(p) === "globuri lemn"));
+        categoryExperience = window.CategoryCatalog.mount({grid, products: collection, category: PAGE_FILTER, onChange: render});
+      }
       render();
 
       if (loadMoreBtn) {
