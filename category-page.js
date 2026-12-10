@@ -1,5 +1,6 @@
 'use strict';
 const {normalize}=require('./category-catalog.js');
+const categoryCopy=require('./content/category-copy.json');
 const esc=value=>String(value||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const text=html=>html.replace(/<[^>]*>/g,' ').replace(/&amp;/g,'&').replace(/&nbsp;/g,' ').replace(/\s+/g,' ').replace(/\s+([,.;:!?])/g,'$1').trim();
 // Balanced blocks preserve existing editorial markup, lists and links.
@@ -26,7 +27,7 @@ function enhance(html,filename,products){
  const categoryMatch=/window\.PAGE_CATEGORY\s*=\s*['"]([^'"]+)['"]/.exec(html);
  if(!categoryMatch||filename==='index.html'||!/<div\b[^>]*id=["']grid["']/.test(html)||html.includes('id="categoryTools"'))return html;
  const category=normalize(categoryMatch[1]),h1=/<h1\b[^>]*>[\s\S]*?<\/h1>/i.exec(html);if(!h1)return html;
- const title=text(h1[0]),items=collection(products,category,filename);
+ const title=text(h1[0]),items=collection(products,category,filename),copy=categoryCopy[filename];
  let moved=[];
  // Keep the first introduction concise; preserve its full content below the catalog.
  const after=html.slice(h1.index+h1[0].length),introMatch=/^\s*(?:<!--[\s\S]*?-->\s*)*<(p|div)\b[^>]*class=["'][^"']*(?:section-sub|category-intro|category-description)[^"']*["'][^>]*>/i.exec(after);
@@ -39,10 +40,13 @@ function enhance(html,filename,products){
      const allText=text(raw),sentences=allText.split(/(?<=[.!?])\s+(?=[A-ZĂÂÎȘȚ„])/u);
      const short=sentences[0]&&sentences[0].length<340?sentences[0]:allText;
      intro='<p class="category-hero-description">'+esc(short)+'</p>';
-     if(text(introBlock.html)!==short||/<a\b/i.test(introBlock.html))moved.push('<div class="category-editorial-copy">'+introBlock.html+'</div>');
+     if(copy){
+       if(introMatch[1].toLowerCase()==='div'&&first){const remainder=introBlock.html.replace(first[0],'');if(text(remainder))moved.push('<div class="category-editorial-copy">'+remainder+'</div>');}
+     }else if(text(introBlock.html)!==short||/<a\b/i.test(introBlock.html))moved.push('<div class="category-editorial-copy">'+introBlock.html+'</div>');
      consume=introBlock.end-h1.index;
    }
  }
+ if(copy){intro='<p class="category-hero-description">'+esc(copy[1])+'</p>';moved.push('<div class="category-editorial-copy"><h2>Cum alegi modelul potrivit</h2><p>'+esc(copy[2])+'</p></div>');}
  const chosen=(category==='martisor'?items.find(p=>p.id==='martisor-margareta-variat-001'):null)||items.find(p=>p.images&&p.images.length);
  const photo=chosen&&chosen.images&&chosen.images[0];
  const crumb=/aria-label=["'](?:Fir de navigare|Breadcrumb)["']/i.test(html)?'':'<nav class="category-breadcrumb" aria-label="Fir de navigare"><a href="/">Acasă</a><span aria-hidden="true"> / </span><span aria-current="page">'+esc(title)+'</span></nav>';
@@ -71,6 +75,18 @@ function enhance(html,filename,products){
    html=html.slice(0,insert)+faq+html.slice(insert);
  }
  html=html.replace('</head>','<link rel="stylesheet" href="/category-page.css">\n<script defer src="/category-catalog.js"></script>\n</head>');
+ if(copy){
+   let hasDescription=false;
+   html=html.replace(/<meta\b[^>]*>/gi,tag=>{
+     if(!/(?:name|property)=["'](?:description|og:description|twitter:description)["']/i.test(tag))return tag;
+     if(/name=["']description["']/i.test(tag))hasDescription=true;
+     return /content=["'][^"']*["']/i.test(tag)?tag.replace(/content=(["'])([\s\S]*?)\1/i,'content="'+esc(copy[0])+'"'):tag;
+   });
+   if(!hasDescription)html=html.replace('</head>','<meta name="description" content="'+esc(copy[0])+'">\n</head>');
+   html=html.replace(/(<script\b[^>]*type=["']application\/ld\+json["'][^>]*>)([\s\S]*?)(<\/script>)/gi,(full,open,json,close)=>{
+     try{const data=JSON.parse(json);function visit(value){if(!value||typeof value!=='object')return;if(['CollectionPage','WebPage'].includes(value['@type']))value.description=copy[0];Object.values(value).forEach(item=>{if(typeof item==='object')visit(item);});}visit(data);return open+JSON.stringify(data).replace(/</g,'\\u003c')+close;}catch{return full;}
+   });
+ }
  return html;
 }
 module.exports={enhance,collection};

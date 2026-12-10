@@ -18,6 +18,7 @@ const { FAMILY_STOCKING_ID, expandFamilyStockingVariants } = require("./family-s
 const topperPersonalization = require("./topper-personalization.js");
 const productDetails = require("./product-details.js");
 const categoryPages = require("./category-page.js");
+const catalogSeo = require("./catalog-seo.js");
 
 const ROOT = __dirname;                         // rădăcina repo-ului
 const OUT  = path.join(ROOT, "public");         // directorul servit de hosting (web root)
@@ -446,7 +447,7 @@ function pageTemplate(prod) {
         ? { title: "Mărțișor bujorel – wax melt parfumat, 10 g", description: "Mărțișor bujorel roz handmade, wax melt din ceară parfumată, 10 g, 7 × 9 cm. Ambalat cu mesaj de primăvară și șnur alb-roșu, gata de oferit." }
         : prod.category === "craciun" ? christmasSeo[prod.id] : null;
   const seoTitle = esc(seo?.title || prod.title || "");
-  const desc = esc(seo?.description || descPlain);
+  const desc = esc(catalogSeo.meta(prod));
   const descHtml = productDetails.render(prod);
   const priceStr = Number(prod.price || 0).toFixed(2);
   const price = priceStr + " RON";
