@@ -204,15 +204,15 @@
       
       <div class="cart-summary" id="cart-summary" style="display: none;">
         <div class="summary-row">
-  Produse: <span id="cart-subtotal-val">0.00</span> RON
+  <span>Produse</span><strong class="order-number"><span id="cart-subtotal-val">0,00</span> RON</strong>
 </div>
 
 <div class="summary-row">
-  Livrare: <span id="cart-shipping-val">30.00</span> RON
+  <span>Livrare</span><strong class="order-number"><span id="cart-shipping-val">30,00</span> RON</strong>
 </div>
 
 <div class="cart-total">
-  Total comandă: <span id="cart-total-val">0.00</span> RON
+  <span>Total comandă</span><strong class="order-number"><span id="cart-total-val">0,00</span> RON</strong>
 </div>
 
 <p id="cart-payment-note" style="font-size:0.88rem;color:#666;line-height:1.6;margin:-12px 0 22px;">
@@ -342,9 +342,9 @@ if (item.quantity < minQuantity) {
         const totalFinal = subtotal + taxaTransport;
 
         // Actualizăm doar valorile din text, fără să distrugem elementele HTML
-        document.getElementById("cart-subtotal-val").textContent = subtotal.toFixed(2);
-        document.getElementById("cart-shipping-val").textContent = taxaTransport.toFixed(2);
-        document.getElementById("cart-total-val").textContent = totalFinal.toFixed(2);
+        document.getElementById("cart-subtotal-val").textContent = subtotal.toLocaleString("ro-RO", {minimumFractionDigits:2,maximumFractionDigits:2});
+        document.getElementById("cart-shipping-val").textContent = taxaTransport.toLocaleString("ro-RO", {minimumFractionDigits:2,maximumFractionDigits:2});
+        document.getElementById("cart-total-val").textContent = totalFinal.toLocaleString("ro-RO", {minimumFractionDigits:2,maximumFractionDigits:2});
     }
 
     function changeQty(index, delta) {

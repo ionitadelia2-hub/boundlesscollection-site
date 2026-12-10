@@ -1021,19 +1021,19 @@ summaryText +=
       document.getElementById(
   "checkout-subtotal-row"
 ).innerHTML =
-  `<span>Produse</span><strong>${subtotal.toFixed(2)} RON</strong>`;
+  `<span>Produse</span><strong>${OrderSummary.money(subtotal)}</strong>`;
 
 
       document.getElementById(
   "checkout-shipping-row"
 ).innerHTML =
-  `<span>Livrare</span><strong>${taxaTransport.toFixed(2)} RON</strong>`;
+  `<span>Livrare</span><strong>${OrderSummary.money(taxaTransport)}</strong>`;
 
 
       document.getElementById(
         "checkout-total"
       ).textContent =
-        totalFinal.toFixed(2);
+        totalFinal.toLocaleString("ro-RO", {minimumFractionDigits:2,maximumFractionDigits:2});
 
 
       document.getElementById(

@@ -38,3 +38,5 @@ body[data-order-flow]{background:linear-gradient(180deg,#fff,#fff6fa);color:#493
 [data-order-flow] #order-receipt .summary-row{display:flex;justify-content:space-between;gap:20px}
 [data-order-flow] :is(a,button,input,select,textarea):focus-visible{outline:3px solid #a34a76;outline-offset:3px}
 @media(max-width:650px){[data-order-flow] .cart-page-container{padding:16px;margin:20px auto}[data-order-flow] .cart-summary{max-width:100%;padding:20px}[data-order-flow] .cart-item{grid-template-columns:74px minmax(0,1fr);padding:16px;gap:12px}[data-order-flow] .cart-item img{width:74px;height:74px}[data-order-flow] .cart-item .item-actions{grid-column:1/-1;width:100%}[data-order-flow] .item-actions{flex-wrap:wrap}[data-order-flow] .cart-item{display:grid}[data-order-flow] .checkout-container{padding:0 14px}[data-order-flow] .flow-steps{gap:6px}[data-order-flow] .flow-steps li{padding:6px 10px;font-size:.72rem}}
+
+[data-order-flow] .order-number{white-space:nowrap;color:#60384d}
