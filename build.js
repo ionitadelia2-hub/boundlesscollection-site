@@ -16,6 +16,7 @@ const { BUTTERFLY_ID, BUTTERFLY_COLORS, expandButterflyColors } = require("./but
 const christmasSeo = require("./content/christmas-seo.json");
 const { FAMILY_STOCKING_ID, expandFamilyStockingVariants } = require("./family-stocking-variants.js");
 const topperPersonalization = require("./topper-personalization.js");
+const productDetails = require("./product-details.js");
 
 const ROOT = __dirname;                         // rădăcina repo-ului
 const OUT  = path.join(ROOT, "public");         // directorul servit de hosting (web root)
@@ -36,7 +37,7 @@ const GOOGLE_TAG = `
 
 
 function versionCatalogAssets(html) {
-  return html.replace(/(href|src)=(["'])\/(style\.css|script\.js|navigation\.js)(?:\?[^"']*)?\2/g, (match, attribute, quote, filename) => {
+  return html.replace(/(href|src)=(["'])\/(style\.css|product-page\.css|script\.js|navigation\.js)(?:\?[^"']*)?\2/g, (match, attribute, quote, filename) => {
     const source = path.join(ROOT, filename);
     if (!fs.existsSync(source)) return match;
     const version = crypto.createHash("sha256").update(fs.readFileSync(source)).digest("hex").slice(0, 12);
@@ -445,7 +446,7 @@ function pageTemplate(prod) {
         : prod.category === "craciun" ? christmasSeo[prod.id] : null;
   const seoTitle = esc(seo?.title || prod.title || "");
   const desc = esc(seo?.description || descPlain);
-  const descHtml = formatProductDesc(descPlain);
+  const descHtml = productDetails.render(prod);
   const priceStr = Number(prod.price || 0).toFixed(2);
   const price = priceStr + " RON";
 
@@ -668,6 +669,8 @@ function pageTemplate(prod) {
       <div class="hero-text">
         <h1 class="product-title">${title}</h1>
         <p class="price price-badge">${price}</p>
+        ${productDetails.teaser(prod)}
+        <a class="product-detail-jump" href="#productDetails">Vezi descrierea și caracteristicile ↓</a>
         ${prod.min_quantity > 1
   ? `<p class="min-order">Comandă minimă: <strong>${prod.min_quantity} buc.</strong></p>`
   : ""
@@ -912,7 +915,7 @@ ${prod.id === WOODEN_TREE_ID ? '<input type="hidden" id="productQuantity" value=
 </div>
         `}
 
-        <div class="actions" style="display: flex; gap: 12px; flex-wrap: wrap; margin-top: 20px;">
+        <div class="actions product-purchase-actions" style="display: flex; gap: 12px; flex-wrap: wrap; margin-top: 20px;">
           <a class="btn" href="/index.html#produse" id="backBtn" style="border: 1px solid #ccc; padding: 10px 20px; text-decoration: none; border-radius: 4px; color: #333; font-family: 'Poppins', sans-serif;">← Înapoi</a>
           
           <button 
@@ -947,9 +950,10 @@ ${prod.id === WOODEN_TREE_ID ? '<input type="hidden" id="productQuantity" value=
             Întreabă pe WhatsApp
           </a>
         </div>
-        <div class="product-description" style="margin-top:24px">
-          ${descHtml}
-        </div>
+      </div>
+    </section>
+    <div class="product-description">
+      ${descHtml}
 
         ${["martisor-fluturas-celofan-001", "martisor-bujorel-celofan-001"].includes(prod.id) ? `
         <section class="wax-melt-use" aria-labelledby="waxMeltUseTitle" style="margin-top:24px;text-align:left">
@@ -970,9 +974,7 @@ ${prod.id === WOODEN_TREE_ID ? '<input type="hidden" id="productQuantity" value=
           </ul>
         </section>` : ""}
 
-        <div class="tags">${(prod.tags || []).map(t => `<span class="tag">${esc(t)}</span>`).join("")}</div>
-      </div>
-    </section>
+    </div>
   </main>
 
   <footer><div class="container footer-inner">
