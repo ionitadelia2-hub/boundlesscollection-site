@@ -537,49 +537,35 @@ if (filterKey === 'tricouri scolare') {
 };
 
   // ===== Card produs =====
+  const escapeCard = (value) => String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
   function card(p) {
+    const title = escapeCard(p.title);
     const imgs = Array.isArray(p.images) && p.images.length ? p.images : ['/images/preview.jpg'];
     const hasMany = imgs.length > 1;
-
-    const slides = imgs
-      .map((src, i) => `<img src="${src}" alt="${p.title} – imagine ${i + 1}" class="slide ${i === 0 ? 'is-active' : ''}" loading="lazy" decoding="async">`)
-      .join('');
-
-    const dots = hasMany
-      ? `<div class="slider-dots">${imgs.map((_, i) => `<i class="${i === 0 ? 'is-active' : ''}"></i>`).join('')}</div>`
-      : '';
-
-    const nav = hasMany
-      ? `<div class="slider-nav">
-           <button class="prev" type="button" aria-label="Imagine anterioară">‹</button>
-           <button class="next" type="button" aria-label="Imagine următoare">›</button>
-         </div>`
-      : '';
-
     const href = `/p/${encodeURIComponent(p.slug || slug(p.title))}.html`;
-
+    const hasPrice = Number.isFinite(p.price) && p.price > 0;
+    const colorChoice = ['martisor-margareta-variat-001', 'martisor-fluturas-celofan-001', 'vedere-craciun-wax-melt-bradut'].includes(p.id);
+    const action = colorChoice ? 'Alege culoarea' : /personalizat/i.test(p.title) ? 'Personalizează' : 'Vezi produsul';
+    const intro = String(p.desc || '').split('Caracteristici:')[0].trim();
+    const slides = imgs.map((src,i) => `<img src="${escapeCard(src)}" alt="${title} – imagine ${i+1}" class="slide ${i===0?'is-active':''}" loading="lazy" decoding="async" width="600" height="600">`).join('');
+    const dots = hasMany ? `<div class="slider-dots" aria-hidden="true">${imgs.map((_,i)=>`<i class="${i===0?'is-active':''}"></i>`).join('')}</div>` : '';
+    const nav = hasMany ? `<div class="slider-nav"><button class="prev" type="button" aria-label="Imagine anterioară pentru ${title}">‹</button><button class="next" type="button" aria-label="Imagine următoare pentru ${title}">›</button></div>` : '';
     return `
-    <article class="item" data-id="${p.id || ''}">
-      <a class="card-link" href="${href}" aria-label="Vezi detalii ${p.title}">
-        <div class="media">
-          <div class="slide-track" data-index="0">${slides}</div>
-          ${nav}
-          ${dots}
-        </div>
-
+    <article class="item catalog-card" data-id="${escapeCard(p.id)}">
+      <div class="media">
+        <a class="catalog-photo-link" href="${href}" aria-label="Vezi ${title}"><div class="slide-track" data-index="0">${slides}</div></a>
+        ${nav}${dots}
+      </div>
+      <a class="card-link" href="${href}" aria-label="Vezi detalii ${title}">
         <div class="content">
-          <div style="display:flex;justify-content:space-between;align-items:center;gap:.6rem;flex-wrap:wrap">
-            <h3 style="margin:0;font-size:1rem">${p.title}</h3>
-            ${p.category ? `<span class="pill">${p.category}</span>` : ``}
-          </div>
-          ${p.desc ? `<p class="muted" style="margin:.25rem 0 .6rem">${p.desc}</p>` : ``}
-          <div class="price">${money(p.price)}</div>
+          <h3 class="catalog-title" title="${title}">${title}</h3>
+          ${intro ? `<p class="muted catalog-excerpt">${escapeCard(intro)}</p>` : ''}
+          <div class="price">${hasPrice ? escapeCard(new Intl.NumberFormat('ro-RO', {style:'currency',currency:'RON'}).format(p.price)) : 'Preț la cerere'}</div>
         </div>
       </a>
-
       <div class="actions">
-        <button class="btn" type="button" data-act="share">Distribuie</button>
-        <button class="btn primary" type="button" data-act="inquire">Solicită ofertă</button>
+        ${hasPrice ? `<a class="btn primary catalog-cta" href="${href}" aria-label="${action}: ${title}">${action}<span aria-hidden="true">→</span></a>` : `<button class="btn primary catalog-cta" type="button" data-act="inquire">Cere o ofertă<span aria-hidden="true">→</span></button>`}
+        <button class="btn catalog-share" type="button" data-act="share" aria-label="Distribuie ${title}" title="Distribuie produsul"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 10.5 6.8-4M8.6 13.5l6.8 4"/></svg></button>
       </div>
     </article>`;
   }
@@ -665,9 +651,9 @@ if (PAGE_FILTER === 'stickere oglinda') {
       const slides = $$('.slide', track);
       if (slides.length <= 1) return;
 
-      const dots = track.parentElement.querySelectorAll('.slider-dots i');
-      const prev = track.parentElement.querySelector('.prev');
-      const next = track.parentElement.querySelector('.next');
+      const dots = track.closest('.media').querySelectorAll('.slider-dots i');
+      const prev = track.closest('.media').querySelector('.prev');
+      const next = track.closest('.media').querySelector('.next');
 
       const setIndex = (i) => {
         const n = slides.length;
