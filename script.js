@@ -632,7 +632,7 @@ if (PAGE_FILTER === 'stickere oglinda') {
     }
 
     // Acțiuni card
-    grid.querySelectorAll('.actions .btn').forEach((btn) => {
+    grid.querySelectorAll('.actions button[data-act]').forEach((btn) => {
       btn.addEventListener('click', (e) => {
         e.preventDefault();
         e.stopPropagation();
