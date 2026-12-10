@@ -15,6 +15,7 @@ const { DAISY_ID, DAISY_COLORS, expandDaisyColors } = require("./daisy-color-var
 const { BUTTERFLY_ID, BUTTERFLY_COLORS, expandButterflyColors } = require("./butterfly-color-variants.js");
 const christmasSeo = require("./content/christmas-seo.json");
 const { FAMILY_STOCKING_ID, expandFamilyStockingVariants } = require("./family-stocking-variants.js");
+const topperPersonalization = require("./topper-personalization.js");
 
 const ROOT = __dirname;                         // rădăcina repo-ului
 const OUT  = path.join(ROOT, "public");         // directorul servit de hosting (web root)
@@ -721,6 +722,27 @@ ${prod.id === BUTTERFLY_ID ? `
     </fieldset>
   </form>` : ""}
 
+
+  ${topperPersonalization.isPersonalizedTopper(prod) ? `
+  <form id="topperPersonalization" style="margin:22px 0;text-align:left">
+    <fieldset style="border:1px solid #edd5df;border-radius:14px;padding:18px;margin:0;min-width:0;background:#fffafb">
+      <legend style="padding:0 6px;font-weight:600">Personalizarea topperului</legend>
+      <style>
+        .topper-personalization-fields{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:14px}
+        .topper-personalization-fields label{display:block;font-weight:600;margin-bottom:8px;font-size:.95rem}
+        .topper-personalization-fields input{box-sizing:border-box;width:100%;min-height:44px;padding:12px;border:1px solid #d6bdc9;border-radius:9px;background:#fff;font:inherit}
+        .topper-personalization-fields input:focus-visible{outline:2px solid #85435f;outline-offset:2px}
+        @media(max-width:480px){.topper-personalization-fields{grid-template-columns:1fr}}
+      </style>
+      <div class="topper-personalization-fields">
+        <div><label for="topperName">Numele de pe topper *</label><input id="topperName" name="topperName" type="text" required maxlength="60" autocomplete="given-name" placeholder="Ex.: Sofia" aria-describedby="topperPersonalizationHelp"></div>
+        <div><label for="topperAge">Vârsta (ani) *</label><input id="topperAge" name="topperAge" type="number" inputmode="numeric" min="1" max="120" step="1" required placeholder="Ex.: 8" aria-describedby="topperPersonalizationHelp"></div>
+      </div>
+      <p id="topperPersonalizationHelp" style="margin:12px 0 0;font-size:.85rem;line-height:1.6">Scrie numele exact cum dorești să apară. Personalizarea este inclusă în preț. Pentru alt nume sau altă vârstă, completează din nou și adaugă separat în coș.</p>
+      <p id="topperPersonalizationPreview" role="status" aria-live="polite" style="margin:10px 0 0;font-size:.9rem;color:#75435a">Completează numele și vârsta pentru personalizare.</p>
+    </fieldset>
+  </form>` : ""}
+
   ${prod.id === WAX_TREE_ID ? `
   <form id="waxTreeColors" data-variants="${esc(JSON.stringify(expandWaxTreeColors(prod)))}" style="text-align:left;margin:20px 0">
     <label for="waxTreeColor" style="display:block;font-weight:600;margin-bottom:8px">Culoare brăduț</label>
@@ -905,6 +927,7 @@ ${prod.id === WOODEN_TREE_ID ? '<input type="hidden" id="productQuantity" value=
             ${prod.photo_required ? 'data-options-form="photoOrnamentOptions" disabled' : ''}
             ${isFreshener(prod) ? 'data-options-form="freshenerOptions"' : ''}
             ${prod.id === WAX_TREE_ID ? 'data-options-form="waxTreeColors"' : ''}
+            ${topperPersonalization.isPersonalizedTopper(prod) ? 'data-options-form="topperPersonalization"' : ''}
             ${prod.id === DAISY_ID ? 'data-options-form="daisyColors"' : ''}
             ${prod.id === BUTTERFLY_ID ? 'data-options-form="butterflyColors"' : ''}
             data-id="${esc(prod.id)}"
@@ -959,6 +982,7 @@ ${prod.id === WOODEN_TREE_ID ? '<input type="hidden" id="productQuantity" value=
 
   <script src="/cart.js" defer></script>
   ${prod.id === WAX_TREE_ID ? '<script src="/wax-tree-color-options.js" defer></script>' : ''}
+  ${topperPersonalization.isPersonalizedTopper(prod) ? '<script src="/topper-personalization.js" defer></script><script src="/topper-personalization-options.js" defer></script>' : ''}
   ${prod.id === DAISY_ID ? '<script src="/daisy-color-options.js" defer></script>' : ''}
   ${prod.id === BUTTERFLY_ID ? '<script src="/butterfly-color-options.js" defer></script>' : ''}
   ${prod.id === FAMILY_STOCKING_ID ? '<script src="/family-stocking-options.js" defer></script>' : ''}
@@ -1323,6 +1347,7 @@ function main() {
       google_product_category: gpc,
       material,
       min_quantity,
+      ...topperPersonalization.settings({ id, title, desc: r.desc || "" }),
       ...(id === "glob-lemn-primul-craciun-bebe" ? { personalization_required: true, personalization_label: "Nume" } : {}),
       ...(id === "glob-lemn-dinozaur-nume" ? { personalization_required: true, personalization_label: "Nume" } : {}),
       ...(id === "glob-lemn-om-zapada-nume" ? { personalization_required: true, personalization_label: "Nume" } : {}),

@@ -9,6 +9,7 @@ import waxTreeColors from "../wax-tree-colors.js";
 import daisyColors from "../daisy-color-variants.js";
 import butterflyColors from "../butterfly-color-variants.js";
 import familyStockingVariants from "../family-stocking-variants.js";
+import topperPersonalization from "../topper-personalization.js";
 
 const catalog = JSON.parse(
   readFileSync(
@@ -86,7 +87,12 @@ for (const [orderProductIndex, item] of products.entries()) {
       error: "Alege tematica fiecărei caricaturi pe pagina produsului și adaugă din nou produsul în coș."
     });
   }
-  const productName = product?.personalization_required && typeof item?.personalization === "string"
+  const isTopper = topperPersonalization.isPersonalizedTopper(product);
+  const topperDetails = isTopper ? topperPersonalization.parse(item?.personalization) : null;
+  if (isTopper && !topperDetails) {
+    return res.status(400).json({ ok: false, error: "Completează numele și vârsta pe pagina fiecărui topper și adaugă-l din nou în coș." });
+  }
+  const productName = isTopper ? topperDetails.text : product?.personalization_required && typeof item?.personalization === "string"
     ? item.personalization.trim().replace(/\s+/g, " ")
     : "";
   if (product?.personalization_required && (!productName || productName.length > (product.personalization_max_length || 40) || /[\u0000-\u001f\u007f]/.test(productName))) {

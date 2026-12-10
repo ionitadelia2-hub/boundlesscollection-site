@@ -33,7 +33,7 @@
     "price": 35,
     "category": "toppere tort",
     "product_type": "toppere tort",
-    "desc": "Set de 7 toppere pentru tort cu Gabby și prietenii ei: topper central cu căsuța, curcubeul, numele și cifra aniversară, Gabby în picioare, Pandy Paws, Cakey Cat, mașinuța mov, MerCat și Kitty Fairy. Caracteristici: Material: Carton foto glossy 230 g/m² | Realizare: Imprimare într-un singur strat și decupare pe contur | Montare: Pe bețișoare | Conținut: 7 piese | Topper central: 10 cm lățime | Gabby în picioare: 9 cm înălțime | Pandy Paws: 7 cm înălțime | Cakey Cat: 4,5 cm înălțime | Mașinuța mov: 6 cm lățime | MerCat: 5,5 cm înălțime | Kitty Fairy: 5,5 cm înălțime | Dimensiuni fără bețișoare | Personalizare cu nume și vârstă inclusă | Realizat la comandă | Preț pentru întregul set. După plasarea comenzii, te contactăm pentru a confirma numele și vârsta dorite. Numele „Sofia” și cifra 8 din fotografie sunt exemple de personalizare. Tortul și decorul din fotografie sunt elemente de prezentare.",
+    "desc": "Set de 7 toppere pentru tort cu Gabby și prietenii ei: topper central cu căsuța, curcubeul, numele și cifra aniversară, Gabby în picioare, Pandy Paws, Cakey Cat, mașinuța mov, MerCat și Kitty Fairy. Caracteristici: Material: Carton foto glossy 230 g/m² | Realizare: Imprimare într-un singur strat și decupare pe contur | Montare: Pe bețișoare | Conținut: 7 piese | Topper central: 10 cm lățime | Gabby în picioare: 9 cm înălțime | Pandy Paws: 7 cm înălțime | Cakey Cat: 4,5 cm înălțime | Mașinuța mov: 6 cm lățime | MerCat: 5,5 cm înălțime | Kitty Fairy: 5,5 cm înălțime | Dimensiuni fără bețișoare | Personalizare cu nume și vârstă inclusă | Realizat la comandă | Preț pentru întregul set. Completează numele și vârsta în câmpurile de pe pagină înainte de a adăuga setul în coș. Numele „Sofia” și cifra 8 din fotografie sunt exemple de personalizare. Tortul și decorul din fotografie sunt elemente de prezentare.",
     "images": [
       "/images/toppere/set-toppere-tort-gabby-personalizat.jpg"
     ],
@@ -55,7 +55,10 @@
     "google_product_category": "Arts & Entertainment > Party & Celebration > Party Supplies",
     "material": "",
     "min_quantity": 1,
-    "mpn": ""
+    "mpn": "",
+    "personalization_required": true,
+    "personalization_label": "Personalizare",
+    "personalization_max_length": 100
   },
   {
     "id": "vedere-craciun-wax-melt-fulg-magie",
@@ -17067,7 +17070,10 @@
     "google_product_category": "Arts & Entertainment > Party & Celebration > Party Supplies",
     "material": "",
     "min_quantity": 1,
-    "mpn": ""
+    "mpn": "",
+    "personalization_required": true,
+    "personalization_label": "Personalizare",
+    "personalization_max_length": 100
   },
   {
     "id": "set-toppere-tort-bluey-personalizat",
@@ -17095,7 +17101,10 @@
     "google_product_category": "Arts & Entertainment > Party & Celebration > Party Supplies",
     "material": "",
     "min_quantity": 1,
-    "mpn": ""
+    "mpn": "",
+    "personalization_required": true,
+    "personalization_label": "Personalizare",
+    "personalization_max_length": 100
   },
   {
     "id": "set-toppere-tort-roblox-personalizat",
@@ -17123,7 +17132,10 @@
     "google_product_category": "Arts & Entertainment > Party & Celebration > Party Supplies",
     "material": "",
     "min_quantity": 1,
-    "mpn": ""
+    "mpn": "",
+    "personalization_required": true,
+    "personalization_label": "Personalizare",
+    "personalization_max_length": 100
   },
   {
     "id": "set-toppere-tort-fortnite-personalizat",
@@ -17151,7 +17163,10 @@
     "google_product_category": "Arts & Entertainment > Party & Celebration > Party Supplies",
     "material": "",
     "min_quantity": 1,
-    "mpn": ""
+    "mpn": "",
+    "personalization_required": true,
+    "personalization_label": "Personalizare",
+    "personalization_max_length": 100
   },
   {
     "id": "set-toppere-tort-gumball-personalizat",
@@ -17180,7 +17195,10 @@
     "google_product_category": "Arts & Entertainment > Party & Celebration > Party Supplies",
     "material": "",
     "min_quantity": 1,
-    "mpn": ""
+    "mpn": "",
+    "personalization_required": true,
+    "personalization_label": "Personalizare",
+    "personalization_max_length": 100
   },
   {
     "id": "set-toppere-tort-my-little-pony-personalizat",
@@ -17209,7 +17227,10 @@
     "google_product_category": "Arts & Entertainment > Party & Celebration > Party Supplies",
     "material": "",
     "min_quantity": 1,
-    "mpn": ""
+    "mpn": "",
+    "personalization_required": true,
+    "personalization_label": "Personalizare",
+    "personalization_max_length": 100
   },
   {
     "id": "set-toppere-tort-aventura-jucariilor-personalizat",
@@ -17239,7 +17260,10 @@
     "google_product_category": "Arts & Entertainment > Party & Celebration > Party Supplies",
     "material": "",
     "min_quantity": 1,
-    "mpn": ""
+    "mpn": "",
+    "personalization_required": true,
+    "personalization_label": "Personalizare",
+    "personalization_max_length": 100
   },
   {
     "id": "set-toppere-tort-masha-si-ursul-personalizat",
@@ -17262,7 +17286,10 @@
     "google_product_category": "Arts & Entertainment > Party & Celebration > Party Supplies",
     "material": "",
     "min_quantity": 1,
-    "mpn": ""
+    "mpn": "",
+    "personalization_required": true,
+    "personalization_label": "Personalizare",
+    "personalization_max_length": 100
   },
   {
     "id": "set-toppere-tort-grizzy-si-lemingii-personalizat",
@@ -17286,7 +17313,10 @@
     "google_product_category": "Arts & Entertainment > Party & Celebration > Party Supplies",
     "material": "",
     "min_quantity": 1,
-    "mpn": ""
+    "mpn": "",
+    "personalization_required": true,
+    "personalization_label": "Personalizare",
+    "personalization_max_length": 100
   },
   {
     "id": "set-toppere-tort-laboratorul-lui-dexter-personalizat",
@@ -17310,7 +17340,10 @@
     "google_product_category": "Arts & Entertainment > Party & Celebration > Party Supplies",
     "material": "",
     "min_quantity": 1,
-    "mpn": ""
+    "mpn": "",
+    "personalization_required": true,
+    "personalization_label": "Personalizare",
+    "personalization_max_length": 100
   },
   {
     "id": "set-toppere-tort-fetitele-powerpuff-personalizat",
@@ -17334,7 +17367,10 @@
     "google_product_category": "Arts & Entertainment > Party & Celebration > Party Supplies",
     "material": "",
     "min_quantity": 1,
-    "mpn": ""
+    "mpn": "",
+    "personalization_required": true,
+    "personalization_label": "Personalizare",
+    "personalization_max_length": 100
   },
   {
     "id": "set-toppere-tort-lamine-yamal-personalizat",
@@ -17358,7 +17394,10 @@
     "google_product_category": "Arts & Entertainment > Party & Celebration > Party Supplies",
     "material": "",
     "min_quantity": 1,
-    "mpn": ""
+    "mpn": "",
+    "personalization_required": true,
+    "personalization_label": "Personalizare",
+    "personalization_max_length": 100
   },
   {
     "id": "set-toppere-tort-patrula-catelusilor-personalizat",
@@ -17382,7 +17421,10 @@
     "google_product_category": "Arts & Entertainment > Party & Celebration > Party Supplies",
     "material": "",
     "min_quantity": 1,
-    "mpn": ""
+    "mpn": "",
+    "personalization_required": true,
+    "personalization_label": "Personalizare",
+    "personalization_max_length": 100
   },
   {
     "id": "set-toppere-tort-casa-foster-personalizat",
@@ -17407,7 +17449,10 @@
     "google_product_category": "Arts & Entertainment > Party & Celebration > Party Supplies",
     "material": "",
     "min_quantity": 1,
-    "mpn": ""
+    "mpn": "",
+    "personalization_required": true,
+    "personalization_label": "Personalizare",
+    "personalization_max_length": 100
   },
   {
     "id": "set-toppere-tort-chowder-personalizat",
@@ -17432,7 +17477,10 @@
     "google_product_category": "Arts & Entertainment > Party & Celebration > Party Supplies",
     "material": "",
     "min_quantity": 1,
-    "mpn": ""
+    "mpn": "",
+    "personalization_required": true,
+    "personalization_label": "Personalizare",
+    "personalization_max_length": 100
   },
   {
     "id": "set-toppere-tort-curaj-cainele-cel-fricos-personalizat",
@@ -17457,7 +17505,10 @@
     "google_product_category": "Arts & Entertainment > Party & Celebration > Party Supplies",
     "material": "",
     "min_quantity": 1,
-    "mpn": ""
+    "mpn": "",
+    "personalization_required": true,
+    "personalization_label": "Personalizare",
+    "personalization_max_length": 100
   },
   {
     "id": "set-toppere-tort-kuromi-personalizat",
@@ -17482,7 +17533,10 @@
     "google_product_category": "Arts & Entertainment > Party & Celebration > Party Supplies",
     "material": "",
     "min_quantity": 1,
-    "mpn": ""
+    "mpn": "",
+    "personalization_required": true,
+    "personalization_label": "Personalizare",
+    "personalization_max_length": 100
   },
   {
     "id": "set-toppere-tort-animalute-padure-personalizat",
@@ -17507,7 +17561,10 @@
     "google_product_category": "Arts & Entertainment > Party & Celebration > Party Supplies",
     "material": "",
     "min_quantity": 1,
-    "mpn": ""
+    "mpn": "",
+    "personalization_required": true,
+    "personalization_label": "Personalizare",
+    "personalization_max_length": 100
   },
   {
     "id": "set-toppere-tort-pisicute-personalizat",
@@ -17532,7 +17589,10 @@
     "google_product_category": "Arts & Entertainment > Party & Celebration > Party Supplies",
     "material": "",
     "min_quantity": 1,
-    "mpn": ""
+    "mpn": "",
+    "personalization_required": true,
+    "personalization_label": "Personalizare",
+    "personalization_max_length": 100
   },
   {
     "id": "topper-tort-set-its-a-girl-boy-001",
