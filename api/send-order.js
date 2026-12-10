@@ -664,7 +664,7 @@ attachments: productAttachments
 }
 
     return res.status(200).json({
-      ok: true
+      ok: true, orderId, products: checkedProducts, subtotal, shipping, total, payment
     });
 
   } catch (error) {

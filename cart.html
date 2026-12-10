@@ -182,8 +182,10 @@
   }
 }
   </style>
+<link rel="stylesheet" href="/order-flow.css">
+<script src="/order-summary.js"></script>
 </head>
-<body>
+<body data-order-flow="cart">
 
   <header class="header">
     <div class="container nav">
@@ -198,7 +200,7 @@
     <div class="cart-page-container">
       <h1 class="cart-title">Coșul tău de cumpărături</h1>
       
-      <div id="cart-content"></div>
+      <ol class="flow-steps" aria-label="Pașii comenzii"><li aria-current="step">1. Coș</li><li>2. Date și verificare</li><li>3. Confirmare</li></ol><p class="flow-note">Verifică modelele, personalizările și cantitățile. Trimiterea comenzii nu presupune plata imediată.</p><div id="cart-content" aria-live="polite"></div>
       
       <div class="cart-summary" id="cart-summary" style="display: none;">
         <div class="summary-row">
@@ -217,10 +219,10 @@
   La confirmarea comenzii se achită
   <strong>50% avans</strong>, iar diferența de
   <strong>50% înainte de expediere</strong>.
-</p>
+</p><p class="flow-note">Transportul este 30 lei pentru o comandă cu produse fizice. Comenzile exclusiv digitale au transport 0 lei. Datele de livrare se completează la pasul următor.</p>
         <div class="cart-buttons">
           <a href="/index.html#produse" style="color: #666; text-decoration: none; font-size: 0.95rem; border-bottom: 1px solid #ccc; padding-bottom: 2px; transition: color 0.2s;">← Înapoi la produse</a>
-          <a href="/checkout.html" class="btn-checkout">Finalizează comanda</a>
+          <a href="/checkout.html" class="btn-checkout">Continuă cu datele comenzii →</a>
         </div>
       </div>
     </div>
@@ -244,7 +246,7 @@ function renderCart() {
                 <div class="cart-empty-state">
                     <span class="cart-empty-icon">🛒</span>
                     <h2 class="cart-empty-title">Coșul tău este gol</h2>
-                    <p class="cart-empty-text">Încă nu ai adăugat niciun produs. Explorează invitațiile noastre elegante și accesoriile realizate manual pentru a da startul evenimentului tău.</p>
+                    <p class="cart-empty-text">Încă nu ai adăugat niciun produs. Explorează colecțiile și alege produsele pe care vrei să le comanzi.</p>
                     <a href="/index.html#produse" class="btn-checkout">Explorează produsele</a>
                 </div>
             `;
@@ -287,13 +289,13 @@ if (item.quantity < minQuantity) {
 }
 
 
-            subtotal += item.price * item.quantity;
+            subtotal += Math.round(item.price * 100) * item.quantity / 100;
             html += `
                 <div class="cart-item">
-                    <img src="${item.image}" alt="${escapeCartText(item.title)}">
+                    <img src="${escapeCartText(OrderSummary.safeImage(item.image))}" alt="${escapeCartText(item.title)}">
                     <div class="item-details">
-                        <div class="item-title">${escapeCartText(item.title)}</div>
-                        <div class="item-price">${item.price.toFixed(2)} RON</div>
+                        <div class="item-title">${escapeCartText(OrderSummary.title(item))}</div>
+                        <div class="item-price">${OrderSummary.money(item.price)} / buc.</div><ul class="order-details">${OrderSummary.details(item).map(text => `<li>${escapeCartText(text)}</li>`).join('')}</ul><div class="item-price"><strong>Total: ${OrderSummary.money(Math.round(item.price * 100) * item.quantity / 100)}</strong></div>
                         ${minQuantity > 1
     ? `<div style="font-size:0.82rem;color:#777;margin-top:4px;">
          Comandă minimă: <strong>${minQuantity} buc.</strong>
@@ -305,7 +307,7 @@ if (item.quantity < minQuantity) {
                         <div class="qty-wrapper">
     <button
         class="qty-btn"
-        onclick="changeQty(${index}, -1)"
+        aria-label="Scade cantitatea pentru ${escapeCartText(item.title)}" onclick="changeQty(${index}, -1)"
         ${item.quantity <= minQuantity ? "disabled" : ""}
     >−</button>
 
@@ -314,7 +316,7 @@ if (item.quantity < minQuantity) {
         class="qty-input"
         value="${item.quantity}"
         min="${minQuantity}"
-        step="1"
+        max="10000" step="1"
         inputmode="numeric"
         aria-label="Cantitate pentru ${escapeCartText(item.title)}"
         onchange="setQty(${index}, this.value)"
@@ -324,7 +326,7 @@ if (item.quantity < minQuantity) {
 
     <button
         class="qty-btn"
-        onclick="changeQty(${index}, 1)"
+        aria-label="Crește cantitatea pentru ${escapeCartText(item.title)}" onclick="changeQty(${index}, 1)"
     >+</button>
 </div>
                         <button class="remove-btn" onclick="removeItem(${index})">Elimină</button>
@@ -333,6 +335,7 @@ if (item.quantity < minQuantity) {
             `;
         });
         
+        saveCart(cart);
         container.innerHTML = html;
 
         // Calculăm totalul adăugând taxa fixă
@@ -359,14 +362,14 @@ if (item.quantity < minQuantity) {
         ) || 1
     );
 
-    const newQuantity = cart[index].quantity + delta;
+    const newQuantity = Math.min(10000, cart[index].quantity + delta);
 
     // Nu permitem coborârea sub cantitatea minimă
     if (newQuantity < minQuantity) {
         return;
     }
 
-    cart[index].quantity = newQuantity;
+    cart[index].quantity = Math.min(10000,newQuantity);
 
     saveCart(cart);
     renderCart();
@@ -394,7 +397,7 @@ function setQty(index, value) {
         newQuantity = minQuantity;
     }
 
-    cart[index].quantity = newQuantity;
+    cart[index].quantity = Math.min(10000,newQuantity);
 
     saveCart(cart);
     renderCart();

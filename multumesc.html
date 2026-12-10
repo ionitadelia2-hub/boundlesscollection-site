@@ -51,25 +51,14 @@
       background: #f0a9c0;
     }
   </style>
+<link rel="stylesheet" href="/order-flow.css">
+<script src="/order-summary.js"></script>
 </head>
-<body>
+<body data-order-flow="multumesc">
   <img src="/images/delia-avatar.png" alt="Boundless Collection" width="90" style="border-radius:50%; margin-bottom:1rem;">
   <h1>Mulțumesc pentru comandă! 💌</h1>
 
-<p>
-  Comanda ta a fost înregistrată cu succes.
-  O voi verifica și te voi contacta în cel mai scurt timp pentru confirmare și personalizare, dacă este cazul.
-  <br><br>
-  Vei primi documentul și instrucțiunile pentru plată după confirmarea comenzii.
-<br><br>
-Pentru comenzile exclusiv digitale se achită
-<strong>100% avans înainte de realizare</strong>.
-Pentru comenzile care includ produse fizice se achită
-<strong>50% avans la confirmare</strong> și
-<strong>50% înainte de expediere</strong>.
-  <br><br>
-  Îți mulțumesc că ai ales <strong>Boundless Collection</strong>.
-</p>
+<p id="confirmation-message">Comanda a fost trimisă pentru verificare. Vei primi documentul și instrucțiunile de plată după confirmare.</p><section id="order-receipt" hidden aria-label="Rezumatul comenzii"></section><section class="order-next-steps"><h2>Ce urmează</h2><ol><li>Verificăm produsele și detaliile de personalizare.</li><li>Te contactăm pentru confirmare și instrucțiunile de plată.</li><li>Pregătim comanda după confirmarea detaliilor și a avansului.</li></ol><p>Verifică și folderul Spam pentru mesajul de confirmare.</p></section>
 
   <a href="/" class="btn">Înapoi la pagină</a>
   <!-- stratul pentru inimioare -->
@@ -168,5 +157,6 @@ document.addEventListener("DOMContentLoaded", function () {
 })();
 </script>
 
+<script src="/order-confirmation.js" defer></script>
 </body>
 </html>

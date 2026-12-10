@@ -39,7 +39,7 @@ const GOOGLE_TAG = `
 
 
 function versionCatalogAssets(html) {
-  return html.replace(/(href|src)=(["'])\/(style\.css|product-page\.css|category-page\.css|category-catalog\.js|script\.js|navigation\.js)(?:\?[^"']*)?\2/g, (match, attribute, quote, filename) => {
+  return html.replace(/(href|src)=(["'])\/(order-flow\.css|order-summary\.js|checkout-validation\.js|order-confirmation\.js|style\.css|product-page\.css|category-page\.css|category-catalog\.js|script\.js|navigation\.js)(?:\?[^"']*)?\2/g, (match, attribute, quote, filename) => {
     const source = path.join(ROOT, filename);
     if (!fs.existsSync(source)) return match;
     const version = crypto.createHash("sha256").update(fs.readFileSync(source)).digest("hex").slice(0, 12);

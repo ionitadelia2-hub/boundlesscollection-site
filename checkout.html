@@ -436,13 +436,15 @@
 }
 </style>
   <script src="/photo-ornament-upload.js"></script>
+<link rel="stylesheet" href="/order-flow.css">
+<script src="/order-summary.js"></script>
 </head>
 
-<body>
+<body data-order-flow="checkout">
 
   <div class="checkout-container">
 
-  <div class="checkout-header">
+  <ol class="flow-steps" aria-label="Pașii comenzii"><li><a href="/cart">1. Coș</a></li><li aria-current="step">2. Date și verificare</li><li>3. Confirmare</li></ol><div class="checkout-header">
     <h1 class="checkout-title">Finalizare comandă</h1>
     <p class="checkout-subtitle">
       Verifică produsele și completează datele necesare pentru confirmarea comenzii.
@@ -467,7 +469,7 @@
       <div class="checkout-card">
 
         <div class="summary-box">
-          <h2 class="summary-title">Comanda ta</h2>
+          <h2 class="summary-title">Comanda ta</h2><a class="summary-edit" href="/cart">Modifică produsele sau personalizările din coș</a>
 
           <div id="checkout-items"></div>
 
@@ -484,7 +486,7 @@
             id="checkout-shipping-row"
           >
             <span>Livrare</span>
-            <strong>25.00 RON</strong>
+            <strong>30.00 RON</strong>
           </div>
 
           <div class="summary-total">
@@ -539,7 +541,7 @@
           Date pentru comandă
         </h2>
 
-        <form id="checkout-form">
+        <form id="checkout-form" method="post"><div id="checkout-error" class="form-alert" role="alert" tabindex="-1" hidden></div><p class="field-help">Câmpurile marcate cu * sunt obligatorii.</p>
 
           <input
             type="hidden"
@@ -551,7 +553,7 @@
             type="hidden"
             name="Taxa Transport"
             id="hidden-shipping-data"
-            value="25.00 RON"
+            value="30.00 RON"
           >
 
           <input
@@ -576,7 +578,7 @@
                 id="name"
                 name="Nume Client"
                 required
-                autocomplete="name"
+                autocomplete="name" maxlength="120"
               >
             </div>
 
@@ -587,7 +589,7 @@
                 id="email"
                 name="Email"
                 required
-                autocomplete="email"
+                autocomplete="email" maxlength="254"
               >
             </div>
 
@@ -599,7 +601,7 @@
                 name="Telefon"
                 required
                 autocomplete="tel"
-                inputmode="tel"
+                inputmode="tel" maxlength="30"
                 placeholder="Ex: 07xx xxx xxx"
               >
             </div>
@@ -757,8 +759,6 @@
 
             </div>
 
-          </div>
-
           <div hidden aria-hidden="true">
   <label for="order-website">Website</label>
   <input
@@ -816,169 +816,6 @@
   <script>
     document.addEventListener("DOMContentLoaded", () => {
 
-      const countySelect = document.getElementById("county");
-const citySelect = document.getElementById("city");
-
-let countyTom;
-let cityTom;
-
-fetch("/data/romania-localitati.json")
-  .then(response => {
-    if (!response.ok) {
-      throw new Error("Nu s-a putut încărca lista localităților.");
-    }
-
-    return response.json();
-  })
-
-  .then(data => {
-
-if (!needsShipping) return;
-    
-    if (!data || !Array.isArray(data.judete)) {
-      throw new Error("Structura fișierului localităților nu este validă.");
-    }
-
-    const judete = [...data.judete].sort((a, b) =>
-      String(a.nume || "").localeCompare(
-        String(b.nume || ""),
-        "ro"
-      )
-    );
-
-    /*
-     * LOCALITATE
-     * O inițializăm prima, ca să fie disponibilă
-     * când utilizatorul selectează județul.
-     */
-    cityTom = new TomSelect(citySelect, {
-      valueField: "value",
-      labelField: "text",
-      searchField: ["text"],
-
-      placeholder: "Selectează localitatea",
-      maxItems: 1,
-      closeAfterSelect: true,
-      hideSelected: true,
-
-      maxOptions: null,
-      create: false,
-      allowEmptyOption: true,
-
-      sortField: {
-        field: "text",
-        direction: "asc"
-      },
-
-      render: {
-        no_results: function() {
-          return `
-            <div class="no-results">
-              Nu am găsit localitatea.
-            </div>
-          `;
-        }
-      }
-    });
-
-    cityTom.disable();
-
-    /*
-     * JUDEȚ
-     */
-    countyTom = new TomSelect(countySelect, {
-      valueField: "value",
-      labelField: "text",
-      searchField: ["text"],
-
-      placeholder: "Selectează județul",
-      maxItems: 1,
-      closeAfterSelect: true,
-      hideSelected: true,
-
-      maxOptions: null,
-
-      options: judete.map(judet => ({
-        value: judet.nume,
-        text: judet.nume
-      })),
-
-      create: false,
-      allowEmptyOption: true,
-
-      sortField: {
-        field: "text",
-        direction: "asc"
-      },
-
-      render: {
-        no_results: function() {
-          return `
-            <div class="no-results">
-              Nu am găsit județul.
-            </div>
-          `;
-        }
-      },
-
-      onChange: function(selectedCounty) {
-
-        cityTom.clear(true);
-        cityTom.clearOptions();
-
-        if (!selectedCounty) {
-          cityTom.disable();
-          return;
-        }
-
-        const judet = judete.find(
-          item => item.nume === selectedCounty
-        );
-
-        if (!judet || !Array.isArray(judet.localitati)) {
-          cityTom.disable();
-          return;
-        }
-
-        const localitati = [
-          ...new Set(
-            judet.localitati
-              .map(item => item.nume)
-              .filter(Boolean)
-          )
-        ].sort((a, b) =>
-          a.localeCompare(b, "ro")
-        );
-
-        cityTom.addOptions(
-          localitati.map(localitate => ({
-            value: localitate,
-            text: localitate
-          }))
-        );
-
-        cityTom.enable();
-        cityTom.refreshOptions(false);
-      }
-    });
-
-  })
-
-  .catch(error => {
-
-    console.error("Eroare localități:", error);
-
-    countySelect.innerHTML =
-      '<option value="">Lista județelor nu este disponibilă</option>';
-
-    citySelect.innerHTML =
-      '<option value="">Lista localităților nu este disponibilă</option>';
-
-    countySelect.disabled = true;
-    citySelect.disabled = true;
-
-  });
-
       const cart = getCart();
 
       const checkoutForm =
@@ -1013,6 +850,28 @@ const needsShipping = cart.some(
 );
 
 const taxaTransport = needsShipping ? 30.00 : 0;
+const countySelect=document.getElementById("county"),citySelect=document.getElementById("city");
+async function loadLocations(){
+ checkoutForm.dataset.deliveryReady="loading";
+ try {
+  const response=await fetch("/data/romania-localitati.json");if(!response.ok)throw new Error("Lista localităților nu este disponibilă.");
+  const data=await response.json();if(!Array.isArray(data.judete)||!data.judete.length)throw new Error("Lista localităților nu este disponibilă.");
+  const counties=[...data.judete].sort((a,b)=>a.nume.localeCompare(b.nume,"ro"));
+  countySelect.replaceChildren(new Option("Selectează județul",""),...counties.map(c=>new Option(c.nume,c.nume)));countySelect.disabled=false;
+  function updateCities(value){const county=counties.find(c=>c.nume===value);const cities=[...new Set((county?.localitati||[]).map(c=>c.nume).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"ro"));if(citySelect.tomselect){citySelect.tomselect.clear(true);citySelect.tomselect.clearOptions();citySelect.tomselect.addOptions(cities.map(c=>({value:c,text:c})));if(cities.length)citySelect.tomselect.enable();else citySelect.tomselect.disable();}else{citySelect.replaceChildren(new Option("Selectează localitatea",""),...cities.map(c=>new Option(c,c)));citySelect.disabled=!cities.length;}}
+  if(typeof TomSelect==="function"){
+   new TomSelect(citySelect,{create:false,maxItems:1,maxOptions:null,placeholder:"Selectează localitatea",sortField:{field:"text",direction:"asc"}});citySelect.tomselect.disable();
+   new TomSelect(countySelect,{create:false,maxItems:1,maxOptions:null,placeholder:"Selectează județul",sortField:{field:"text",direction:"asc"},onChange:updateCities});
+  }else countySelect.onchange=()=>updateCities(countySelect.value);
+  checkoutForm.dataset.deliveryReady="ready";document.getElementById("location-retry")?.remove();if(document.getElementById("checkout-error").textContent.includes("localităț"))document.getElementById("checkout-error").hidden=true;
+ } catch(error){
+  countySelect.tomselect?.destroy();citySelect.tomselect?.destroy();checkoutForm.dataset.deliveryReady="error";countySelect.disabled=true;citySelect.disabled=true;
+  const alert=document.getElementById("checkout-error");alert.textContent="Nu am putut încărca localitățile. Reîncarcă lista înainte de trimiterea comenzii.";alert.hidden=false;
+  if(!document.getElementById("location-retry")){const retry=document.createElement("button");retry.id="location-retry";retry.type="button";retry.className="summary-edit";retry.textContent="Reîncarcă localitățile";retry.addEventListener("click",loadLocations);alert.after(retry);}
+ }
+}
+if(needsShipping)loadLocations();else checkoutForm.dataset.deliveryReady="not-needed";
+
 const prepareOrnamentPhotos = window.PhotoOrnamentUploads.setupCheckout(cart);
 const hasCaricature = cart.some(item => item.id.startsWith("caricatura-personalizata-"));
 const photoBox = document.getElementById("caricature-upload-box");
@@ -1128,18 +987,12 @@ function escapeCartText(value) {
         const quantity = Number(item.quantity || 0);
 
         const itemSubtotal =
-          price * quantity;
+          Math.round(price * 100) * quantity / 100;
 
         subtotal += itemSubtotal;
 
 
-        html += `
-          <div>
-            • <strong>${escapeCartText(item.title)}</strong>
-            (x${quantity})
-            - ${itemSubtotal.toFixed(2)} RON
-          </div>
-        `;
+        html += OrderSummary.itemHtml(item);
 
 
         const imageUrl = new URL(
@@ -1157,6 +1010,7 @@ summaryText +=
 
       const totalFinal =
         subtotal + taxaTransport;
+      document.getElementById("hidden-shipping-data").value=taxaTransport.toFixed(2)+" RON";
 
 
       document.getElementById(
@@ -1241,6 +1095,7 @@ summaryText +=
         return output;
       }
 
+      checkoutForm.dataset.checkoutReady="ready";
       checkoutForm.addEventListener(
         "submit",
         async (event) => {
@@ -1379,10 +1234,9 @@ const response = await fetch(
             NU înregistrăm conversia.
             */
 
-            if (!response.ok) {
-  const errorData = await response
-    .json()
-    .catch(() => ({}));
+            const acceptedOrder = await response.json().catch(() => ({}));
+if (!response.ok) {
+  const errorData = acceptedOrder;
 
   throw new Error(
     errorData.error ||
@@ -1402,9 +1256,13 @@ const response = await fetch(
             Salvăm datele pentru conversia Google Ads
             */
 
+            const acceptedTotal=Number.isFinite(acceptedOrder.total)?acceptedOrder.total:totalFinal;
+            const receipt={orderId:acceptedOrder.orderId||transactionId,created:Date.now(),items:acceptedOrder.products?.map((item,index)=>({...item,personalization:cart[index]?.personalization||"",theme:cart[index]?.theme||""}))||cart.map(({id,title,price,quantity,theme,personalization,scent})=>({id,title,price,quantity,theme,personalization,scent})),subtotal:acceptedOrder.subtotal??subtotal,shipping:acceptedOrder.shipping??taxaTransport,total:acceptedTotal};
+            try{sessionStorage.setItem("boundless_order_receipt",JSON.stringify(receipt));}catch{}
+            try {
             sessionStorage.setItem(
               "boundless_purchase_value",
-              totalFinal.toFixed(2)
+              acceptedTotal.toFixed(2)
             );
 
 
@@ -1420,13 +1278,13 @@ const response = await fetch(
             );
 
 
+            } catch(storageError) { console.warn("Nu am putut salva datele conversiei."); }
+
             /*
             Golim coșul doar după succes
             */
 
-            localStorage.removeItem(
-              "boundless_cart"
-            );
+            try { localStorage.removeItem("boundless_cart"); } catch(storageError) {}
 
 
             /*
@@ -1453,22 +1311,18 @@ const response = await fetch(
             Curățăm eventualele date rămase
             */
 
-            sessionStorage.removeItem(
-              "boundless_purchase_value"
-            );
+            try { sessionStorage.removeItem("boundless_purchase_value");
 
             sessionStorage.removeItem(
               "boundless_transaction_id"
             );
 
-            sessionStorage.removeItem(
-              "boundless_purchase_time"
-            );
+            sessionStorage.removeItem("boundless_purchase_time"); } catch(storageError) {}
 
 
-            alert(
-              "Comanda nu a putut fi trimisă. Te rugăm să încerci din nou."
-            );
+            const errorBox=document.getElementById("checkout-error");
+            errorBox.textContent=error.message||"Comanda nu a putut fi trimisă. Datele și produsele au rămas păstrate; poți încerca din nou.";
+            errorBox.hidden=false;errorBox.focus();
 
 
             /*
@@ -1480,7 +1334,7 @@ const response = await fetch(
               submitButton.disabled = false;
 
               submitButton.textContent =
-                "Plasează Comanda";
+                "Trimite comanda pentru confirmare";
             }
 
           }
@@ -1493,5 +1347,6 @@ const response = await fetch(
 
 
 
+<script src="/checkout-validation.js" defer></script>
 </body>
 </html>

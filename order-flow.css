@@ -1,0 +1,40 @@
+body[data-order-flow]{background:linear-gradient(180deg,#fff,#fff6fa);color:#493640}
+[data-order-flow] .flow-steps{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:0 0 24px;padding:0;list-style:none;font:500 .78rem/1.6 'Poppins',sans-serif;color:#8a7480}
+[data-order-flow] .flow-steps li{padding:7px 13px;border:1px solid #ecdce4;border-radius:999px;background:#fff}
+[data-order-flow] .flow-steps [aria-current="step"]{background:#943e68;border-color:#943e68;color:#fff}
+[data-order-flow] .order-details{list-style:none;margin:10px 0;padding:0;display:grid;gap:5px;font:400 .82rem/1.6 'Poppins',sans-serif;color:#775165}
+[data-order-flow] .order-details li{padding:5px 9px;background:#fff4f8;border:1px solid #f1e0e8;border-radius:7px;overflow-wrap:anywhere}
+[data-order-flow] .order-product-heading{font:500 .9rem/1.6 'Poppins',sans-serif;color:#45333e;overflow-wrap:anywhere}
+[data-order-flow] .order-product-amount{display:flex;justify-content:space-between;align-items:baseline;gap:14px;font:400 .8rem/1.7 'Poppins',sans-serif;color:#78616d;margin-top:8px}
+[data-order-flow] .order-product-amount strong{white-space:nowrap;color:#82365a}
+[data-order-flow] .flow-note{padding:15px 18px;border:1px solid #edd8e3;border-radius:12px;background:#fff7fb;font:400 .83rem/1.75 'Poppins',sans-serif;color:#715564;text-align:left}
+[data-order-flow] .cart-page-container{max-width:1000px;margin:30px auto;padding:24px}
+[data-order-flow] .cart-title{margin-bottom:14px;color:#4f2e3e;font-size:clamp(1.8rem,3vw,2.4rem)}
+[data-order-flow] .cart-item{background:#fff;border:1px solid #efdee7;border-radius:16px;padding:20px;margin:14px 0;box-shadow:0 6px 22px #77325105}
+[data-order-flow] .cart-item img{object-fit:contain;background:#fff;width:100px;height:100px}
+[data-order-flow] .item-details{min-width:0}
+[data-order-flow] .item-title{overflow-wrap:anywhere}
+[data-order-flow] .cart-summary{max-width:540px;margin:28px 0 0 auto;padding:24px;border:1px solid #eddae5;border-radius:18px;background:#fff;text-align:left}
+[data-order-flow] .cart-summary .summary-row{display:flex;justify-content:space-between;gap:16px;font-size:.95rem}
+[data-order-flow] .cart-total{display:flex;justify-content:space-between;gap:16px;font-size:1.35rem}
+[data-order-flow] .cart-buttons{display:grid;gap:16px;text-align:center}
+[data-order-flow] :is(.btn-checkout,.btn-submit){box-sizing:border-box;background:#943e68;color:#fff;border:0;border-radius:12px;min-height:48px;line-height:1.5;text-align:center;text-transform:none;font-family:'Poppins',sans-serif;letter-spacing:0}
+[data-order-flow] :is(.btn-checkout,.btn-submit):hover{background:#7d3156}
+[data-order-flow] .checkout-header .checkout-subtitle{max-width:660px;margin:0 auto}
+[data-order-flow] .checkout-left .checkout-card{position:static}
+[data-order-flow] .checkout-card{border-color:#edd9e3;box-shadow:0 10px 28px #77325108}
+[data-order-flow] #checkout-items>.order-product{padding:15px 0;border-bottom:1px solid #f0e2e8}
+[data-order-flow] .summary-edit{display:inline-block;font:500 .8rem/1.5 'Poppins',sans-serif;color:#8a3d63;margin-bottom:12px;text-underline-offset:3px}
+[data-order-flow] .field-error{font:400 .78rem/1.6 'Poppins',sans-serif;color:#a62645;margin:6px 0 0}
+[data-order-flow] [aria-invalid="true"]{border-color:#b32d50!important;box-shadow:0 0 0 2px #b32d5012}
+[data-order-flow] .form-alert{padding:16px;border:1px solid #dca4b4;border-radius:12px;background:#fff4f6;color:#8c2645;line-height:1.7;margin-bottom:20px;overflow-wrap:anywhere}
+[data-order-flow] .form-alert[hidden],[data-order-flow] .field-error[hidden]{display:none}
+[data-order-flow] .order-next-steps{text-align:left;max-width:680px;margin:24px auto;padding:22px;border:1px solid #edd9e3;border-radius:16px;background:#fff}
+[data-order-flow] .order-next-steps h2{font-size:1.35rem;margin:0 0 14px;text-align:left}
+[data-order-flow] .order-next-steps li{padding:5px 0;font:400 .9rem/1.8 'Poppins',sans-serif}
+[data-order-flow] #order-receipt{text-align:left;max-width:680px;margin:24px auto;padding:24px;background:#fff;border:1px solid #eddae5;border-radius:18px}
+[data-order-flow] #order-receipt[hidden]{display:none}
+[data-order-flow] #order-receipt .order-product{border-bottom:1px solid #f0e2e8;padding:16px 0}
+[data-order-flow] #order-receipt .summary-row{display:flex;justify-content:space-between;gap:20px}
+[data-order-flow] :is(a,button,input,select,textarea):focus-visible{outline:3px solid #a34a76;outline-offset:3px}
+@media(max-width:650px){[data-order-flow] .cart-page-container{padding:16px;margin:20px auto}[data-order-flow] .cart-summary{max-width:100%;padding:20px}[data-order-flow] .cart-item{grid-template-columns:74px minmax(0,1fr);padding:16px;gap:12px}[data-order-flow] .cart-item img{width:74px;height:74px}[data-order-flow] .cart-item .item-actions{grid-column:1/-1;width:100%}[data-order-flow] .item-actions{flex-wrap:wrap}[data-order-flow] .cart-item{display:grid}[data-order-flow] .checkout-container{padding:0 14px}[data-order-flow] .flow-steps{gap:6px}[data-order-flow] .flow-steps li{padding:6px 10px;font-size:.72rem}}
