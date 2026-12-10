@@ -15207,12 +15207,10 @@
     "price": 24.99,
     "category": "martisor",
     "product_type": "martisor",
-    "desc": "Mărțișoare realizate manual din ceară, sub forma de flori delicate, asezate intr-un vas decorativ alb si inconjurat de flori uscate atent alese. Fiecare aranjament este accesorizat cu șnur traditional alb-roșu, buburuza decorativă si ciucuri fini, fiind un cadou elegant si simbolic pentru 1 Martie.",
+    "desc": "Mărțișor realizat manual, cu floare din ceară de soia într-un vas decorativ alb, înconjurată de flori uscate. Alege modelul preferat: trandafir roz sau bujor roz. Șnurul tradițional alb-roșu, buburuza și ciucurii completează acest mic cadou de 1 Martie. Prețul este pentru un aranjament, în modelul selectat. Fiind realizate manual, elementele decorative pot prezenta mici variații.",
     "images": [
-      "/images/martisor/trandafir-aranjament-1.jpeg",
-      "/images/martisor/trandafir-aranjament-2.jpeg",
-      "/images/martisor/trandafir-aranjament-3.jpeg",
-      "/images/martisor/trandafir-aranjament-4.jpeg"
+      "/images/martisor/aranjament-vas-trandafir-roz.png",
+      "/images/martisor/aranjament-vas-bujor-roz.png"
     ],
     "tags": [
       "martisor",

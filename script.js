@@ -546,7 +546,7 @@ if (filterKey === 'tricouri scolare') {
     const href = `/p/${encodeURIComponent(p.slug || slug(p.title))}.html`;
     const hasPrice = Number.isFinite(p.price) && p.price > 0;
     const colorChoice = ['martisor-margareta-variat-001', 'martisor-fluturas-celofan-001', 'vedere-craciun-wax-melt-bradut'].includes(p.id);
-    const action = colorChoice ? 'Alege culoarea' : /personalizat/i.test(p.title) ? 'Personalizează' : 'Vezi produsul';
+    const action = p.id === 'martisor-floral-aranjament-vas-001' ? 'Alege modelul' : colorChoice ? 'Alege culoarea' : /personalizat/i.test(p.title) ? 'Personalizează' : 'Vezi produsul';
     const intro = String(p.desc || '').split('Caracteristici:')[0].trim();
     const slides = imgs.map((src,i) => `<img src="${escapeCard(src)}" alt="${title} – imagine ${i+1}" class="slide ${i===0?'is-active':''}" loading="lazy" decoding="async" width="600" height="600">`).join('');
     const dots = hasMany ? `<div class="slider-dots" aria-hidden="true">${imgs.map((_,i)=>`<i class="${i===0?'is-active':''}"></i>`).join('')}</div>` : '';
