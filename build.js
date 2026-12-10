@@ -33,6 +33,16 @@ const GOOGLE_TAG = `
   </script>
 `;
 
+
+function versionCatalogAssets(html) {
+  return html.replace(/(href|src)=(["'])\/(style\.css|script\.js)(?:\?[^"']*)?\2/g, (match, attribute, quote, filename) => {
+    const source = path.join(ROOT, filename);
+    if (!fs.existsSync(source)) return match;
+    const version = crypto.createHash("sha256").update(fs.readFileSync(source)).digest("hex").slice(0, 12);
+    return attribute + "=" + quote + "/" + filename + "?v=" + version + quote;
+  });
+}
+
 function injectProductSubtotal(html) {
   if (!/id=["']productQuantity["']/.test(html) || !html.includes('add-to-cart')) return html;
   if (html.includes('src="/product-subtotal.js"')) return html;
@@ -1341,7 +1351,7 @@ processedHtml = injectGoogleTag(
   entry
 );
 processedHtml = injectProductSubtotal(processedHtml);
-processedHtml = injectLiveChat(processedHtml);
+processedHtml = versionCatalogAssets(injectLiveChat(processedHtml));
 
       ensureDir(path.dirname(d));
       fs.writeFileSync(d, processedHtml, "utf8");
@@ -1363,7 +1373,7 @@ processedHtml = injectLiveChat(processedHtml);
   const PAGES_DIR = path.join(OUT, "p");
   ensureDir(PAGES_DIR);
   products.forEach((p) => {
-    fs.writeFileSync(path.join(PAGES_DIR, `${p.slug}.html`), injectLiveChat(injectProductSubtotal(pageTemplate(p))), "utf8");
+    fs.writeFileSync(path.join(PAGES_DIR, `${p.slug}.html`), versionCatalogAssets(injectLiveChat(injectProductSubtotal(pageTemplate(p)))), "utf8");
   });
 
   // 6) sitemap simplu
