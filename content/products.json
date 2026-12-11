@@ -1,5 +1,32 @@
 [
   {
+    "id": "glob-lemn-primul-craciun-casa-noastra",
+    "title": "Glob din lemn „Primul Crăciun în casa noastră” – personalizat cu nume și an",
+    "price": 19.99,
+    "category": "craciun",
+    "product_type": "craciun",
+    "desc": "Glob rotund din lemn gravat cu mesajul „Primul Crăciun în casa noastră” și ilustrat cu o ușă cu coroniță, un felinar, un brăduț și o cheie. Se personalizează cu prenumele sau numele familiei și anul ales. Este o amintire pentru primul Crăciun în noua locuință sau un cadou de casă nouă. Caracteristici: Material: Lemn | Formă: Rotundă | Tehnică: Gravură laser | Prindere: Șnur de iută | Conținut: 1 glob | Personalizare: Nume și an, incluse în preț. Numele „Delia & Cristian” și anul 2026 din imagine sunt un exemplu de personalizare.",
+    "images": [
+      "/images/craciun/glob-primul-craciun-in-casa-noastra.webp"
+    ],
+    "tags": [
+      "globuri din lemn",
+      "glob personalizat",
+      "primul craciun in casa noastra",
+      "cadou casa noua",
+      "glob cu nume si an",
+      "glob craciun"
+    ],
+    "slug": "glob-din-lemn-primul-craciun-in-casa-noastra-personalizat-cu-nume-si-an-glob-lem",
+    "google_product_category": "Home & Garden > Decor > Seasonal & Holiday Decorations > Holiday Ornaments",
+    "material": "",
+    "min_quantity": 1,
+    "personalization_required": true,
+    "personalization_label": "Date pentru gravură",
+    "personalization_max_length": 100,
+    "mpn": ""
+  },
+  {
     "id": "glob-lemn-primul-meu-craciun-date-nastere",
     "title": "Glob din lemn „Primul meu Crăciun” – personalizat cu datele nașterii",
     "price": 19.99,
