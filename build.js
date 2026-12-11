@@ -437,7 +437,10 @@ function injectWeddingAccessoriesNav(html, filename = "") {
 }
 
 // ---------------- template pagină produs ----------------
+const BIRTH_ORNAMENT_ID = "glob-lemn-primul-meu-craciun-date-nastere";
+
 function pageTemplate(prod) {
+  const isBirthOrnament = prod.id === BIRTH_ORNAMENT_ID;
   const brand = "Boundless Collection";
   const title = esc(prod.title || "");
   const descPlain = prod.desc || prod.title || "";
@@ -872,6 +875,12 @@ ${prod.id === BUTTERFLY_ID ? `
       <small>Același nume se aplică tuturor bucăților adăugate acum. Pentru alt nume, adaugă separat în coș.</small>
     </div>
   </form>` : ""}
+  ${isBirthOrnament ? `
+  <form id="familyOrnamentOptions" data-personalization-label="Date pentru gravură" style="display:block;text-align:left;margin:20px 0">
+    <label for="familyOrnamentName" style="display:block;font-weight:600;margin-bottom:8px">Numele și datele nașterii *</label>
+    <textarea id="familyOrnamentName" rows="2" required maxlength="100" autocomplete="off" placeholder="Ex. Luca, 3.200 g, 50 cm, 12.11.2026, 10:15" aria-describedby="familyOrnamentHelp" style="box-sizing:border-box;width:100%;padding:12px;border:1px solid #cdbdc2;border-radius:8px;font:inherit"></textarea>
+    <small id="familyOrnamentHelp">Scrie numele, greutatea, lungimea, data și ora nașterii. Gravura este inclusă în preț. Pentru alte date, adaugă separat în coș.</small>
+  </form>` : ""}
   ${["glob-lemn-familie-turta-dulce", "glob-lemn-coronita-funda-nume", "glob-lemn-bradut-nume", "glob-lemn-casuta-iarna-familie", "glob-lemn-primul-craciun-bebe", "glob-lemn-primul-craciun-casatoriti", "glob-lemn-primul-craciun-casa-noua", "glob-lemn-dinozaur-nume", "glob-lemn-om-zapada-nume", "glob-lemn-unicorn-nume", "glob-lemn-sanie-reni-nume", "glob-lemn-iepuras-morcov-nume", "glob-lemn-caciula-ajurat-nume", "glob-lemn-fetita-fursecuri-nume", "glob-lemn-clopotei-fulgi-nume", "glob-lemn-pisica-cadou-nume", "glob-lemn-om-zapada-fulgi-nume", "glob-lemn-familie-un-copil-nume", "glob-lemn-fluture-floare-nume", "glob-lemn-familie-funda-inima-nume", "glob-lemn-familie-fetita-nume", "glob-lemn-fundita-nume", "glob-lemn-nume-color-mos-ren", "glob-lemn-nume-vertical-turta-dulce", "glob-lemn-ren-felinar-cadouri-nume"].includes(prod.id) ? `
   <form id="familyOrnamentOptions" data-personalization-label="${!["glob-lemn-familie-turta-dulce", "glob-lemn-casuta-iarna-familie", "glob-lemn-primul-craciun-casatoriti", "glob-lemn-primul-craciun-casa-noua"].includes(prod.id) ? "Nume" : "Text familie"}" style="display:block;text-align:left;margin:20px 0">
     ${prod.id === "glob-lemn-nume-color-mos-ren" ? '<label for="ornamentColor" style="display:block;font-weight:600;margin-bottom:8px">Culoare *</label><select id="ornamentColor" style="width:100%;padding:12px;margin-bottom:16px;border:1px solid #cdbdc2;border-radius:8px"><option value="Albastru">Albastru</option><option value="Roz">Roz</option></select>' : ''}
@@ -973,7 +982,7 @@ ${prod.id === WOODEN_TREE_ID ? '<input type="hidden" id="productQuantity" value=
           <button 
             class="btn btn-primary add-to-cart" 
             type="button"
-            ${["glob-lemn-familie-turta-dulce", "glob-lemn-coronita-funda-nume", "glob-lemn-bradut-nume", "glob-lemn-casuta-iarna-familie", "glob-lemn-primul-craciun-bebe", "glob-lemn-primul-craciun-casatoriti", "glob-lemn-primul-craciun-casa-noua", "glob-lemn-dinozaur-nume", "glob-lemn-om-zapada-nume", "glob-lemn-unicorn-nume", "glob-lemn-sanie-reni-nume", "glob-lemn-iepuras-morcov-nume", "glob-lemn-caciula-ajurat-nume", "glob-lemn-fetita-fursecuri-nume", "glob-lemn-clopotei-fulgi-nume", "glob-lemn-pisica-cadou-nume", "glob-lemn-om-zapada-fulgi-nume", "glob-lemn-familie-un-copil-nume", "glob-lemn-fluture-floare-nume", "glob-lemn-familie-funda-inima-nume", "glob-lemn-familie-fetita-nume", "glob-lemn-fundita-nume", "glob-lemn-nume-color-mos-ren", "glob-lemn-nume-vertical-turta-dulce", "glob-lemn-ren-felinar-cadouri-nume"].includes(prod.id) ? 'data-options-form="familyOrnamentOptions"' : ''}
+            ${isBirthOrnament || ["glob-lemn-familie-turta-dulce", "glob-lemn-coronita-funda-nume", "glob-lemn-bradut-nume", "glob-lemn-casuta-iarna-familie", "glob-lemn-primul-craciun-bebe", "glob-lemn-primul-craciun-casatoriti", "glob-lemn-primul-craciun-casa-noua", "glob-lemn-dinozaur-nume", "glob-lemn-om-zapada-nume", "glob-lemn-unicorn-nume", "glob-lemn-sanie-reni-nume", "glob-lemn-iepuras-morcov-nume", "glob-lemn-caciula-ajurat-nume", "glob-lemn-fetita-fursecuri-nume", "glob-lemn-clopotei-fulgi-nume", "glob-lemn-pisica-cadou-nume", "glob-lemn-om-zapada-fulgi-nume", "glob-lemn-familie-un-copil-nume", "glob-lemn-fluture-floare-nume", "glob-lemn-familie-funda-inima-nume", "glob-lemn-familie-fetita-nume", "glob-lemn-fundita-nume", "glob-lemn-nume-color-mos-ren", "glob-lemn-nume-vertical-turta-dulce", "glob-lemn-ren-felinar-cadouri-nume"].includes(prod.id) ? 'data-options-form="familyOrnamentOptions"' : ''}
             ${prod.id === "glob-lemn-mickey-initiala-nume" ? 'data-options-form="mickeyOrnamentOptions"' : ''}
             ${prod.id === FAMILY_STOCKING_ID ? 'data-options-form="familyStockingOptions"' : ''}
             ${prod.id === WOODEN_TREE_ID ? 'data-options-form="woodenTreeOptions"' : ''}
@@ -1046,7 +1055,7 @@ ${prod.id === WOODEN_TREE_ID ? '<input type="hidden" id="productQuantity" value=
   ${prod.id === FAMILY_STOCKING_ID ? '<script src="/family-stocking-options.js" defer></script>' : ''}
   ${prod.id === "glob-lemn-mickey-initiala-nume" ? '<script src="/mickey-ornament-options.js" defer></script>' : ''}
   ${prod.photo_required ? '<script src="/photo-ornament-upload.js" defer></script>' : ''}
-  ${["glob-lemn-familie-turta-dulce", "glob-lemn-coronita-funda-nume", "glob-lemn-bradut-nume", "glob-lemn-casuta-iarna-familie", "glob-lemn-primul-craciun-bebe", "glob-lemn-primul-craciun-casatoriti", "glob-lemn-primul-craciun-casa-noua", "glob-lemn-dinozaur-nume", "glob-lemn-om-zapada-nume", "glob-lemn-unicorn-nume", "glob-lemn-sanie-reni-nume", "glob-lemn-iepuras-morcov-nume", "glob-lemn-caciula-ajurat-nume", "glob-lemn-fetita-fursecuri-nume", "glob-lemn-clopotei-fulgi-nume", "glob-lemn-pisica-cadou-nume", "glob-lemn-om-zapada-fulgi-nume", "glob-lemn-familie-un-copil-nume", "glob-lemn-fluture-floare-nume", "glob-lemn-familie-funda-inima-nume", "glob-lemn-familie-fetita-nume", "glob-lemn-fundita-nume", "glob-lemn-nume-color-mos-ren", "glob-lemn-nume-vertical-turta-dulce", "glob-lemn-ren-felinar-cadouri-nume"].includes(prod.id) ? '<script src="/family-ornament-options.js" defer></script>' : ''}
+  ${isBirthOrnament || ["glob-lemn-familie-turta-dulce", "glob-lemn-coronita-funda-nume", "glob-lemn-bradut-nume", "glob-lemn-casuta-iarna-familie", "glob-lemn-primul-craciun-bebe", "glob-lemn-primul-craciun-casatoriti", "glob-lemn-primul-craciun-casa-noua", "glob-lemn-dinozaur-nume", "glob-lemn-om-zapada-nume", "glob-lemn-unicorn-nume", "glob-lemn-sanie-reni-nume", "glob-lemn-iepuras-morcov-nume", "glob-lemn-caciula-ajurat-nume", "glob-lemn-fetita-fursecuri-nume", "glob-lemn-clopotei-fulgi-nume", "glob-lemn-pisica-cadou-nume", "glob-lemn-om-zapada-fulgi-nume", "glob-lemn-familie-un-copil-nume", "glob-lemn-fluture-floare-nume", "glob-lemn-familie-funda-inima-nume", "glob-lemn-familie-fetita-nume", "glob-lemn-fundita-nume", "glob-lemn-nume-color-mos-ren", "glob-lemn-nume-vertical-turta-dulce", "glob-lemn-ren-felinar-cadouri-nume"].includes(prod.id) ? '<script src="/family-ornament-options.js" defer></script>' : ''}
   ${prod.id === WOODEN_TREE_ID ? '<script src="/wooden-tree-options.js" defer></script>' : ''}
   ${prod.id === WOODEN_ORNAMENT_ID ? '<script src="/wooden-ornament-options.js" defer></script>' : ''}
   ${NICOLAE_IDS.includes(prod.id) ? '<script src="/nicolae-options.js" defer></script>' : ''}
@@ -1406,6 +1415,7 @@ function main() {
       material,
       min_quantity,
       ...topperPersonalization.settings({ id, title, desc: r.desc || "" }),
+      ...(id === BIRTH_ORNAMENT_ID ? { personalization_required: true, personalization_label: "Date pentru gravură", personalization_max_length: 100 } : {}),
       ...(id === "glob-lemn-primul-craciun-bebe" ? { personalization_required: true, personalization_label: "Nume" } : {}),
       ...(id === "glob-lemn-dinozaur-nume" ? { personalization_required: true, personalization_label: "Nume" } : {}),
       ...(id === "glob-lemn-om-zapada-nume" ? { personalization_required: true, personalization_label: "Nume" } : {}),

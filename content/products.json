@@ -1,5 +1,32 @@
 [
   {
+    "id": "glob-lemn-primul-meu-craciun-date-nastere",
+    "title": "Glob din lemn „Primul meu Crăciun” – personalizat cu datele nașterii",
+    "price": 19.99,
+    "category": "craciun",
+    "product_type": "craciun",
+    "desc": "Glob rotund din lemn pentru primul Crăciun al bebelușului, gravat cu două tălpițe cu inimioare, o crenguță și mesajul „Primul meu Crăciun”. Se personalizează cu numele copilului, greutatea și lungimea la naștere, data și ora nașterii. Caracteristici: Material: Lemn | Formă: Rotundă | Prindere: Șnur de iută | Conținut: 1 glob | Gravură: Nume, greutate, lungime, data și ora nașterii. Scrie datele exact cum dorești să apară pe glob. Imaginea este o simulare de prezentare cu date fictive.",
+    "images": [
+      "/images/craciun/glob-primul-meu-craciun-date-nastere.webp"
+    ],
+    "tags": [
+      "globuri din lemn",
+      "glob personalizat",
+      "primul craciun bebe",
+      "datele nasterii",
+      "talpite bebe",
+      "glob craciun"
+    ],
+    "slug": "glob-din-lemn-primul-meu-craciun-personalizat-cu-datele-nasterii-glob-lem",
+    "google_product_category": "Home & Garden > Decor > Seasonal & Holiday Decorations > Holiday Ornaments",
+    "material": "",
+    "min_quantity": 1,
+    "personalization_required": true,
+    "personalization_label": "Date pentru gravură",
+    "personalization_max_length": 100,
+    "mpn": ""
+  },
+  {
     "id": "set-toppere-tort-ursuleti-personalizat",
     "title": "Set toppere tort Ursuleți personalizat cu nume și vârstă – 7 piese",
     "price": 35,
