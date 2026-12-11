@@ -1,5 +1,33 @@
 [
   {
+    "id": "glob-lemn-primul-craciun-sot-si-sotie",
+    "title": "Glob din lemn „Primul Crăciun ca soț și soție” – personalizat cu nume și an",
+    "price": 19.99,
+    "category": "craciun",
+    "product_type": "craciun",
+    "desc": "Glob rotund din lemn cu două verighete, crenguțe de brad, steluțe și mesajul gravat „Primul Crăciun ca soț și soție”. Se personalizează cu prenumele celor doi și anul ales. Îl poți agăța în brad ca amintire a primului Crăciun după nuntă sau îl poți dărui unui cuplu proaspăt căsătorit. Caracteristici: Material: Lemn | Formă: Rotundă | Tehnică: Gravură laser | Prindere: Șnur de iută | Conținut: 1 glob | Personalizare: Prenume și an, incluse în preț. Numele „Delia & Cristian” și anul 2026 din imagine sunt un exemplu de personalizare.",
+    "images": [
+      "/images/craciun/glob-primul-craciun-sot-si-sotie.webp"
+    ],
+    "tags": [
+      "globuri din lemn",
+      "glob personalizat",
+      "primul craciun ca sot si sotie",
+      "glob cu verighete",
+      "glob cu nume si an",
+      "cadou cuplu",
+      "glob craciun"
+    ],
+    "slug": "glob-din-lemn-primul-craciun-ca-sot-si-sotie-personalizat-cu-nume-si-an-glob-lem",
+    "google_product_category": "Home & Garden > Decor > Seasonal & Holiday Decorations > Holiday Ornaments",
+    "material": "",
+    "min_quantity": 1,
+    "personalization_required": true,
+    "personalization_label": "Date pentru gravură",
+    "personalization_max_length": 100,
+    "mpn": ""
+  },
+  {
     "id": "glob-lemn-primul-craciun-casa-noastra",
     "title": "Glob din lemn „Primul Crăciun în casa noastră” – personalizat cu nume și an",
     "price": 19.99,

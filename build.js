@@ -447,6 +447,11 @@ const ORNAMENT_ENGRAVING = new Map([
     label: "Numele și anul",
     placeholder: "Ex. Delia & Cristian, 2026",
     instruction: "Scrie prenumele sau numele familiei și anul pe care vrei să le gravăm."
+  }],
+  ["glob-lemn-primul-craciun-sot-si-sotie", {
+    label: "Prenumele cuplului și anul",
+    placeholder: "Ex. Delia & Cristian, 2026",
+    instruction: "Scrie cele două prenume și anul exact cum vrei să apară pe glob."
   }]
 ]);
 
