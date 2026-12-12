@@ -1,5 +1,40 @@
 [
   {
+    "id": "set-5-cutiute-tort-patrula-catelusilor-personalizate",
+    "title": "Set 5 cutiuțe felie de tort Patrula Cățelușilor – personalizate cu nume și vârstă",
+    "price": 70,
+    "category": "articole petreceri copii",
+    "product_type": "articole petreceri copii",
+    "desc": "Set de 5 cutiuțe din carton în formă de felie de tort, cu tematica Patrula Cățelușilor, personalizate cu numele și vârsta copilului. Designul turcoaz include personajele Chase, Marshall, Rubble, Skye, Rocky și Zuma, emblema cu lăbuță și mesajul „La mulți ani!”. Pot fi folosite pentru mici surprize la aniversări, la grădiniță, la școală sau acasă și așezate împreună într-un aranjament în formă de tort. Caracteristici: Conținut set: 5 cutiuțe | Preț set: 70 lei | Material: Carton imprimat | Formă: Felie de tort, cu bază triunghiulară | Lungime: 10,7 cm | Înălțime: 6,4 cm | Personalizare: Numele și vârsta copilului, incluse în preț | Tematică: Patrula Cățelușilor | Culori predominante: Turcoaz și galben. Cutiuțele se livrează goale. O unitate adăugată în coș reprezintă un set de 5 cutiuțe; două unități înseamnă 10 cutiuțe. Fotografiile prezintă cutiuțele din mai multe unghiuri, un set de 5 bucăți și o sugestie de aranjare cu mai multe cutiuțe. Pachetul include 5 cutiuțe; suportul de tort și decorul din imagini sunt elemente de prezentare. Numele „Denis” și cifra 5 din fotografii sunt un exemplu de personalizare.",
+    "images": [
+      "/images/produse-copii/cutiute-tort-patrula-catelusilor-1.webp",
+      "/images/produse-copii/cutiute-tort-patrula-catelusilor-2.webp",
+      "/images/produse-copii/cutiute-tort-patrula-catelusilor-3.webp",
+      "/images/produse-copii/cutiute-tort-patrula-catelusilor-4.webp",
+      "/images/produse-copii/cutiute-tort-patrula-catelusilor-5.webp",
+      "/images/produse-copii/cutiute-tort-patrula-catelusilor-6.webp",
+      "/images/produse-copii/cutiute-tort-patrula-catelusilor-7.webp",
+      "/images/produse-copii/cutiute-tort-patrula-catelusilor-8.webp"
+    ],
+    "tags": [
+      "articole petreceri copii",
+      "cutiute tort",
+      "cutiute felie tort",
+      "cutiute patrula catelusilor",
+      "paw patrol",
+      "cutiute personalizate",
+      "set 5 cutiute"
+    ],
+    "slug": "set-5-cutiute-felie-de-tort-patrula-catelusilor-personalizate-cu-nume-si-varsta-set-5-cu",
+    "google_product_category": "Arts & Entertainment > Party & Celebration > Party Favors",
+    "material": "",
+    "min_quantity": 1,
+    "personalization_required": true,
+    "personalization_label": "Nume și vârstă",
+    "personalization_max_length": 100,
+    "mpn": ""
+  },
+  {
     "id": "set-5-cutiute-tort-bluey-personalizate",
     "title": "Set 5 cutiuțe felie de tort Bluey și Bingo – personalizate cu nume și vârstă",
     "price": 70,

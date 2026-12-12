@@ -457,7 +457,7 @@ const ORNAMENT_ENGRAVING = new Map([
 
 function pageTemplate(prod) {
   const ornamentEngraving = ORNAMENT_ENGRAVING.get(prod.id);
-  const isCakeBoxSet = prod.id === "set-5-cutiute-tort-bluey-personalizate";
+  const isCakeBoxSet = ["set-5-cutiute-tort-bluey-personalizate", "set-5-cutiute-tort-patrula-catelusilor-personalizate"].includes(prod.id);
   const brand = "Boundless Collection";
   const title = esc(prod.title || "");
   const descPlain = prod.desc || prod.title || "";
@@ -1438,7 +1438,7 @@ function main() {
       material,
       min_quantity,
       ...topperPersonalization.settings({ id, title, desc: r.desc || "" }),
-      ...(id === "set-5-cutiute-tort-bluey-personalizate" ? { personalization_required: true, personalization_label: "Nume și vârstă", personalization_max_length: 100 } : {}),
+      ...(["set-5-cutiute-tort-bluey-personalizate", "set-5-cutiute-tort-patrula-catelusilor-personalizate"].includes(id) ? { personalization_required: true, personalization_label: "Nume și vârstă", personalization_max_length: 100 } : {}),
       ...(ORNAMENT_ENGRAVING.has(id) ? { personalization_required: true, personalization_label: "Date pentru gravură", personalization_max_length: 100 } : {}),
       ...(id === "glob-lemn-primul-craciun-bebe" ? { personalization_required: true, personalization_label: "Nume" } : {}),
       ...(id === "glob-lemn-dinozaur-nume" ? { personalization_required: true, personalization_label: "Nume" } : {}),
