@@ -1,5 +1,33 @@
 [
   {
+    "id": "set-5-cutiute-tort-bluey-personalizate",
+    "title": "Set 5 cutiuțe felie de tort Bluey și Bingo – personalizate cu nume și vârstă",
+    "price": 70,
+    "category": "articole petreceri copii",
+    "product_type": "articole petreceri copii",
+    "desc": "Set de 5 cutiuțe din carton în formă de felie de tort, cu Bluey și Bingo, personalizate cu numele și vârsta copilului. Designul bleu cu baloane, steluțe și personaje cu coifuri de petrecere este potrivit pentru aniversări la grădiniță, la școală sau acasă. Cutiuțele se pot așeza împreună într-un aranjament în formă de tort și pot fi umplute cu mici surprize pentru invitați. Caracteristici: Conținut set: 5 cutiuțe | Preț set: 70 lei | Material: Carton imprimat | Formă: Felie de tort, cu bază triunghiulară | Lungime exterioară: Aproximativ 12 cm, de la partea lată până la vârf | Lățime în partea lată: Aproximativ 6 cm | Înălțime: 5,9 cm | Personalizare: Numele și vârsta copilului, incluse în preț | Tematică: Bluey și Bingo | Culori predominante: Bleu și galben. Lungimea și lățimea sunt orientative, citite din fotografiile cu rigla. Cutiuțele se livrează goale. O unitate adăugată în coș înseamnă un set de 5 cutiuțe; două unități înseamnă 10 cutiuțe. Fotografia arată o sugestie de aranjare cu mai multe cutiuțe. Pachetul include 5 cutiuțe; suportul de tort și decorul din fotografie sunt elemente de prezentare. Exemplul din imagine este personalizat pentru Matei, 7 ani.",
+    "images": [
+      "/images/produse-copii/set-5-cutiute-tort-bluey-personalizate.webp"
+    ],
+    "tags": [
+      "articole petreceri copii",
+      "cutiute tort",
+      "cutiute felie tort",
+      "cutiute bluey",
+      "bluey si bingo",
+      "cutiute personalizate",
+      "set 5 cutiute"
+    ],
+    "slug": "set-5-cutiute-felie-de-tort-bluey-si-bingo-personalizate-cu-nume-si-varsta-set-5-cu",
+    "google_product_category": "Arts & Entertainment > Party & Celebration > Party Favors",
+    "material": "",
+    "min_quantity": 1,
+    "personalization_required": true,
+    "personalization_label": "Nume și vârstă",
+    "personalization_max_length": 100,
+    "mpn": ""
+  },
+  {
     "id": "glob-lemn-primul-craciun-sot-si-sotie",
     "title": "Glob din lemn „Primul Crăciun ca soț și soție” – personalizat cu nume și an",
     "price": 19.99,
