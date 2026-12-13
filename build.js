@@ -438,6 +438,11 @@ function injectWeddingAccessoriesNav(html, filename = "") {
 
 // ---------------- template pagină produs ----------------
 const ORNAMENT_ENGRAVING = new Map([
+  ["glob-primul-craciun-talpite-nume-relief", {
+    label: "Numele copilului și anul",
+    placeholder: "Ex. Eva Maria, 2026",
+    instruction: "Scrie numele pentru decorul în relief și anul dorit."
+  }],
   ["glob-lemn-primul-meu-craciun-date-nastere", {
     label: "Numele și datele nașterii",
     placeholder: "Ex. Luca, 3.200 g, 50 cm, 12.11.2026, 10:15",

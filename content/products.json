@@ -1,5 +1,35 @@
 [
   {
+    "id": "glob-primul-craciun-talpite-nume-relief",
+    "title": "Glob „Primul meu Crăciun” cu tălpițe decupate și nume în relief",
+    "price": 20,
+    "category": "craciun",
+    "product_type": "craciun",
+    "desc": "Glob decorativ „Primul meu Crăciun”, cu două tălpițe decupate, fulgi de nea și numele copilului aplicat în relief. Modelul are bază albă, nume roz și mesajul „Primul meu Crăciun” împreună cu anul ales. Se personalizează cu numele copilului și anul, pentru a păstra amintirea primelor sărbători. Caracteristici: Lățime: 9,17 cm | Lungime: 10 cm | Materiale: MDF de 2,8 mm și lemn de mesteacăn de 3 mm | Decor: Tălpițe decupate și fulgi de nea | Personalizare: Nume în relief și an, incluse în preț | Culori model prezentat: Alb și roz | Prindere: Șnur pentru agățare | Conținut: 1 glob | Preț: 20 lei/bucată. Numele „Eva Maria” și anul 2026 din fotografii sunt exemple de personalizare. Accesoriile și celelalte ornamente din fotografii sunt elemente de prezentare.",
+    "images": [
+      "/images/craciun/glob-primul-craciun-talpite-relief-1.webp",
+      "/images/craciun/glob-primul-craciun-talpite-relief-2.webp",
+      "/images/craciun/glob-primul-craciun-talpite-relief-3.webp"
+    ],
+    "tags": [
+      "globuri din lemn",
+      "glob personalizat",
+      "primul craciun bebe",
+      "talpite decupate",
+      "nume in relief",
+      "glob mdf alb",
+      "glob craciun"
+    ],
+    "slug": "glob-primul-meu-craciun-cu-talpite-decupate-si-nume-in-relief-glob-pri",
+    "google_product_category": "Home & Garden > Decor > Seasonal & Holiday Decorations > Holiday Ornaments",
+    "material": "",
+    "min_quantity": 1,
+    "personalization_required": true,
+    "personalization_label": "Date pentru gravură",
+    "personalization_max_length": 100,
+    "mpn": ""
+  },
+  {
     "id": "set-5-cutiute-tort-patrula-catelusilor-personalizate",
     "title": "Set 5 cutiuțe felie de tort Patrula Cățelușilor – personalizate cu nume și vârstă",
     "price": 70,
