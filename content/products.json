@@ -1,5 +1,35 @@
 [
   {
+    "id": "glob-lemn-turta-dulce-in-cana-personalizat",
+    "title": "Glob din lemn Omuleți de turtă dulce în cană – personalizat cu nume",
+    "price": 24.99,
+    "category": "craciun",
+    "product_type": "craciun",
+    "desc": "Glob de Crăciun din lemn în formă de cană cu omuleți de turtă dulce, personalizat cu prenumele celor dragi. Cana decorată cu mesajul Merry Christmas, inimioară și detalii festive găzduiește 2, 3 sau 4 personaje zâmbitoare cu căciuli de iarnă. Alege numărul de omuleți din selector și completează prenumele după pozițiile din fotografia modelului ales. Pentru modelul cu 4 omuleți, primele trei prenume sunt pentru personajele din spate, de la stânga la dreapta, iar al patrulea pentru personajul din față. Caracteristici: Material: Lemn | Formă: Cană cu omuleți de turtă dulce | Model cu 2 omuleți: 9,2 × 9,5 cm | Model cu 3 omuleți: 8,2 × 9,6 cm | Model cu 4 omuleți: 8,2 × 9,5 cm | Ordine dimensiuni: Lățime × înălțime | Preț: 24,99 lei/bucată pentru oricare dintre modele | Personalizare: Prenume incluse în preț | Prindere: Panglică roșie | Conținut: 1 ornament, în modelul selectat. Numele din fotografii sunt exemple de personalizare. Decorul fotografic este folosit pentru prezentare.",
+    "images": [
+      "/images/craciun/glob-turta-dulce-cana-2.webp",
+      "/images/craciun/glob-turta-dulce-cana-3.webp",
+      "/images/craciun/glob-turta-dulce-cana-4.webp"
+    ],
+    "tags": [
+      "globuri din lemn",
+      "glob personalizat",
+      "turta dulce",
+      "cana Merry Christmas",
+      "cadou familie",
+      "cadou cuplu",
+      "nume personalizate"
+    ],
+    "slug": "glob-din-lemn-omuleti-de-turta-dulce-in-cana-personalizat-cu-nume-glob-lem",
+    "google_product_category": "Home & Garden > Decor > Seasonal & Holiday Decorations > Holiday Ornaments",
+    "material": "",
+    "min_quantity": 1,
+    "personalization_required": true,
+    "personalization_label": "Prenume",
+    "personalization_max_length": 300,
+    "mpn": ""
+  },
+  {
     "id": "glob-lemn-saniuta-personalizata",
     "title": "Glob din lemn Familie pe săniuță – personalizat cu nume",
     "price": 24.99,

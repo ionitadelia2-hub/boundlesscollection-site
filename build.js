@@ -17,7 +17,7 @@ const { DAISY_ID, DAISY_COLORS, expandDaisyColors } = require("./daisy-color-var
 const { BUTTERFLY_ID, BUTTERFLY_COLORS, expandButterflyColors } = require("./butterfly-color-variants.js");
 const christmasSeo = require("./content/christmas-seo.json");
 const { FAMILY_STOCKING_ID, expandFamilyStockingVariants } = require("./family-stocking-variants.js");
-const { GNOME_FAMILY_ID, FRAME_FAMILY_ID, SLED_FAMILY_ID, getFamilyModels, expandGnomeFamilyVariants } = require("./gnome-family-variants.js");
+const { GNOME_FAMILY_ID, FRAME_FAMILY_ID, SLED_FAMILY_ID, MUG_FAMILY_ID, getFamilyModels, expandGnomeFamilyVariants } = require("./gnome-family-variants.js");
 const topperPersonalization = require("./topper-personalization.js");
 const productDetails = require("./product-details.js");
 const categoryPages = require("./category-page.js");
@@ -937,20 +937,20 @@ ${prod.id === BUTTERFLY_ID ? `
       ${familyModels.map(model => `<option value="${model.key || model.count}">${model.label}</option>`).join("")}
     </select>
     <p id="gnomeDimensions" role="status" aria-live="polite">Dimensiuni model ales: ${familyModels[0].dimensions}</p>
-    ${prod.id !== SLED_FAMILY_ID ? `
+    ${![SLED_FAMILY_ID, MUG_FAMILY_ID].includes(prod.id) ? `
     <label for="gnomeInscription" style="display:block;font-weight:600;margin:14px 0 8px">Textul complet de pe plăcuță *</label>
     <input id="gnomeInscription" type="text" required maxlength="70" placeholder="Ex. Familia Tudose sau Frații Avram" autocomplete="off" style="box-sizing:border-box;width:100%;padding:12px;border:1px solid #cdbdc2;border-radius:8px">
     ` : ""}
     ${[1, 2, 3, 4].map(index => `
     <div data-gnome-group ${index > familyModels[0].count ? "hidden" : ""} style="margin-top:12px">
-      <label for="gnomeName${index}" style="display:block;font-weight:600;margin-bottom:8px">Prenumele ${index}, de la stânga *</label>
+      <label for="gnomeName${index}" style="display:block;font-weight:600;margin-bottom:8px">Prenumele ${index}${prod.id === MUG_FAMILY_ID && index === 4 ? ", personajul din față" : ", de la stânga"} *</label>
       <input id="gnomeName${index}" data-gnome-name type="text" maxlength="40" ${index <= familyModels[0].count ? "required" : "disabled"} autocomplete="off" style="box-sizing:border-box;width:100%;padding:12px;border:1px solid #cdbdc2;border-radius:8px">
     </div>`).join("")}
     ${prod.id === FRAME_FAMILY_ID ? `
     <label for="familyFrameYear" style="display:block;font-weight:600;margin:14px 0 8px">Anul *</label>
     <input id="familyFrameYear" type="number" inputmode="numeric" min="1900" max="9999" step="1" required value="2026" style="box-sizing:border-box;width:100%;padding:12px;border:1px solid #cdbdc2;border-radius:8px">
     ` : ""}
-    <p>Personalizarea este inclusă. Scrie prenumele în ordinea în care dorești să apară, de la stânga la dreapta. Pentru alte nume sau alt model, adaugă separat în coș.</p>
+    <p>Personalizarea este inclusă. Scrie prenumele în ordinea în care dorești să apară, de la stânga la dreapta.${prod.id === MUG_FAMILY_ID ? " La modelul cu 4 omuleți: primele trei prenume sunt pentru personajele din spate, de la stânga la dreapta, iar al patrulea pentru personajul din față." : ""} Pentru alte nume sau alt model, adaugă separat în coș.</p>
   </form>` : ""}
   ${prod.id === FAMILY_STOCKING_ID ? `
   <form id="familyStockingOptions" data-variants="${esc(JSON.stringify(expandFamilyStockingVariants(prod)))}" style="display:block;text-align:left;margin:20px 0">
@@ -1469,7 +1469,7 @@ function main() {
       material,
       min_quantity,
       ...topperPersonalization.settings({ id, title, desc: r.desc || "" }),
-      ...(getFamilyModels(id).length > 0 ? { personalization_required: true, personalization_label: id === SLED_FAMILY_ID ? "Prenume" : id === FRAME_FAMILY_ID ? "Familie, prenume și an" : "Text plăcuță și prenume", personalization_max_length: 300 } : {}),
+      ...(getFamilyModels(id).length > 0 ? { personalization_required: true, personalization_label: [SLED_FAMILY_ID, MUG_FAMILY_ID].includes(id) ? "Prenume" : id === FRAME_FAMILY_ID ? "Familie, prenume și an" : "Text plăcuță și prenume", personalization_max_length: 300 } : {}),
       ...(["set-5-cutiute-tort-bluey-personalizate", "set-5-cutiute-tort-patrula-catelusilor-personalizate"].includes(id) ? { personalization_required: true, personalization_label: "Nume și vârstă", personalization_max_length: 100 } : {}),
       ...(ORNAMENT_ENGRAVING.has(id) ? { personalization_required: true, personalization_label: "Date pentru gravură", personalization_max_length: 100 } : {}),
       ...(id === "glob-lemn-primul-craciun-bebe" ? { personalization_required: true, personalization_label: "Nume" } : {}),

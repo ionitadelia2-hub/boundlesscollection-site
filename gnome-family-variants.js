@@ -1,5 +1,6 @@
 const GNOME_FAMILY_ID = "glob-lemn-familie-spiridusi-personalizat";
 const FRAME_FAMILY_ID = "glob-lemn-familie-in-rama-personalizat";
+const MUG_FAMILY_ID = "glob-lemn-turta-dulce-in-cana-personalizat";
 const SLED_FAMILY_ID = "glob-lemn-saniuta-personalizata";
 
 const GNOME_MODELS = [
@@ -20,10 +21,17 @@ const SLED_FAMILY_MODELS = [
   { key: "2-persoane", count: 2, label: "2 persoane", dimensions: "8,7 × 9,6 cm", image: "/images/craciun/glob-saniuta-2-persoane.webp" }
 ];
 
+const MUG_FAMILY_MODELS = [
+  { count: 2, label: "2 omuleți", dimensions: "9,2 × 9,5 cm", image: "/images/craciun/glob-turta-dulce-cana-2.webp" },
+  { count: 3, label: "3 omuleți", dimensions: "8,2 × 9,6 cm", image: "/images/craciun/glob-turta-dulce-cana-3.webp" },
+  { count: 4, label: "4 omuleți", dimensions: "8,2 × 9,5 cm", image: "/images/craciun/glob-turta-dulce-cana-4.webp" }
+];
+
 const FAMILY_MODELS = new Map([
   [GNOME_FAMILY_ID, GNOME_MODELS],
   [FRAME_FAMILY_ID, FRAME_FAMILY_MODELS],
-  [SLED_FAMILY_ID, SLED_FAMILY_MODELS]
+  [SLED_FAMILY_ID, SLED_FAMILY_MODELS],
+  [MUG_FAMILY_ID, MUG_FAMILY_MODELS]
 ]);
 
 function getFamilyModels(productId) {
@@ -43,8 +51,8 @@ function expandGnomeFamilyVariants(product) {
     images: [model.image],
     personalization_required: true,
     personalization_max_length: 300,
-    personalization_label: product.id === SLED_FAMILY_ID ? "Prenume" : product.id === FRAME_FAMILY_ID ? "Familie, prenume și an" : "Text plăcuță și prenume"
+    personalization_label: [SLED_FAMILY_ID, MUG_FAMILY_ID].includes(product.id) ? "Prenume" : product.id === FRAME_FAMILY_ID ? "Familie, prenume și an" : "Text plăcuță și prenume"
   }));
 }
 
-module.exports = { GNOME_FAMILY_ID, GNOME_MODELS, FRAME_FAMILY_ID, FRAME_FAMILY_MODELS, SLED_FAMILY_ID, SLED_FAMILY_MODELS, getFamilyModels, expandGnomeFamilyVariants };
+module.exports = { MUG_FAMILY_ID, MUG_FAMILY_MODELS, GNOME_FAMILY_ID, GNOME_MODELS, FRAME_FAMILY_ID, FRAME_FAMILY_MODELS, SLED_FAMILY_ID, SLED_FAMILY_MODELS, getFamilyModels, expandGnomeFamilyVariants };
