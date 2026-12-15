@@ -19,7 +19,7 @@
   }
 
   function update(showImage) {
-    const variant = variants.find(item => item.gnome_count === Number(model.value));
+    const variant = variants.find(item => String(item.model_key || item.gnome_count) === model.value);
     button.disabled = !variant;
     if (!variant) return;
     fields.forEach((field, index) => {
@@ -30,7 +30,8 @@
       if (!active) field.setCustomValidity("");
     });
     const names = fields.slice(0, variant.gnome_count).map(clean);
-    let details = clean(inscription) + "; Prenume de la stânga la dreapta: " + names.join(", ");
+    const namesText = "Prenume de la stânga la dreapta: " + names.join(", ");
+    let details = inscription ? clean(inscription) + "; " + namesText : namesText;
     if (year) {
       year.setCustomValidity(/^\d{4}$/.test(year.value) ? "" : "Scrie anul cu patru cifre.");
       details += "; An: " + year.value;
@@ -56,8 +57,8 @@
     new MutationObserver(() => {
       const image = gallery.querySelector(".g-slide.is-active")?.getAttribute("src");
       const variant = variants.find(item => item.images[0] === image);
-      if (variant && Number(model.value) !== variant.gnome_count) {
-        model.value = String(variant.gnome_count);
+      if (variant && model.value !== String(variant.model_key || variant.gnome_count)) {
+        model.value = String(variant.model_key || variant.gnome_count);
         update(false);
       }
     }).observe(gallery.querySelector(".gallery-track"), { subtree: true, attributes: true, attributeFilter: ["class"] });

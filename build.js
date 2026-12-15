@@ -17,7 +17,7 @@ const { DAISY_ID, DAISY_COLORS, expandDaisyColors } = require("./daisy-color-var
 const { BUTTERFLY_ID, BUTTERFLY_COLORS, expandButterflyColors } = require("./butterfly-color-variants.js");
 const christmasSeo = require("./content/christmas-seo.json");
 const { FAMILY_STOCKING_ID, expandFamilyStockingVariants } = require("./family-stocking-variants.js");
-const { GNOME_FAMILY_ID, GNOME_MODELS, FRAME_FAMILY_ID, FRAME_FAMILY_MODELS, expandGnomeFamilyVariants } = require("./gnome-family-variants.js");
+const { GNOME_FAMILY_ID, FRAME_FAMILY_ID, SLED_FAMILY_ID, getFamilyModels, expandGnomeFamilyVariants } = require("./gnome-family-variants.js");
 const topperPersonalization = require("./topper-personalization.js");
 const productDetails = require("./product-details.js");
 const categoryPages = require("./category-page.js");
@@ -463,7 +463,7 @@ const ORNAMENT_ENGRAVING = new Map([
 
 function pageTemplate(prod) {
   const ornamentEngraving = ORNAMENT_ENGRAVING.get(prod.id);
-  const familyModels = prod.id === FRAME_FAMILY_ID ? FRAME_FAMILY_MODELS : GNOME_MODELS;
+  const familyModels = getFamilyModels(prod.id);
   const isCakeBoxSet = ["set-5-cutiute-tort-bluey-personalizate", "set-5-cutiute-tort-patrula-catelusilor-personalizate"].includes(prod.id);
   const brand = "Boundless Collection";
   const title = esc(prod.title || "");
@@ -930,19 +930,21 @@ ${prod.id === BUTTERFLY_ID ? `
     <input id="mickeyName" type="text" required maxlength="40" autocomplete="off" placeholder="Ex.: Vladimir" style="box-sizing:border-box;width:100%;padding:12px;border:1px solid #cdbdc2;border-radius:8px">
     <small>Scrie numele exact cum dorești să apară. Pentru alt nume sau altă inițială, adaugă separat în coș.</small>
   </form>` : ""}
-  ${[GNOME_FAMILY_ID, FRAME_FAMILY_ID].includes(prod.id) ? `
+  ${familyModels.length > 0 ? `
   <form id="gnomeFamilyOptions" data-variants="${esc(JSON.stringify(expandGnomeFamilyVariants(prod)))}" style="display:block;text-align:left;margin:20px 0">
     <label for="gnomeCount" style="display:block;font-weight:600;margin-bottom:8px">Modelul dorit *</label>
     <select id="gnomeCount" required style="width:100%;padding:12px;border:1px solid #cdbdc2;border-radius:8px">
-      ${familyModels.map(model => `<option value="${model.count}">${model.label}</option>`).join("")}
+      ${familyModels.map(model => `<option value="${model.key || model.count}">${model.label}</option>`).join("")}
     </select>
     <p id="gnomeDimensions" role="status" aria-live="polite">Dimensiuni model ales: ${familyModels[0].dimensions}</p>
+    ${prod.id !== SLED_FAMILY_ID ? `
     <label for="gnomeInscription" style="display:block;font-weight:600;margin:14px 0 8px">Textul complet de pe plăcuță *</label>
     <input id="gnomeInscription" type="text" required maxlength="70" placeholder="Ex. Familia Tudose sau Frații Avram" autocomplete="off" style="box-sizing:border-box;width:100%;padding:12px;border:1px solid #cdbdc2;border-radius:8px">
+    ` : ""}
     ${[1, 2, 3, 4].map(index => `
-    <div data-gnome-group ${index > 3 ? "hidden" : ""} style="margin-top:12px">
+    <div data-gnome-group ${index > familyModels[0].count ? "hidden" : ""} style="margin-top:12px">
       <label for="gnomeName${index}" style="display:block;font-weight:600;margin-bottom:8px">Prenumele ${index}, de la stânga *</label>
-      <input id="gnomeName${index}" data-gnome-name type="text" maxlength="40" ${index <= 3 ? "required" : "disabled"} autocomplete="off" style="box-sizing:border-box;width:100%;padding:12px;border:1px solid #cdbdc2;border-radius:8px">
+      <input id="gnomeName${index}" data-gnome-name type="text" maxlength="40" ${index <= familyModels[0].count ? "required" : "disabled"} autocomplete="off" style="box-sizing:border-box;width:100%;padding:12px;border:1px solid #cdbdc2;border-radius:8px">
     </div>`).join("")}
     ${prod.id === FRAME_FAMILY_ID ? `
     <label for="familyFrameYear" style="display:block;font-weight:600;margin:14px 0 8px">Anul *</label>
@@ -1035,7 +1037,7 @@ ${prod.id === WOODEN_TREE_ID ? '<input type="hidden" id="productQuantity" value=
             ${isCakeBoxSet || ornamentEngraving || ["glob-lemn-familie-turta-dulce", "glob-lemn-coronita-funda-nume", "glob-lemn-bradut-nume", "glob-lemn-casuta-iarna-familie", "glob-lemn-primul-craciun-bebe", "glob-lemn-primul-craciun-casatoriti", "glob-lemn-primul-craciun-casa-noua", "glob-lemn-dinozaur-nume", "glob-lemn-om-zapada-nume", "glob-lemn-unicorn-nume", "glob-lemn-sanie-reni-nume", "glob-lemn-iepuras-morcov-nume", "glob-lemn-caciula-ajurat-nume", "glob-lemn-fetita-fursecuri-nume", "glob-lemn-clopotei-fulgi-nume", "glob-lemn-pisica-cadou-nume", "glob-lemn-om-zapada-fulgi-nume", "glob-lemn-familie-un-copil-nume", "glob-lemn-fluture-floare-nume", "glob-lemn-familie-funda-inima-nume", "glob-lemn-familie-fetita-nume", "glob-lemn-fundita-nume", "glob-lemn-nume-color-mos-ren", "glob-lemn-nume-vertical-turta-dulce", "glob-lemn-ren-felinar-cadouri-nume"].includes(prod.id) ? 'data-options-form="familyOrnamentOptions"' : ''}
             ${prod.id === "glob-lemn-mickey-initiala-nume" ? 'data-options-form="mickeyOrnamentOptions"' : ''}
             ${prod.id === FAMILY_STOCKING_ID ? 'data-options-form="familyStockingOptions"' : ''}
-            ${[GNOME_FAMILY_ID, FRAME_FAMILY_ID].includes(prod.id) ? 'data-options-form="gnomeFamilyOptions"' : ''}
+            ${familyModels.length > 0 ? 'data-options-form="gnomeFamilyOptions"' : ''}
             ${prod.id === WOODEN_TREE_ID ? 'data-options-form="woodenTreeOptions"' : ''}
             ${prod.id === WOODEN_ORNAMENT_ID ? 'data-options-form="woodenOrnamentOptions" disabled' : ''}
             ${prod.id === "sticker-nume-personalizat-20cm" ? 'data-options-form="stickerNameOptions"' : ''}
@@ -1104,7 +1106,7 @@ ${prod.id === WOODEN_TREE_ID ? '<input type="hidden" id="productQuantity" value=
   ${prod.id === DAISY_ID ? '<script src="/daisy-color-options.js" defer></script>' : ''}
   ${prod.id === BUTTERFLY_ID ? '<script src="/butterfly-color-options.js" defer></script>' : ''}
   ${prod.id === FAMILY_STOCKING_ID ? '<script src="/family-stocking-options.js" defer></script>' : ''}
-  ${[GNOME_FAMILY_ID, FRAME_FAMILY_ID].includes(prod.id) ? '<script src="/gnome-family-options.js" defer></script>' : ''}
+  ${familyModels.length > 0 ? '<script src="/gnome-family-options.js" defer></script>' : ''}
   ${prod.id === "glob-lemn-mickey-initiala-nume" ? '<script src="/mickey-ornament-options.js" defer></script>' : ''}
   ${prod.photo_required ? '<script src="/photo-ornament-upload.js" defer></script>' : ''}
   ${isCakeBoxSet || ornamentEngraving || ["glob-lemn-familie-turta-dulce", "glob-lemn-coronita-funda-nume", "glob-lemn-bradut-nume", "glob-lemn-casuta-iarna-familie", "glob-lemn-primul-craciun-bebe", "glob-lemn-primul-craciun-casatoriti", "glob-lemn-primul-craciun-casa-noua", "glob-lemn-dinozaur-nume", "glob-lemn-om-zapada-nume", "glob-lemn-unicorn-nume", "glob-lemn-sanie-reni-nume", "glob-lemn-iepuras-morcov-nume", "glob-lemn-caciula-ajurat-nume", "glob-lemn-fetita-fursecuri-nume", "glob-lemn-clopotei-fulgi-nume", "glob-lemn-pisica-cadou-nume", "glob-lemn-om-zapada-fulgi-nume", "glob-lemn-familie-un-copil-nume", "glob-lemn-fluture-floare-nume", "glob-lemn-familie-funda-inima-nume", "glob-lemn-familie-fetita-nume", "glob-lemn-fundita-nume", "glob-lemn-nume-color-mos-ren", "glob-lemn-nume-vertical-turta-dulce", "glob-lemn-ren-felinar-cadouri-nume"].includes(prod.id) ? '<script src="/family-ornament-options.js" defer></script>' : ''}
@@ -1467,7 +1469,7 @@ function main() {
       material,
       min_quantity,
       ...topperPersonalization.settings({ id, title, desc: r.desc || "" }),
-      ...([GNOME_FAMILY_ID, FRAME_FAMILY_ID].includes(id) ? { personalization_required: true, personalization_label: id === FRAME_FAMILY_ID ? "Familie, prenume și an" : "Text plăcuță și prenume", personalization_max_length: 300 } : {}),
+      ...(getFamilyModels(id).length > 0 ? { personalization_required: true, personalization_label: id === SLED_FAMILY_ID ? "Prenume" : id === FRAME_FAMILY_ID ? "Familie, prenume și an" : "Text plăcuță și prenume", personalization_max_length: 300 } : {}),
       ...(["set-5-cutiute-tort-bluey-personalizate", "set-5-cutiute-tort-patrula-catelusilor-personalizate"].includes(id) ? { personalization_required: true, personalization_label: "Nume și vârstă", personalization_max_length: 100 } : {}),
       ...(ORNAMENT_ENGRAVING.has(id) ? { personalization_required: true, personalization_label: "Date pentru gravură", personalization_max_length: 100 } : {}),
       ...(id === "glob-lemn-primul-craciun-bebe" ? { personalization_required: true, personalization_label: "Nume" } : {}),

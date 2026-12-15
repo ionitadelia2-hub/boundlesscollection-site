@@ -1,5 +1,36 @@
 [
   {
+    "id": "glob-lemn-saniuta-personalizata",
+    "title": "Glob din lemn Familie pe săniuță – personalizat cu nume",
+    "price": 24.99,
+    "category": "craciun",
+    "product_type": "craciun",
+    "desc": "Glob de Crăciun din lemn cu personaje zâmbitoare pe săniuță, personalizat cu prenumele celor dragi. Căciulile, fularele și detaliile de iarnă completează un ornament pentru brad, potrivit pentru familie, prieteni sau cuplu. Alege unul dintre cele două modele cu 4 persoane sau varianta cu 2 persoane. Completează prenumele de la stânga la dreapta, după poziția personajelor din fotografia modelului ales. Caracteristici: Material: Lemn | Formă: Săniuță cu personaje de iarnă | Preț: 24,99 lei/bucată pentru oricare dintre cele trei modele | Model 1, 4 persoane: 9,3 × 8,9 cm | Model 2, 4 persoane: 9,1 × 8,9 cm | Model 3, 2 persoane: 8,7 × 9,6 cm | Ordine dimensiuni: Lățime × înălțime | Personalizare: Prenume, incluse în preț | Prindere: Panglică roșie | Conținut: 1 ornament, în modelul selectat. Fotografiile prezintă exemple de personalizare: Delia, Gabi, Nicoleta și Maria pentru primul model; Cristi, Vali, Ștefania și Mario pentru al doilea; Cristi și Delia pentru al treilea. Pe ornamentul comandat apar prenumele completate de tine. Decorul fotografic este folosit pentru prezentare.",
+    "images": [
+      "/images/craciun/glob-saniuta-4-model-1.webp",
+      "/images/craciun/glob-saniuta-4-model-2.webp",
+      "/images/craciun/glob-saniuta-2-persoane.webp"
+    ],
+    "tags": [
+      "globuri din lemn",
+      "glob personalizat",
+      "familie pe saniuta",
+      "glob saniuta",
+      "cadou familie",
+      "cadou cuplu",
+      "personaje iarna",
+      "nume personalizate"
+    ],
+    "slug": "glob-din-lemn-familie-pe-saniuta-personalizat-cu-nume-glob-lem",
+    "google_product_category": "Home & Garden > Decor > Seasonal & Holiday Decorations > Holiday Ornaments",
+    "material": "",
+    "min_quantity": 1,
+    "personalization_required": true,
+    "personalization_label": "Prenume",
+    "personalization_max_length": 300,
+    "mpn": ""
+  },
+  {
     "id": "glob-lemn-familie-in-rama-personalizat",
     "title": "Glob din lemn Familie în ramă – personalizat cu nume și an",
     "price": 24.99,
