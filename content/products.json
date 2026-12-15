@@ -1,5 +1,36 @@
 [
   {
+    "id": "glob-lemn-familie-spiridusi-personalizat",
+    "title": "Glob din lemn Familie de spiriduși – personalizat cu nume",
+    "price": 24.99,
+    "category": "craciun",
+    "product_type": "craciun",
+    "desc": "Glob de Crăciun din lemn, personalizat cu prenumele celor dragi și textul dorit pe plăcuța de la bază. Spiridușii cu căciuli maro, bărbi în nuanța lemnului și fulgi de nea alcătuiesc un ornament pentru familie sau frați. Alege din selector modelul cu 2, 3 sau 4 spiriduși, apoi completează textul plăcuței și prenumele în ordinea dorită, de la stânga la dreapta. Caracteristici: Material: Lemn | Preț: 24,99 lei/bucată pentru oricare dintre cele trei modele | Model 2 spiriduși: 9,96 × 9,3 cm | Model 3 spiriduși: 10,2 × 9 cm | Model 4 spiriduși: 10,7 × 8,3 cm | Ordine dimensiuni: Lățime × înălțime | Personalizare: Text plăcuță și prenume, incluse în preț | Prindere: Panglică roșie | Conținut: 1 ornament, în modelul selectat. Exemplele fotografiate sunt Familia Tudose, cu Nikolas, Maria și Andrei; Frații Avram, cu Vlad și Alex; Familia Anghel, cu Alina, Andrada, Vlad și Vicențiu. Pe ornamentul comandat apar numele și textul completate de tine. Decorul fotografic este folosit pentru prezentare.",
+    "images": [
+      "/images/craciun/glob-spiridusi-familie-3.webp",
+      "/images/craciun/glob-spiridusi-frati-2.webp",
+      "/images/craciun/glob-spiridusi-familie-4.webp"
+    ],
+    "tags": [
+      "globuri din lemn",
+      "glob personalizat",
+      "familie spiridusi",
+      "glob familie",
+      "glob frati",
+      "gnomi craciun",
+      "cadou familie",
+      "nume personalizate"
+    ],
+    "slug": "glob-din-lemn-familie-de-spiridusi-personalizat-cu-nume-glob-lem",
+    "google_product_category": "Home & Garden > Decor > Seasonal & Holiday Decorations > Holiday Ornaments",
+    "material": "",
+    "min_quantity": 1,
+    "personalization_required": true,
+    "personalization_label": "Text plăcuță și prenume",
+    "personalization_max_length": 300,
+    "mpn": ""
+  },
+  {
     "id": "glob-primul-craciun-talpite-nume-relief",
     "title": "Glob „Primul meu Crăciun” cu tălpițe decupate și nume în relief",
     "price": 20,

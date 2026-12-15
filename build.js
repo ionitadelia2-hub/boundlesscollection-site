@@ -17,6 +17,7 @@ const { DAISY_ID, DAISY_COLORS, expandDaisyColors } = require("./daisy-color-var
 const { BUTTERFLY_ID, BUTTERFLY_COLORS, expandButterflyColors } = require("./butterfly-color-variants.js");
 const christmasSeo = require("./content/christmas-seo.json");
 const { FAMILY_STOCKING_ID, expandFamilyStockingVariants } = require("./family-stocking-variants.js");
+const { GNOME_FAMILY_ID, GNOME_MODELS, expandGnomeFamilyVariants } = require("./gnome-family-variants.js");
 const topperPersonalization = require("./topper-personalization.js");
 const productDetails = require("./product-details.js");
 const categoryPages = require("./category-page.js");
@@ -928,6 +929,22 @@ ${prod.id === BUTTERFLY_ID ? `
     <input id="mickeyName" type="text" required maxlength="40" autocomplete="off" placeholder="Ex.: Vladimir" style="box-sizing:border-box;width:100%;padding:12px;border:1px solid #cdbdc2;border-radius:8px">
     <small>Scrie numele exact cum dorești să apară. Pentru alt nume sau altă inițială, adaugă separat în coș.</small>
   </form>` : ""}
+  ${prod.id === GNOME_FAMILY_ID ? `
+  <form id="gnomeFamilyOptions" data-variants="${esc(JSON.stringify(expandGnomeFamilyVariants(prod)))}" style="display:block;text-align:left;margin:20px 0">
+    <label for="gnomeCount" style="display:block;font-weight:600;margin-bottom:8px">Modelul dorit *</label>
+    <select id="gnomeCount" required style="width:100%;padding:12px;border:1px solid #cdbdc2;border-radius:8px">
+      ${GNOME_MODELS.map(model => `<option value="${model.count}">${model.label}</option>`).join("")}
+    </select>
+    <p id="gnomeDimensions" role="status" aria-live="polite">Dimensiuni model ales: 10,2 × 9 cm</p>
+    <label for="gnomeInscription" style="display:block;font-weight:600;margin:14px 0 8px">Textul complet de pe plăcuță *</label>
+    <input id="gnomeInscription" type="text" required maxlength="70" placeholder="Ex. Familia Tudose sau Frații Avram" autocomplete="off" style="box-sizing:border-box;width:100%;padding:12px;border:1px solid #cdbdc2;border-radius:8px">
+    ${[1, 2, 3, 4].map(index => `
+    <div data-gnome-group ${index > 3 ? "hidden" : ""} style="margin-top:12px">
+      <label for="gnomeName${index}" style="display:block;font-weight:600;margin-bottom:8px">Prenumele ${index}, de la stânga *</label>
+      <input id="gnomeName${index}" data-gnome-name type="text" maxlength="40" ${index <= 3 ? "required" : "disabled"} autocomplete="off" style="box-sizing:border-box;width:100%;padding:12px;border:1px solid #cdbdc2;border-radius:8px">
+    </div>`).join("")}
+    <p>Personalizarea este inclusă. Scrie prenumele în ordinea în care dorești să apară, de la stânga la dreapta. Pentru alte nume sau alt model, adaugă separat în coș.</p>
+  </form>` : ""}
   ${prod.id === FAMILY_STOCKING_ID ? `
   <form id="familyStockingOptions" data-variants="${esc(JSON.stringify(expandFamilyStockingVariants(prod)))}" style="display:block;text-align:left;margin:20px 0">
     <p><strong>35 lei pentru 1–5 inimioare · A șasea inimioară: +2 lei.</strong></p>
@@ -1013,6 +1030,7 @@ ${prod.id === WOODEN_TREE_ID ? '<input type="hidden" id="productQuantity" value=
             ${isCakeBoxSet || ornamentEngraving || ["glob-lemn-familie-turta-dulce", "glob-lemn-coronita-funda-nume", "glob-lemn-bradut-nume", "glob-lemn-casuta-iarna-familie", "glob-lemn-primul-craciun-bebe", "glob-lemn-primul-craciun-casatoriti", "glob-lemn-primul-craciun-casa-noua", "glob-lemn-dinozaur-nume", "glob-lemn-om-zapada-nume", "glob-lemn-unicorn-nume", "glob-lemn-sanie-reni-nume", "glob-lemn-iepuras-morcov-nume", "glob-lemn-caciula-ajurat-nume", "glob-lemn-fetita-fursecuri-nume", "glob-lemn-clopotei-fulgi-nume", "glob-lemn-pisica-cadou-nume", "glob-lemn-om-zapada-fulgi-nume", "glob-lemn-familie-un-copil-nume", "glob-lemn-fluture-floare-nume", "glob-lemn-familie-funda-inima-nume", "glob-lemn-familie-fetita-nume", "glob-lemn-fundita-nume", "glob-lemn-nume-color-mos-ren", "glob-lemn-nume-vertical-turta-dulce", "glob-lemn-ren-felinar-cadouri-nume"].includes(prod.id) ? 'data-options-form="familyOrnamentOptions"' : ''}
             ${prod.id === "glob-lemn-mickey-initiala-nume" ? 'data-options-form="mickeyOrnamentOptions"' : ''}
             ${prod.id === FAMILY_STOCKING_ID ? 'data-options-form="familyStockingOptions"' : ''}
+            ${prod.id === GNOME_FAMILY_ID ? 'data-options-form="gnomeFamilyOptions"' : ''}
             ${prod.id === WOODEN_TREE_ID ? 'data-options-form="woodenTreeOptions"' : ''}
             ${prod.id === WOODEN_ORNAMENT_ID ? 'data-options-form="woodenOrnamentOptions" disabled' : ''}
             ${prod.id === "sticker-nume-personalizat-20cm" ? 'data-options-form="stickerNameOptions"' : ''}
@@ -1081,6 +1099,7 @@ ${prod.id === WOODEN_TREE_ID ? '<input type="hidden" id="productQuantity" value=
   ${prod.id === DAISY_ID ? '<script src="/daisy-color-options.js" defer></script>' : ''}
   ${prod.id === BUTTERFLY_ID ? '<script src="/butterfly-color-options.js" defer></script>' : ''}
   ${prod.id === FAMILY_STOCKING_ID ? '<script src="/family-stocking-options.js" defer></script>' : ''}
+  ${prod.id === GNOME_FAMILY_ID ? '<script src="/gnome-family-options.js" defer></script>' : ''}
   ${prod.id === "glob-lemn-mickey-initiala-nume" ? '<script src="/mickey-ornament-options.js" defer></script>' : ''}
   ${prod.photo_required ? '<script src="/photo-ornament-upload.js" defer></script>' : ''}
   ${isCakeBoxSet || ornamentEngraving || ["glob-lemn-familie-turta-dulce", "glob-lemn-coronita-funda-nume", "glob-lemn-bradut-nume", "glob-lemn-casuta-iarna-familie", "glob-lemn-primul-craciun-bebe", "glob-lemn-primul-craciun-casatoriti", "glob-lemn-primul-craciun-casa-noua", "glob-lemn-dinozaur-nume", "glob-lemn-om-zapada-nume", "glob-lemn-unicorn-nume", "glob-lemn-sanie-reni-nume", "glob-lemn-iepuras-morcov-nume", "glob-lemn-caciula-ajurat-nume", "glob-lemn-fetita-fursecuri-nume", "glob-lemn-clopotei-fulgi-nume", "glob-lemn-pisica-cadou-nume", "glob-lemn-om-zapada-fulgi-nume", "glob-lemn-familie-un-copil-nume", "glob-lemn-fluture-floare-nume", "glob-lemn-familie-funda-inima-nume", "glob-lemn-familie-fetita-nume", "glob-lemn-fundita-nume", "glob-lemn-nume-color-mos-ren", "glob-lemn-nume-vertical-turta-dulce", "glob-lemn-ren-felinar-cadouri-nume"].includes(prod.id) ? '<script src="/family-ornament-options.js" defer></script>' : ''}
@@ -1443,6 +1462,7 @@ function main() {
       material,
       min_quantity,
       ...topperPersonalization.settings({ id, title, desc: r.desc || "" }),
+      ...(id === GNOME_FAMILY_ID ? { personalization_required: true, personalization_label: "Text plăcuță și prenume", personalization_max_length: 300 } : {}),
       ...(["set-5-cutiute-tort-bluey-personalizate", "set-5-cutiute-tort-patrula-catelusilor-personalizate"].includes(id) ? { personalization_required: true, personalization_label: "Nume și vârstă", personalization_max_length: 100 } : {}),
       ...(ORNAMENT_ENGRAVING.has(id) ? { personalization_required: true, personalization_label: "Date pentru gravură", personalization_max_length: 100 } : {}),
       ...(id === "glob-lemn-primul-craciun-bebe" ? { personalization_required: true, personalization_label: "Nume" } : {}),
