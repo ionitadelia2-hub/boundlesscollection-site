@@ -1,5 +1,36 @@
 [
   {
+    "id": "glob-lemn-familie-in-rama-personalizat",
+    "title": "Glob din lemn Familie în ramă – personalizat cu nume și an",
+    "price": 24.99,
+    "category": "craciun",
+    "product_type": "craciun",
+    "desc": "Glob de Crăciun din lemn în formă de ramă, cu personaje zâmbitoare îmbrăcate de iarnă, personalizat cu prenumele celor dragi, numele familiei sau textul ales și anul. Alege modelul cu 2, 3 sau 4 persoane din selector. Fotografia, dimensiunile și câmpurile pentru prenume se schimbă în funcție de alegere. Completează prenumele în ordinea dorită, de la stânga la dreapta. Caracteristici: Material: Lemn | Formă: Ramă cu personaje de iarnă | Preț: 24,99 lei/bucată pentru oricare dintre cele trei modele | Model 3 persoane: 10,3 × 10,1 cm | Model 2 persoane: 10,1 × 9,9 cm | Model 4 persoane: 10 × 9,7 cm | Ordine dimensiuni: Lățime × înălțime | Personalizare: Prenume, text de familie și an, incluse în preț | Prindere: Panglică roșie | Conținut: 1 ornament, în modelul selectat. Fotografiile prezintă exemple de personalizare: Familia Pavel, cu Cosmin, Matei și Loredana; Frații Pîrvu, cu Cristi și Mario; Familia Pîrvu, cu Vali, Cristian, Mario și Ștefania. Pe ornamentul comandat apar datele completate de tine. Decorul fotografic este folosit pentru prezentare.",
+    "images": [
+      "/images/craciun/glob-familie-in-rama-3.webp",
+      "/images/craciun/glob-frati-in-rama-2.webp",
+      "/images/craciun/glob-familie-in-rama-4.webp"
+    ],
+    "tags": [
+      "globuri din lemn",
+      "glob personalizat",
+      "familie in rama",
+      "glob familie",
+      "glob frati",
+      "personaje iarna",
+      "cadou familie",
+      "nume si an"
+    ],
+    "slug": "glob-din-lemn-familie-in-rama-personalizat-cu-nume-si-an-glob-lem",
+    "google_product_category": "Home & Garden > Decor > Seasonal & Holiday Decorations > Holiday Ornaments",
+    "material": "",
+    "min_quantity": 1,
+    "personalization_required": true,
+    "personalization_label": "Familie, prenume și an",
+    "personalization_max_length": 300,
+    "mpn": ""
+  },
+  {
     "id": "glob-lemn-familie-spiridusi-personalizat",
     "title": "Glob din lemn Familie de spiriduși – personalizat cu nume",
     "price": 24.99,

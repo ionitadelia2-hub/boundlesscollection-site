@@ -6,6 +6,7 @@
   const variants = JSON.parse(form.dataset.variants);
   const model = document.getElementById("gnomeCount");
   const inscription = document.getElementById("gnomeInscription");
+  const year = document.getElementById("familyFrameYear");
   const dimensions = document.getElementById("gnomeDimensions");
   const gallery = document.querySelector("[data-gallery]");
   const price = document.querySelector(".price-badge");
@@ -29,7 +30,11 @@
       if (!active) field.setCustomValidity("");
     });
     const names = fields.slice(0, variant.gnome_count).map(clean);
-    const details = clean(inscription) + "; Prenume de la stânga la dreapta: " + names.join(", ");
+    let details = clean(inscription) + "; Prenume de la stânga la dreapta: " + names.join(", ");
+    if (year) {
+      year.setCustomValidity(/^\d{4}$/.test(year.value) ? "" : "Scrie anul cu patru cifre.");
+      details += "; An: " + year.value;
+    }
     button.dataset.id = variant.id;
     button.dataset.price = Number(variant.price).toFixed(2);
     button.dataset.image = variant.images[0];
