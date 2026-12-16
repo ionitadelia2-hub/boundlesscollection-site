@@ -1,5 +1,5 @@
 const { MINI_FLORAL_ID, MINI_FLORAL_COLORS, expandMiniFloralColors } = require("./mini-floral-colors.js");
-const { FRAGRANCES, isFreshener } = require("./freshener-scents.js");
+const { FRAGRANCES, hasSelectableScent } = require("./freshener-scents.js");
 const { NICOLAE_IDS, expandNicolaeVariants } = require("./nicolae-variants.js");
 // build.js — generează site-ul static în /public din content/products.csv
 // Node >= 18, fără dependențe externe
@@ -868,7 +868,7 @@ ${prod.id === BUTTERFLY_ID ? `
       ${prod.paper_options.map(option => `<option value="/p/${esc(option.slug)}.html"${option.weight === prod.paper_weight ? " selected" : ""}>${esc(option.label)} — ${option.price.toFixed(2).replace(".", ",")} lei/buc.</option>`).join("")}
     </select>
   </div>` : ""}
-  ${isFreshener(prod) ? `
+  ${hasSelectableScent(prod) ? `
   <form id="freshenerOptions" style="display:block;text-align:left;margin:20px 0">
     <label for="freshenerScent" style="display:block;font-weight:600;margin-bottom:8px">Alege aroma *</label>
     <select id="freshenerScent" name="scent" required aria-describedby="freshenerScentHelp" style="box-sizing:border-box;width:100%;padding:12px;border:1px solid #cdbdc2;border-radius:8px;background:#fff">
@@ -1042,7 +1042,7 @@ ${prod.id === WOODEN_TREE_ID ? '<input type="hidden" id="productQuantity" value=
             ${prod.id === WOODEN_ORNAMENT_ID ? 'data-options-form="woodenOrnamentOptions" disabled' : ''}
             ${prod.id === "sticker-nume-personalizat-20cm" ? 'data-options-form="stickerNameOptions"' : ''}
             ${prod.photo_required ? 'data-options-form="photoOrnamentOptions" disabled' : ''}
-            ${isFreshener(prod) ? 'data-options-form="freshenerOptions"' : ''}
+            ${hasSelectableScent(prod) ? 'data-options-form="freshenerOptions"' : ''}
             ${prod.id === WAX_TREE_ID ? 'data-options-form="waxTreeColors"' : ''}
             ${topperPersonalization.isPersonalizedTopper(prod) ? 'data-options-form="topperPersonalization"' : ''}
             ${prod.id === MINI_FLORAL_ID ? 'data-options-form="miniFloralColors"' : ''}

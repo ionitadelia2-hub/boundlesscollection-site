@@ -101,8 +101,8 @@ for (const [orderProductIndex, item] of products.entries()) {
   if (product?.personalization_required && (!productName || productName.length > (product.personalization_max_length || 40) || /[\u0000-\u001f\u007f]/.test(productName))) {
     return res.status(400).json({ ok: false, error: "Scrie un text valid pentru fiecare produs personalizat (maximum " + (product.personalization_max_length || 40) + " de caractere)." });
   }
-  const fragrance = freshenerScents.isFreshener(product) ? freshenerScents.findFragrance(item?.scent) : null;
-  if (freshenerScents.isFreshener(product) && !fragrance) {
+  const fragrance = freshenerScents.hasSelectableScent(product) ? freshenerScents.findFragrance(item?.scent) : null;
+  if (freshenerScents.hasSelectableScent(product) && !fragrance) {
     return res.status(400).json({ ok: false, error: "Alege aroma fiecărui odorizant pe pagina produsului și adaugă-l din nou în coș." });
   }
   const uniqueKey = JSON.stringify([product?.id, theme, productName, fragrance?.id || "", product?.photo_required ? orderProductIndex : null]);

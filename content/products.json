@@ -1,5 +1,34 @@
 [
   {
+    "id": "odorizant-dulap-inima-ajurata-craciun",
+    "title": "Odorizant de dulap parfumat Inimă de Crăciun – în cutie cadou",
+    "price": 29.99,
+    "category": "odorizante de dulap",
+    "product_type": "odorizante de dulap",
+    "desc": "Odorizant de dulap parfumat, realizat manual din ceară, în formă de inimă cu decupaj central. Decorul cu crenguțe verzi, două bobițe roșii și accente aurii îi oferă un aspect festiv, potrivit pentru un cadou de Crăciun. Este prevăzut cu panglică albă pentru agățare și se livrează în cutie albă cu fereastră, decorată cu fundă roșie și felie de portocală uscată, pe un pat de hârtie decorativă. Caracteristici: Formă: inimă cu decupaj | Greutate: 23 g | Înălțime: 7 cm, fără panglică | Grosime: 1 cm | Parfumat | Aroma poate varia în funcție de lot și de disponibilitate; acest produs nu include alegerea unui parfum anume | Preț: 29,99 lei/bucată | Ambalaj cadou inclus | Conținut: 1 odorizant parfumat și cutia sa. Fiind un produs handmade, decorul și nuanțele pot varia ușor. Mod de utilizare: agață odorizantul în dulap sau dressing, evitând contactul direct cu hainele și alte textile. Păstrează-l într-un loc răcoros și uscat, ferit de soare și de surse de căldură. Nu se aprinde. Produs necomestibil; nu este o jucărie. A nu se lăsa la îndemâna copiilor și a animalelor. Decorul din fundalul fotografiilor nu este inclus.",
+    "images": [
+      "/images/odorizante/odorizant-inima-ajurata-craciun-langa-cutie.webp",
+      "/images/odorizante/odorizant-inima-ajurata-craciun-produs.webp",
+      "/images/odorizante/odorizant-inima-ajurata-craciun-in-cutie.webp"
+    ],
+    "tags": [
+      "odorizant dulap",
+      "odorizant parfumat",
+      "odorizant de dulap",
+      "inima",
+      "craciun",
+      "cadou parfumat",
+      "cutie cadou",
+      "handmade",
+      "decor festiv"
+    ],
+    "slug": "odorizant-de-dulap-parfumat-inima-de-craciun-in-cutie-cadou-odorizan",
+    "google_product_category": "Home & Garden > Household Supplies > Household Cleaning Supplies > Air Fresheners",
+    "material": "",
+    "min_quantity": 1,
+    "mpn": ""
+  },
+  {
     "id": "glob-lemn-turta-dulce-in-cana-personalizat",
     "title": "Glob din lemn Omuleți de turtă dulce în cană – personalizat cu nume",
     "price": 24.99,
