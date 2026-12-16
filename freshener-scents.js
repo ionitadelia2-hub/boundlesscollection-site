@@ -105,7 +105,7 @@ function isFreshener(product) {
   return Boolean(product && (/odorizant/i.test(product.title || '') || /^odorizant-dulap-/.test(product.id || '')));
 }
 function hasSelectableScent(product) {
-  return isFreshener(product);
+  return isFreshener(product) || product?.id === "wax-melts-inimioare-botanice-set-2";
 }
 function findFragrance(id) {
   return FRAGRANCES.find(fragrance => fragrance.id === id);
