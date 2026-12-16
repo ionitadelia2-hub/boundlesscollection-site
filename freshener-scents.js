@@ -104,9 +104,8 @@ const FRAGRANCES = [
 function isFreshener(product) {
   return Boolean(product && (/odorizant/i.test(product.title || '') || /^odorizant-dulap-/.test(product.id || '')));
 }
-// Acest model se livrează cu aroma lotului, fără alegerea unui parfum.
 function hasSelectableScent(product) {
-  return isFreshener(product) && product.id !== "odorizant-dulap-inima-ajurata-craciun";
+  return isFreshener(product);
 }
 function findFragrance(id) {
   return FRAGRANCES.find(fragrance => fragrance.id === id);
