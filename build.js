@@ -212,6 +212,7 @@ const CATEGORY_MAP = {
   "caricaturi personalizate": { name: "Caricaturi personalizate", url: "/caricaturi-personalizate.html" },
   "cutii cerere nasi": { name: "Cutii cerere nași", url: "/cutii-cerere-nasi" },
   "lumanari decorative": { name: "Lumânări decorative", url: "/lumanari-decorative.html" },
+  "wax melts parfumate": { name: "Wax melts parfumate", url: "/wax-melts.html" },
   "invitatii": { name: "Invitații", url: "/invitatii.html" },
   "invitatii nunta": { name: "Invitații nuntă", url: "/invitatii-nunta.html" },
   "invitatii botez": { name: "Invitații botez", url: "/invitatii-botez.html" },
@@ -324,6 +325,7 @@ const PRODUCTS_DROPDOWN_HTML = `
     <a role="menuitem" href="/caricaturi-personalizate.html">Caricaturi personalizate</a>
     <a role="menuitem" href="/cutii-cerere-nasi">Cutii cerere nași</a>
     <a role="menuitem" href="/lumanari-decorative.html">Lumânări decorative</a>
+    <a role="menuitem" href="/wax-melts.html">Wax melts parfumate</a>
     <a role="menuitem" href="/articole-petreceri-copii.html" style="font-weight:600; color:#d47a96;">Petreceri Copii 🎈</a>
     <a role="menuitem" href="/tablouri-luminoase.html">Tablouri luminoase</a>
     <a role="menuitem" href="/tablouri-parfumate.html">Tablouri parfumate</a>
@@ -1195,6 +1197,7 @@ ${prod.id === WOODEN_TREE_ID ? '<input type="hidden" id="productQuantity" value=
       else if(ref.includes("/panouri-intampinare-sevalete")) back="/panouri-intampinare-sevalete.html";
       else if(ref.includes("/toppere-tort")) back="/toppere-tort.html";
       else if(ref.includes("/accesorii-pregatiri-nunta")) back="/accesorii-pregatiri-nunta.html";
+      else if(ref.includes("/wax-melts")) back="/wax-melts.html";
       else if(ref.includes("/lumanari-decorative")) back="/lumanari-decorative.html";
       else if(ref.includes("/craciun")) back="/craciun.html";
       else if(ref.includes("/tablouri-luminoase")) back="/tablouri-luminoase.html";
@@ -1446,7 +1449,7 @@ function main() {
       .split("|").map(s => s.trim()).filter(Boolean);
 
     const category = r.category || "";
-    const product_type = r.product_type || category || "";
+    const product_type = r.product_type || (tags.includes("wax melts parfumate") ? "wax melts parfumate" : category) || "";
     const gpc = r.google_product_category || "";
     const material = r.material || "";
 
@@ -1630,6 +1633,7 @@ const staticPagesForSitemap = [
   "/caricatura-valentines-day.html",
   "/caricatura-cuplu.html",
   "/lumanari-decorative.html",
+  "/wax-melts.html",
   "/articole-petreceri-copii.html",
   "/placute-lunare-bebelusi",
   "/tablouri-luminoase.html",
