@@ -1,5 +1,35 @@
 [
   {
+    "id": "set-toppere-tort-cinnamoroll-personalizat",
+    "title": "Set toppere tort Cinnamoroll personalizat cu nume și vârstă – 7 piese",
+    "price": 35,
+    "category": "toppere tort",
+    "product_type": "toppere tort",
+    "desc": "Set de 7 toppere pentru tort cu tematică Cinnamoroll, în nuanțe pastel de roz, bleu, lila și galben, personalizat cu numele și vârsta copilului. Setul include un topper central cu Cinnamoroll, curcubeu, norișor, fundă, nume și cifra aniversară, plus șase piese laterale: Cinnamoroll cu baloane, Cinnamoroll cu pălărioară și cadou, Cinnamoroll cu inimioară, cupcake cu steluță, fundă bleu cu inimă și curcubeu cu norișori. Caracteristici: Material: Carton foto glossy 230 g/m² | Realizare: Imprimare într-un singur strat și decupare pe contur | Montare: Pe bețișoare | Conținut: 7 piese | Tematică: Cinnamoroll, curcubeu, baloane și inimioare | Culori: roz, bleu, lila și galben pastel | Personalizare cu nume și vârstă inclusă | Realizat la comandă | Preț: 35 lei pentru întregul set. Completează numele și vârsta în câmpurile de pe pagină înainte de a adăuga setul în coș. Numele „Oana” și cifra 6 din fotografie sunt exemple de personalizare. Tortul, suportul și decorul din fotografie sunt elemente de prezentare și nu sunt incluse. Decorațiuni necomestibile; îndepărtează topperele și bețișoarele înainte de porționarea tortului.",
+    "images": [
+      "/images/toppere/set-toppere-tort-cinnamoroll-personalizat.webp"
+    ],
+    "tags": [
+      "toppere tort",
+      "toppere tort cinnamoroll",
+      "topper tort personalizat",
+      "set toppere tort",
+      "topper tort nume si varsta",
+      "cinnamoroll",
+      "curcubeu pastel",
+      "decor tort aniversare",
+      "aniversare copii"
+    ],
+    "slug": "set-toppere-tort-cinnamoroll-personalizat-cu-nume-si-varsta-7-piese-set-topp",
+    "google_product_category": "Arts & Entertainment > Party & Celebration > Party Supplies",
+    "material": "",
+    "min_quantity": 1,
+    "personalization_required": true,
+    "personalization_label": "Personalizare",
+    "personalization_max_length": 100,
+    "mpn": ""
+  },
+  {
     "id": "wax-melts-inimioare-botanice-set-5",
     "title": "Wax melts parfumate Inimioare botanice – set 5 bucăți în cutie cadou",
     "price": 59.99,
