@@ -1,5 +1,40 @@
 [
   {
+    "id": "set-toppere-tort-vaiana-personalizat",
+    "title": "Set toppere tort Vaiana personalizat cu nume și vârstă – 7 piese",
+    "price": 35,
+    "category": "toppere tort",
+    "product_type": "toppere tort",
+    "desc": "Set de 7 toppere pentru tort cu tematică Vaiana (Moana), personalizat cu numele și vârsta copilului. Setul include un topper central cu nume și cifra aniversară, barcă, val și flori tropicale, plus șase piese laterale: Vaiana, Maui, Pua și Hei Hei împreună pe o singură piesă, țestoasă, hibiscus cu frunze și scoică cu perlă și steluță de mare. Culorile tropicale și detaliile inspirate de ocean completează decorul unui tort aniversar. Caracteristici: Material: Carton foto glossy 230 g/m² | Realizare: Imprimare într-un singur strat și decupare pe contur | Montare: Pe bețișoare | Conținut: 7 piese | Tematică: Vaiana, Maui, ocean și flori tropicale | Personalizare cu nume și vârstă inclusă | Realizat la comandă | Preț: 35 lei pentru întregul set. Dimensiuni fără bețișoare: Topper central cu nume și cifra aniversară: 10 cm lățime | Vaiana: 9,5 cm înălțime | Maui: 9 cm înălțime | Pua și Hei Hei: 7 cm înălțime | Țestoasă: 5,5 cm lățime | Hibiscus: 5 cm lățime | Scoică: 4,5 cm lățime. Completează numele și vârsta în câmpurile de pe pagină înainte de a adăuga setul în coș. Numele „Andreea” și cifra 7 din fotografie sunt exemple de personalizare. Tortul, suportul și decorul din fotografie sunt elemente de prezentare și nu sunt incluse. Decorațiuni necomestibile; îndepărtează topperele și bețișoarele înainte de porționarea tortului.",
+    "images": [
+      "/images/toppere/set-toppere-tort-vaiana-personalizat.webp"
+    ],
+    "tags": [
+      "toppere tort",
+      "toppere tort vaiana",
+      "toppere tort moana",
+      "topper tort personalizat",
+      "set toppere tort",
+      "topper tort nume si varsta",
+      "vaiana",
+      "maui",
+      "pua",
+      "hei hei",
+      "ocean",
+      "tropical",
+      "decor tort aniversare",
+      "aniversare copii"
+    ],
+    "slug": "set-toppere-tort-vaiana-personalizat-cu-nume-si-varsta-7-piese-set-topp",
+    "google_product_category": "Arts & Entertainment > Party & Celebration > Party Supplies",
+    "material": "",
+    "min_quantity": 1,
+    "personalization_required": true,
+    "personalization_label": "Personalizare",
+    "personalization_max_length": 100,
+    "mpn": ""
+  },
+  {
     "id": "set-toppere-tort-zootopia-2-personalizat",
     "title": "Set toppere tort Zootopia 2 personalizat cu nume și vârstă – 7 piese",
     "price": 35,
