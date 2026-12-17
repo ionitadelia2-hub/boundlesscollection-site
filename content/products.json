@@ -1,5 +1,38 @@
 [
   {
+    "id": "set-toppere-tort-super-mario-personalizat",
+    "title": "Set toppere tort Super Mario personalizat cu nume și vârstă – 7 piese",
+    "price": 35,
+    "category": "toppere tort",
+    "product_type": "toppere tort",
+    "desc": "Set de 7 toppere pentru tort cu tematică Super Mario, personalizat cu numele și vârsta copilului. Setul include un topper central cu nume și cifra aniversară, decor cu țeavă verde și monedă, plus șase piese laterale: Mario, Luigi, țeavă verde, ciupercă roșie, stea galbenă și bloc cu semnul întrebării. Culorile vii de roșu, verde, albastru și galben completează decorul unui tort aniversar inspirat de personajele preferate. Caracteristici: Material: Carton foto glossy 230 g/m² | Realizare: Imprimare într-un singur strat și decupare pe contur | Montare: Pe bețișoare | Conținut: 7 piese | Tematică: Super Mario, Luigi și elemente de joc | Personalizare cu nume și vârstă inclusă | Realizat la comandă | Preț: 35 lei pentru întregul set. Dimensiuni fără bețișoare: Topper central cu nume și cifra aniversară: 10 cm lățime | Mario: 9 cm înălțime | Luigi: 9 cm înălțime | Țeavă verde: 5,5 cm înălțime | Ciupercă: 5 cm înălțime | Stea: 4,5 cm lățime | Bloc cu semnul întrebării: 4,5 cm lățime. Completează numele și vârsta în câmpurile de pe pagină înainte de a adăuga setul în coș. Numele „Matei” și cifra 7 din fotografie sunt exemple de personalizare. Tortul, suportul și decorul din fotografie sunt elemente de prezentare și nu sunt incluse. Decorațiuni necomestibile; îndepărtează topperele și bețișoarele înainte de porționarea tortului.",
+    "images": [
+      "/images/toppere/set-toppere-tort-super-mario-personalizat.webp"
+    ],
+    "tags": [
+      "toppere tort",
+      "toppere tort super mario",
+      "topper tort mario",
+      "topper tort personalizat",
+      "set toppere tort",
+      "topper tort nume si varsta",
+      "super mario",
+      "luigi",
+      "ciuperca",
+      "stea",
+      "decor tort aniversare",
+      "aniversare copii"
+    ],
+    "slug": "set-toppere-tort-super-mario-personalizat-cu-nume-si-varsta-7-piese-set-topp",
+    "google_product_category": "Arts & Entertainment > Party & Celebration > Party Supplies",
+    "material": "",
+    "min_quantity": 1,
+    "personalization_required": true,
+    "personalization_label": "Personalizare",
+    "personalization_max_length": 100,
+    "mpn": ""
+  },
+  {
     "id": "set-toppere-tort-sonic-shadow-personalizat",
     "title": "Set toppere tort Sonic & Shadow personalizat cu nume și vârstă – 7 piese",
     "price": 35,
