@@ -1,5 +1,40 @@
 [
   {
+    "id": "set-toppere-tort-minionii-personalizat",
+    "title": "Set toppere tort Minionii personalizat cu nume și vârstă – 7 piese",
+    "price": 35,
+    "category": "toppere tort",
+    "product_type": "toppere tort",
+    "desc": "Set de 7 toppere pentru tort cu tematică Minionii, personalizat cu numele și vârsta copilului. Setul include un topper central cu nume și cifra aniversară, ochelari de minion, banană și fundiță roz, plus șase piese laterale: Kevin, un minion cu un ochi, Bob, banană, buchet de baloane și cadou cu fundă. Nuanțele de galben, albastru și roz completează decorul unui tort aniversar vesel. Caracteristici: Material: Carton foto glossy 230 g/m² | Realizare: Imprimare într-un singur strat și decupare pe contur | Montare: Pe bețișoare | Conținut: 7 piese | Tematică: Minionii, banane, baloane și cadouri | Personalizare cu nume și vârstă inclusă | Realizat la comandă | Preț: 35 lei pentru întregul set. Dimensiuni fără bețișoare: Topper central cu nume și cifra aniversară: 10 cm lățime | Kevin: 9 cm înălțime | Minion cu un ochi: 7,5 cm înălțime | Bob: 6,5 cm înălțime | Banană: 5 cm înălțime | Baloane: 6,5 cm înălțime | Cadou: 4,5 cm lățime. Completează numele și vârsta în câmpurile de pe pagină înainte de a adăuga setul în coș. Numele „Alessia” și cifra 6 din fotografie sunt exemple de personalizare. Tortul, suportul și decorul din fotografie sunt elemente de prezentare și nu sunt incluse. Decorațiuni necomestibile; îndepărtează topperele și bețișoarele înainte de porționarea tortului.",
+    "images": [
+      "/images/toppere/set-toppere-tort-minionii-personalizat.webp"
+    ],
+    "tags": [
+      "toppere tort",
+      "toppere tort minionii",
+      "topper tort minioni",
+      "topper tort personalizat",
+      "set toppere tort",
+      "topper tort nume si varsta",
+      "minionii",
+      "minions",
+      "kevin",
+      "bob",
+      "banane",
+      "baloane",
+      "decor tort aniversare",
+      "aniversare copii"
+    ],
+    "slug": "set-toppere-tort-minionii-personalizat-cu-nume-si-varsta-7-piese-set-topp",
+    "google_product_category": "Arts & Entertainment > Party & Celebration > Party Supplies",
+    "material": "",
+    "min_quantity": 1,
+    "personalization_required": true,
+    "personalization_label": "Personalizare",
+    "personalization_max_length": 100,
+    "mpn": ""
+  },
+  {
     "id": "set-toppere-tort-super-mario-personalizat",
     "title": "Set toppere tort Super Mario personalizat cu nume și vârstă – 7 piese",
     "price": 35,
