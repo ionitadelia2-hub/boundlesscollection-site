@@ -1,3 +1,4 @@
+const { WAX_GIFT_BOX_ID, WAX_GIFT_BOX_COLORS, expandWaxGiftBoxes } = require("./wax-gift-boxes.js");
 const { MINI_FLORAL_ID, MINI_FLORAL_COLORS, expandMiniFloralColors } = require("./mini-floral-colors.js");
 const { FRAGRANCES, hasSelectableScent } = require("./freshener-scents.js");
 const { NICOLAE_IDS, expandNicolaeVariants } = require("./nicolae-variants.js");
@@ -872,6 +873,11 @@ ${prod.id === BUTTERFLY_ID ? `
   </div>` : ""}
   ${hasSelectableScent(prod) ? `
   <form id="freshenerOptions" style="display:block;text-align:left;margin:20px 0">
+    ${prod.id === WAX_GIFT_BOX_ID ? `
+    <label for="waxGiftBoxColor" style="display:block;font-weight:600;margin-bottom:8px">Culoarea cutiei *</label>
+    <select id="waxGiftBoxColor" name="boxColor" required data-variants="${esc(JSON.stringify(expandWaxGiftBoxes(prod)))}" style="box-sizing:border-box;width:100%;padding:12px;margin-bottom:16px;border:1px solid #cdbdc2;border-radius:8px;background:#fff">
+      ${WAX_GIFT_BOX_COLORS.map(box => `<option value="${box.key}">${box.label}</option>`).join("")}
+    </select>` : ""}
     <label for="freshenerScent" style="display:block;font-weight:600;margin-bottom:8px">Alege aroma *</label>
     <select id="freshenerScent" name="scent" required aria-describedby="freshenerScentHelp" style="box-sizing:border-box;width:100%;padding:12px;border:1px solid #cdbdc2;border-radius:8px;background:#fff">
       <option value="">Alege aroma</option>
@@ -1102,6 +1108,7 @@ ${prod.id === WOODEN_TREE_ID ? '<input type="hidden" id="productQuantity" value=
 
   <script src="/cart.js" defer></script>
   ${prod.id === WAX_TREE_ID ? '<script src="/wax-tree-color-options.js" defer></script>' : ''}
+  ${prod.id === WAX_GIFT_BOX_ID ? '<script src="/wax-gift-box-options.js" defer></script>' : ''}
   ${topperPersonalization.isPersonalizedTopper(prod) ? '<script src="/topper-personalization.js" defer></script><script src="/topper-personalization-options.js" defer></script>' : ''}
   ${prod.id === MINI_FLORAL_ID ? '<script src="/mini-floral-options.js" defer></script>' : ''}
   ${prod.id === FLORAL_POT_ID ? '<script src="/floral-pot-options.js" defer></script>' : ''}
