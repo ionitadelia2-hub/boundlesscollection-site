@@ -1,5 +1,36 @@
 [
   {
+    "id": "set-toppere-tort-hello-kitty-personalizat",
+    "title": "Set toppere tort Hello Kitty personalizat cu nume și vârstă – 7 piese",
+    "price": 35,
+    "category": "toppere tort",
+    "product_type": "toppere tort",
+    "desc": "Set de 7 toppere pentru tort cu tematică Hello Kitty, în nuanțe de roz, roșu și alb, personalizat cu numele și vârsta copilului. Setul include un topper central cu Hello Kitty, numele și cifra aniversară pe un norișor roz cu buline și floricele, plus șase piese laterale: Hello Kitty cu baloane în formă de inimă, Hello Kitty cu inimioară, căpșună cu fundiță, brioșă cu cireașă, fundă roșie și cadou roz cu buline. Caracteristici: Material: Carton foto glossy 230 g/m² | Realizare: Imprimare într-un singur strat și decupare pe contur | Montare: Pe bețișoare | Conținut: 7 piese | Tematică: Hello Kitty, inimioare, fundițe și cadouri | Culori: roz, roșu și alb, cu detalii verzi și galbene | Personalizare cu nume și vârstă inclusă | Realizat la comandă | Preț: 35 lei pentru întregul set. Completează numele și vârsta în câmpurile de pe pagină înainte de a adăuga setul în coș. Numele „Sorina” și cifra 7 din fotografie sunt exemple de personalizare. Tortul, suportul și decorul din fotografie sunt elemente de prezentare și nu sunt incluse. Decorațiuni necomestibile; îndepărtează topperele și bețișoarele înainte de porționarea tortului.",
+    "images": [
+      "/images/toppere/set-toppere-tort-hello-kitty-personalizat.webp"
+    ],
+    "tags": [
+      "toppere tort",
+      "toppere tort hello kitty",
+      "topper tort personalizat",
+      "set toppere tort",
+      "topper tort nume si varsta",
+      "hello kitty",
+      "fundite",
+      "roz si rosu",
+      "decor tort aniversare",
+      "aniversare copii"
+    ],
+    "slug": "set-toppere-tort-hello-kitty-personalizat-cu-nume-si-varsta-7-piese-set-topp",
+    "google_product_category": "Arts & Entertainment > Party & Celebration > Party Supplies",
+    "material": "",
+    "min_quantity": 1,
+    "personalization_required": true,
+    "personalization_label": "Personalizare",
+    "personalization_max_length": 100,
+    "mpn": ""
+  },
+  {
     "id": "set-toppere-tort-cinnamoroll-personalizat",
     "title": "Set toppere tort Cinnamoroll personalizat cu nume și vârstă – 7 piese",
     "price": 35,
