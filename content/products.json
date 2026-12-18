@@ -1,5 +1,39 @@
 [
   {
+    "id": "set-toppere-tort-superkitties-personalizat",
+    "title": "Set toppere tort SuperKitties personalizat cu nume și vârstă – 7 piese",
+    "price": 35,
+    "category": "toppere tort",
+    "product_type": "toppere tort",
+    "desc": "Set de 7 toppere pentru tort cu tematică SuperKitties, personalizat cu numele și vârsta copilului. Setul include un topper central în formă de scut, cu nume și cifra aniversară, plus șase piese laterale: Ginny, Sparks, Buddy, Bitsy, lăbuță în inimioară și fulger. Nuanțele de roz, mov și turcoaz completează decorul unui tort aniversar vesel. Caracteristici: Material: Carton foto glossy 230 g/m² | Realizare: Imprimare într-un singur strat și decupare pe contur | Montare: Pe bețișoare | Conținut: 7 piese | Tematică: SuperKitties | Personalizare cu nume și vârstă inclusă | Realizat la comandă | Preț: 35 lei pentru întregul set. Dimensiuni fără bețișoare: Topper central cu nume și cifra aniversară: 10 cm lățime | Ginny: 9 cm înălțime | Sparks: 8 cm înălțime | Buddy: 8 cm înălțime | Bitsy: 6,5 cm înălțime | Lăbuță: 4,5 cm lățime | Fulger: 5,5 cm înălțime. Completează numele și vârsta în câmpurile de pe pagină înainte de a adăuga setul în coș. Numele „Daiana” și cifra 7 din fotografie sunt exemple de personalizare. Tortul, suportul și decorul din fotografie sunt elemente de prezentare și nu sunt incluse. Decorațiuni necomestibile; îndepărtează topperele și bețișoarele înainte de porționarea tortului.",
+    "images": [
+      "/images/toppere/set-toppere-tort-superkitties-personalizat.webp"
+    ],
+    "tags": [
+      "toppere tort",
+      "toppere tort superkitties",
+      "topper tort personalizat",
+      "set toppere tort",
+      "topper tort nume si varsta",
+      "superkitties",
+      "ginny",
+      "sparks",
+      "buddy",
+      "bitsy",
+      "pisicute",
+      "decor tort aniversare",
+      "aniversare copii"
+    ],
+    "slug": "set-toppere-tort-superkitties-personalizat-cu-nume-si-varsta-7-piese-set-topp",
+    "google_product_category": "Arts & Entertainment > Party & Celebration > Party Supplies",
+    "material": "",
+    "min_quantity": 1,
+    "personalization_required": true,
+    "personalization_label": "Personalizare",
+    "personalization_max_length": 100,
+    "mpn": ""
+  },
+  {
     "id": "set-toppere-tort-pokemon-personalizat",
     "title": "Set toppere tort Pokémon personalizat cu nume și vârstă – 7 piese",
     "price": 35,
