@@ -255,6 +255,7 @@ const CATEGORY_MAP = {
   "craciun": { name: "Crăciun & Moș Nicolae", url: "/craciun.html" },
   "paste": { name: "Colecția de Paște", url: "/paste.html" },
   "martisor": { name: "Colecția de Mărțișor", url: "/martisor.html" },
+  "tablouri personalizate": { name: "Tablouri personalizate", url: "/tablouri-personalizate.html" },
   "tablouri luminoase": { name: "Tablouri luminoase", url: "/tablouri-luminoase.html" },
   "pahare miri personalizate": { name: "Pahare nuntă personalizate", url: "/pahare-nunta-personalizate.html"}
 };
@@ -328,6 +329,7 @@ const PRODUCTS_DROPDOWN_HTML = `
     <a role="menuitem" href="/lumanari-decorative.html">Lumânări decorative</a>
     <a role="menuitem" href="/wax-melts.html">Wax melts parfumate</a>
     <a role="menuitem" href="/articole-petreceri-copii.html" style="font-weight:600; color:#d47a96;">Petreceri Copii 🎈</a>
+    <a role="menuitem" href="/tablouri-personalizate.html">Tablouri personalizate</a>
     <a role="menuitem" href="/tablouri-luminoase.html">Tablouri luminoase</a>
     <a role="menuitem" href="/tablouri-parfumate.html">Tablouri parfumate</a>
     <a role="menuitem" href="/pahare-nunta-personalizate.html">Pahare nuntă personalizate</a>
@@ -1207,6 +1209,7 @@ ${prod.id === WOODEN_TREE_ID ? '<input type="hidden" id="productQuantity" value=
       else if(ref.includes("/wax-melts")) back="/wax-melts.html";
       else if(ref.includes("/lumanari-decorative")) back="/lumanari-decorative.html";
       else if(ref.includes("/craciun")) back="/craciun.html";
+      else if(ref.includes("/tablouri-personalizate")) back="/tablouri-personalizate.html";
       else if(ref.includes("/tablouri-luminoase")) back="/tablouri-luminoase.html";
       else if(ref.includes("/pahare-nunta-personalizate")) back="/pahare-nunta-personalizate.html";
       var b=document.getElementById('backBtn'); if(b) b.href=back;
@@ -1643,6 +1646,7 @@ const staticPagesForSitemap = [
   "/wax-melts.html",
   "/articole-petreceri-copii.html",
   "/placute-lunare-bebelusi",
+  "/tablouri-personalizate.html",
   "/tablouri-luminoase.html",
   "/tablouri-parfumate.html",
 
