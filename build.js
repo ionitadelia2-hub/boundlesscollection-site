@@ -210,6 +210,7 @@ const jsTagIfExists  = (filename) => exists(ROOT, filename)
 
 // ---- map categorii pentru breadcrumbs ----
 const CATEGORY_MAP = {
+  "cadouri din lemn": { name: "Cadouri din lemn", url: "/cadouri-din-lemn.html" },
   "caricaturi personalizate": { name: "Caricaturi personalizate", url: "/caricaturi-personalizate.html" },
   "cutii cerere nasi": { name: "Cutii cerere nași", url: "/cutii-cerere-nasi" },
   "lumanari decorative": { name: "Lumânări decorative", url: "/lumanari-decorative.html" },
@@ -324,6 +325,7 @@ const PRODUCTS_DROPDOWN_HTML = `
 
   <li class="menu-group" role="none">
     <div class="menu-title">Cadouri</div>
+    <a role="menuitem" href="/cadouri-din-lemn.html">Cadouri din lemn</a>
     <a role="menuitem" href="/caricaturi-personalizate.html">Caricaturi personalizate</a>
     <a role="menuitem" href="/cutii-cerere-nasi">Cutii cerere nași</a>
     <a role="menuitem" href="/lumanari-decorative.html">Lumânări decorative</a>
@@ -1209,6 +1211,7 @@ ${prod.id === WOODEN_TREE_ID ? '<input type="hidden" id="productQuantity" value=
       else if(ref.includes("/wax-melts")) back="/wax-melts.html";
       else if(ref.includes("/lumanari-decorative")) back="/lumanari-decorative.html";
       else if(ref.includes("/craciun")) back="/craciun.html";
+      else if(ref.includes("/cadouri-din-lemn")) back="/cadouri-din-lemn.html";
       else if(ref.includes("/tablouri-personalizate")) back="/tablouri-personalizate.html";
       else if(ref.includes("/tablouri-luminoase")) back="/tablouri-luminoase.html";
       else if(ref.includes("/pahare-nunta-personalizate")) back="/pahare-nunta-personalizate.html";
@@ -1638,6 +1641,7 @@ const staticPagesForSitemap = [
   "/pahare-nunta-personalizate.html",
 
   // Cadouri
+  "/cadouri-din-lemn.html",
   "/caricaturi-personalizate.html",
   "/caricatura-craciun.html",
   "/caricatura-valentines-day.html",

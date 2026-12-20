@@ -1,5 +1,30 @@
 [
   {
+    "id": "spatula-lemn-cea-mai-buna-sotie",
+    "title": "Spatulă din lemn gravată Cea mai bună Soție",
+    "price": 24.99,
+    "category": "cadouri din lemn",
+    "product_type": "cadouri din lemn",
+    "desc": "Spatulă din lemn gravată cu mesajul „Cea mai bună Soție” și o față zâmbitoare cu ochi în formă de inimioare. Un mic dar cu mesaj afectuos pentru soție, potrivit pentru aniversarea căsătoriei, ziua de naștere sau o surpriză oferită fără o ocazie anume. Caracteristici: Material: lemn | Culoare: natur | Decor: gravură cu mesaj și față zâmbitoare | Text gravat: Cea mai bună Soție | Mâner cu orificiu pentru agățare | Conținut: 1 spatulă | Gravura din fotografie este inclusă în preț | Preț: 24,99 lei/bucată. Fibrele și nuanța lemnului pot varia ușor de la o piesă la alta. Fotografia prezintă modelul cu mesajul indicat; accesoriile de prezentare nu sunt incluse.",
+    "images": [
+      "/images/cadouri-lemn/spatula-cea-mai-buna-sotie.webp"
+    ],
+    "tags": [
+      "cadouri din lemn",
+      "spatula gravata",
+      "spatula lemn",
+      "cadou sotie",
+      "cea mai buna sotie",
+      "cadou aniversare",
+      "cadou cu mesaj"
+    ],
+    "slug": "spatula-din-lemn-gravata-cea-mai-buna-sotie-spatula-",
+    "google_product_category": "Home & Garden > Kitchen & Dining > Kitchen Tools & Utensils > Spatulas",
+    "material": "",
+    "min_quantity": 1,
+    "mpn": ""
+  },
+  {
     "id": "tablou-bradul-familiei-a3",
     "title": "Tablou personalizat Bradul familiei A3 cu 9 globuri foto repoziționabile și ramă inclusă",
     "price": 179.99,
