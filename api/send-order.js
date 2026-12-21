@@ -1,3 +1,4 @@
+import partySets from "../party-set-variants.js";
 import waxGiftBoxes from "../wax-gift-boxes.js";
 import freshenerScents from "../freshener-scents.js";
 import nicolaeVariants from "../nicolae-variants.js";
@@ -23,7 +24,7 @@ const catalog = JSON.parse(
 );
 
 const productsById = new Map(
-  catalog.flatMap(envelopePaperOptions.expandEnvelopeVariants).flatMap(candyBoxVariants.expandCandyBoxVariants).flatMap(nicolaeVariants.expandNicolaeVariants).flatMap(woodenOrnamentVariants.expandWoodenOrnamentVariants).flatMap(woodenTreePacks.expandWoodenTreePacks).flatMap(waxTreeColors.expandWaxTreeColors).flatMap(miniFloralColors.expandMiniFloralColors).flatMap(floralPotModels.expandFloralPotModels).flatMap(daisyColors.expandDaisyColors).flatMap(butterflyColors.expandButterflyColors).flatMap(familyStockingVariants.expandFamilyStockingVariants).flatMap(gnomeFamilyVariants.expandGnomeFamilyVariants).flatMap(waxGiftBoxes.expandWaxGiftBoxes).map(product => [product.id, product])
+  catalog.flatMap(partySets.expandPartySets).flatMap(envelopePaperOptions.expandEnvelopeVariants).flatMap(candyBoxVariants.expandCandyBoxVariants).flatMap(nicolaeVariants.expandNicolaeVariants).flatMap(woodenOrnamentVariants.expandWoodenOrnamentVariants).flatMap(woodenTreePacks.expandWoodenTreePacks).flatMap(waxTreeColors.expandWaxTreeColors).flatMap(miniFloralColors.expandMiniFloralColors).flatMap(floralPotModels.expandFloralPotModels).flatMap(daisyColors.expandDaisyColors).flatMap(butterflyColors.expandButterflyColors).flatMap(familyStockingVariants.expandFamilyStockingVariants).flatMap(gnomeFamilyVariants.expandGnomeFamilyVariants).flatMap(waxGiftBoxes.expandWaxGiftBoxes).map(product => [product.id, product])
 );
 
 const caricatureImagesByTheme = new Map([
@@ -96,7 +97,11 @@ for (const [orderProductIndex, item] of products.entries()) {
   if (isTopper && !topperDetails) {
     return res.status(400).json({ ok: false, error: "Completează numele și vârsta pe pagina fiecărui topper și adaugă-l din nou în coș." });
   }
-  const productName = isTopper ? topperDetails.text : product?.personalization_required && typeof item?.personalization === "string"
+  const partyDetails = product?.party_set ? partySets.parse(item?.personalization) : null;
+  if (product?.party_set && !partyDetails) {
+    return res.status(400).json({ok:false,error:"Completează numele și vârsta pentru fiecare set aniversar."});
+  }
+  const productName = product?.party_set ? partyDetails.text : isTopper ? topperDetails.text : product?.personalization_required && typeof item?.personalization === "string"
     ? item.personalization.trim().replace(/\s+/g, " ")
     : "";
   if (product?.personalization_required && (!productName || productName.length > (product.personalization_max_length || 40) || /[\u0000-\u001f\u007f]/.test(productName))) {

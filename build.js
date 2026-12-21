@@ -1,3 +1,4 @@
+const partySets = require("./party-set-variants.js");
 const { WAX_GIFT_BOX_ID, WAX_GIFT_BOX_COLORS, expandWaxGiftBoxes } = require("./wax-gift-boxes.js");
 const { MINI_FLORAL_ID, MINI_FLORAL_COLORS, expandMiniFloralColors } = require("./mini-floral-colors.js");
 const { FRAGRANCES, hasSelectableScent } = require("./freshener-scents.js");
@@ -812,6 +813,16 @@ ${prod.id === BUTTERFLY_ID ? `
   </form>` : ""}
 
 
+  ${prod.id === partySets.ID ? `
+  <form id="partySetOptions" data-variants="${esc(JSON.stringify(partySets.expandPartySets(prod)))}" style="text-align:left;margin:20px 0">
+    <label for="partyGuests">Număr invitați</label><select id="partyGuests" style="width:100%;padding:12px;margin:8px 0 16px">${partySets.PACKS.map(p=>`<option value="${p.guests}">${p.guests} invitați — ${p.price.toFixed(2).replace('.',',')} lei / set</option>`).join('')}</select>
+    <label for="partyPlateSize">Diametru farfurie</label><select id="partyPlateSize" style="width:100%;padding:12px;margin:8px 0 16px">${partySets.SIZES.map(size=>`<option value="${size}">${size} cm</option>`).join('')}</select>
+    <label for="partyName">Numele copilului *</label><input id="partyName" type="text" required maxlength="60" autocomplete="given-name" placeholder="Ex.: Antonia" style="box-sizing:border-box;width:100%;padding:12px;margin:8px 0 16px">
+    <label for="partyAge">Vârsta copilului (ani) *</label><input id="partyAge" type="number" required min="1" max="120" step="1" inputmode="numeric" placeholder="Ex.: 8" style="box-sizing:border-box;width:100%;padding:12px;margin:8px 0 16px">
+    <label for="partyNotes">Observații suplimentare (opțional)</label><input id="partyNotes" type="text" maxlength="200" style="box-sizing:border-box;width:100%;padding:12px;margin:8px 0 16px">
+    <p id="partySetSummary" role="status" aria-live="polite">5 farfurii + 5 pahare, 10 piese în total. Personalizarea este inclusă.</p>
+    <p><strong>Farfuriile cu decor imprimat în centru sunt decorative. Nu pune alimente direct pe imprimeu.</strong></p>
+  </form>` : ""}
   ${topperPersonalization.isPersonalizedTopper(prod) ? `
   <form id="topperPersonalization" style="margin:22px 0;text-align:left">
     <fieldset style="border:1px solid #edd5df;border-radius:14px;padding:18px;margin:0;min-width:0;background:#fffafb">
@@ -1061,6 +1072,7 @@ ${prod.id === WOODEN_TREE_ID ? '<input type="hidden" id="productQuantity" value=
             ${prod.id === FLORAL_POT_ID ? 'data-options-form="floralPotModels"' : ''}
             ${prod.id === DAISY_ID ? 'data-options-form="daisyColors"' : ''}
             ${prod.id === BUTTERFLY_ID ? 'data-options-form="butterflyColors"' : ''}
+            ${prod.id === partySets.ID ? 'data-options-form="partySetOptions" disabled' : ''}
             data-id="${esc(prod.id)}"
             data-title="${esc(prod.title)}"
             data-price="${priceStr}"
@@ -1111,6 +1123,7 @@ ${prod.id === WOODEN_TREE_ID ? '<input type="hidden" id="productQuantity" value=
   </div></footer>
 
   <script src="/cart.js" defer></script>
+  ${prod.id === partySets.ID ? '<script src="/party-set-variants.js" defer></script><script src="/party-set-options.js" defer></script>' : ''}
   ${prod.id === WAX_TREE_ID ? '<script src="/wax-tree-color-options.js" defer></script>' : ''}
   ${prod.id === WAX_GIFT_BOX_ID ? '<script src="/wax-gift-box-options.js" defer></script>' : ''}
   ${topperPersonalization.isPersonalizedTopper(prod) ? '<script src="/topper-personalization.js" defer></script><script src="/topper-personalization-options.js" defer></script>' : ''}
@@ -1448,6 +1461,7 @@ function main() {
     // Pagina existentă rămâne acelui produs; varianta simplă primește o adresă proprie.
     const slug  = id === 'lumanare-brad-straturi-craciun-001'
       ? 'lumanare-brad-craciun-straturi-ondulate'
+      : id === partySets.ID ? "set-aniversar-personalizat-gabby-farfurii-pahare"
       : id === "martisor-fluturas-celofan-001"
         ? "martisor-fluturas-din-ceara-in-ambalaj-celofan-martisor"
         : id === "martisor-bujorel-celofan-001"
@@ -1485,6 +1499,7 @@ function main() {
       material,
       min_quantity,
       ...topperPersonalization.settings({ id, title, desc: r.desc || "" }),
+      ...(id === partySets.ID ? {personalization_required:true,personalization_label:"Personalizare",personalization_max_length:320} : {}),
       ...(getFamilyModels(id).length > 0 ? { personalization_required: true, personalization_label: [SLED_FAMILY_ID, MUG_FAMILY_ID].includes(id) ? "Prenume" : id === FRAME_FAMILY_ID ? "Familie, prenume și an" : "Text plăcuță și prenume", personalization_max_length: 300 } : {}),
       ...(["set-5-cutiute-tort-bluey-personalizate", "set-5-cutiute-tort-patrula-catelusilor-personalizate"].includes(id) ? { personalization_required: true, personalization_label: "Nume și vârstă", personalization_max_length: 100 } : {}),
       ...(ORNAMENT_ENGRAVING.has(id) ? { personalization_required: true, personalization_label: "Date pentru gravură", personalization_max_length: 100 } : {}),

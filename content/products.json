@@ -1,5 +1,35 @@
 [
   {
+    "id": "set-aniversar-gabby-farfurii-pahare",
+    "title": "Set aniversar personalizat Gabby – Farfurii și pahare cu nume și vârstă",
+    "price": 39.99,
+    "category": "articole petreceri copii",
+    "product_type": "articole petreceri copii",
+    "desc": "Set aniversar personalizat Gabby cu farfurii și pahare asortate, decorate cu numele și vârsta copilului. Alege setul pentru 5, 10, 15 sau 20 de invitați; fiecare invitat primește o farfurie și un pahar. Personalizarea color este realizată manual în atelierul Boundless Collection și este inclusă în preț. Caracteristici: Material de bază: carton alb | Conținut: număr egal de farfurii și pahare, în funcție de varianta aleasă | Diametru total farfurie: 18, 20 sau 23 cm, la alegere | Diametru interior și decor pentru farfuria de 18 cm: aproximativ 11 cm | Capacitate pahar: 8 oz, aproximativ 237 ml | Înălțime pahar: aproximativ 9 cm | Diametru superior pahar: aproximativ 8 cm | Diametru bază pahar: aproximativ 5,5 cm | Personalizare: nume și vârstă, incluse în preț | Realizare: la comandă | Produse de unică folosință. Prețuri pe set: 5 farfurii + 5 pahare (10 piese): 39,99 lei; 10 farfurii + 10 pahare (20 piese): 69,99 lei; 15 farfurii + 15 pahare (30 piese): 99,99 lei; 20 farfurii + 20 pahare (40 piese): 129,99 lei. Prețul setului este același pentru diametrele de farfurie disponibile. Completează numele și vârsta înainte de adăugarea în coș; observațiile suplimentare sunt opționale. Pentru o altă personalizare, completează din nou și adaugă separat. Numele Antonia și vârsta 8 din fotografii sunt exemple. Dimensiunile paharelor sunt aproximative. Diametrul interior al farfuriilor de 20 și 23 cm nu este precizat. Farfuriile cu decor imprimat în centru sunt decorative: nu pune alimente direct pe imprimeu. Personalizarea paharelor este pe exterior; evită contactul decorului cu băutura.",
+    "images": [
+      "/images/petreceri/gabby-farfurii-pahare-5.webp",
+      "/images/petreceri/gabby-farfurii-pahare-10.webp"
+    ],
+    "tags": [
+      "articole petreceri copii",
+      "seturi aniversare personalizate",
+      "farfurii personalizate",
+      "pahare personalizate",
+      "gabby",
+      "petrecere gabby",
+      "nume si varsta",
+      "set aniversar"
+    ],
+    "slug": "set-aniversar-personalizat-gabby-farfurii-pahare",
+    "google_product_category": "Arts & Entertainment > Party & Celebration > Party Supplies",
+    "material": "",
+    "min_quantity": 1,
+    "personalization_required": true,
+    "personalization_label": "Personalizare",
+    "personalization_max_length": 320,
+    "mpn": ""
+  },
+  {
     "id": "spatula-lemn-cea-mai-buna-sotie",
     "title": "Spatulă din lemn gravată Cea mai bună Soție",
     "price": 24.99,
