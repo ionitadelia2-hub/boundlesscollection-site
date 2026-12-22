@@ -1,3 +1,4 @@
+import businessCards from "../business-card-personalization.js";
 import partySets from "../party-set-variants.js";
 import waxGiftBoxes from "../wax-gift-boxes.js";
 import freshenerScents from "../freshener-scents.js";
@@ -48,6 +49,7 @@ export default async function handler(req, res) {
   orderId,
   caricaturePhotos,
   ornamentPhotos,
+  businessCardFiles,
   customer,
   products,
   subtotal,
@@ -101,7 +103,9 @@ for (const [orderProductIndex, item] of products.entries()) {
   if (product?.party_set && !partyDetails) {
     return res.status(400).json({ok:false,error:"Completează numele și vârsta pentru fiecare set aniversar."});
   }
-  const productName = product?.party_set ? partyDetails.text : isTopper ? topperDetails.text : product?.personalization_required && typeof item?.personalization === "string"
+  const businessDetails = product?.id === businessCards.ID ? businessCards.parse(item?.personalization) : null;
+  if (product?.id === businessCards.ID && !businessDetails) return res.status(400).json({ok:false,error:"Completează telefonul și textul pentru cărțile de vizită."});
+  const productName = product?.id === businessCards.ID ? businessDetails.text : product?.party_set ? partyDetails.text : isTopper ? topperDetails.text : product?.personalization_required && typeof item?.personalization === "string"
     ? item.personalization.trim().replace(/\s+/g, " ")
     : "";
   if (product?.personalization_required && (!productName || productName.length > (product.personalization_max_length || 40) || /[\u0000-\u001f\u007f]/.test(productName))) {
@@ -111,7 +115,7 @@ for (const [orderProductIndex, item] of products.entries()) {
   if (freshenerScents.hasSelectableScent(product) && !fragrance) {
     return res.status(400).json({ ok: false, error: "Alege aroma fiecărui odorizant pe pagina produsului și adaugă-l din nou în coș." });
   }
-  const uniqueKey = JSON.stringify([product?.id, theme, productName, fragrance?.id || "", product?.photo_required ? orderProductIndex : null]);
+  const uniqueKey = JSON.stringify([product?.id, theme, productName, fragrance?.id || "", (product?.photo_required || product?.id === businessCards.ID) ? orderProductIndex : null]);
 
   const minimum = Math.max(
     1,
@@ -235,7 +239,11 @@ const paymentDescription = needsShipping
       assignedOrnaments.add(index);
       ornamentAttachments.push({ filename: "glob-produs-" + (index + 1) + ".jpg", content: photo.content, productIndex: index });
     }
-    if ([...uploaded, ...ornamentUploads].reduce((sum, photo) => sum + photo.content.length, 0) > 3500000) {
+    const businessUploads = businessCardFiles === undefined ? [] : businessCardFiles;
+    let businessAttachments;
+    try { businessAttachments = businessCards.validateUploads(businessUploads, products); }
+    catch (error) { return res.status(400).json({ok:false,error:error.message}); }
+    if ([...uploaded, ...ornamentUploads, ...businessUploads].reduce((sum, photo) => sum + photo.content.length, 0) > 3500000) {
       return res.status(400).json({ ok: false, error: "Fotografiile depășesc limita unei comenzi. Alege imagini mai mici sau plasează comenzi separate." });
     }
     const ornamentAssignmentHtml = ornamentAttachments.length ? "<h2>Fotografii pentru globuri</h2><ul>" + ornamentAttachments.map(photo => "<li>" + escapeHtml(photo.filename) + " → Produsul " + (photo.productIndex + 1) + ": " + escapeHtml(products[photo.productIndex].title) + " (" + products[photo.productIndex].quantity + " buc.)</li>").join("") + "</ul>" : "";
@@ -622,7 +630,7 @@ const productRows = products.map((item, index) => {
           reply_to: customer.email,
           subject: `🛍️ Comandă nouă ${orderId || ""} - ${customer.name || ""}`,
           html: adminEmailHtml,
-  attachments: [...productAttachments, ...photoAttachments.map(({ productIndex, ...attachment }) => attachment), ...ornamentAttachments.map(({ productIndex, ...attachment }) => attachment)]
+  attachments: [...productAttachments, ...businessAttachments, ...photoAttachments.map(({ productIndex, ...attachment }) => attachment), ...ornamentAttachments.map(({ productIndex, ...attachment }) => attachment)]
         })
       }
     );

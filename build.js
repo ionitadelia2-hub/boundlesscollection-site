@@ -1,3 +1,4 @@
+const businessCards = require("./business-card-personalization.js");
 const partySets = require("./party-set-variants.js");
 const { WAX_GIFT_BOX_ID, WAX_GIFT_BOX_COLORS, expandWaxGiftBoxes } = require("./wax-gift-boxes.js");
 const { MINI_FLORAL_ID, MINI_FLORAL_COLORS, expandMiniFloralColors } = require("./mini-floral-colors.js");
@@ -211,6 +212,7 @@ const jsTagIfExists  = (filename) => exists(ROOT, filename)
 
 // ---- map categorii pentru breadcrumbs ----
 const CATEGORY_MAP = {
+  "carti de vizita personalizate": {name:"Cărți de vizită personalizate",url:"/carti-de-vizita-personalizate.html"},
   "cadouri din lemn": { name: "Cadouri din lemn", url: "/cadouri-din-lemn.html" },
   "caricaturi personalizate": { name: "Caricaturi personalizate", url: "/caricaturi-personalizate.html" },
   "cutii cerere nasi": { name: "Cutii cerere nași", url: "/cutii-cerere-nasi" },
@@ -268,6 +270,7 @@ const PRODUCTS_DROPDOWN_HTML = `
 
   <li class="menu-group" role="none">
     <div class="menu-title">Papetarie</div>
+    <a role="menuitem" href="/carti-de-vizita-personalizate.html">Cărți de vizită personalizate</a>
     <a role="menuitem" href="/invitatii.html">Invitatii</a>
     <a role="menuitem" href="/invitatii-nunta.html">Invitatii nunta</a>
     <a role="menuitem" href="/invitatii-botez.html">Invitatii botez</a>
@@ -813,6 +816,17 @@ ${prod.id === BUTTERFLY_ID ? `
   </form>` : ""}
 
 
+  ${prod.id === businessCards.ID ? `
+  <form id="businessCardOptions" style="text-align:left;margin:20px 0">
+    <p><strong>149,99 lei / set de 50 de bucăți</strong> · Personalizare inclusă</p>
+    <label for="businessLogo">Încarcă logoul *</label><input id="businessLogo" type="file" accept="image/png,image/jpeg,image/webp" required style="display:block;max-width:100%;margin:10px 0 18px">
+    <label for="businessQr">Încarcă imaginea codului QR *</label><input id="businessQr" type="file" accept="image/png,image/jpeg,image/webp" required style="display:block;max-width:100%;margin:10px 0 18px">
+    <p>PNG, JPG sau WebP, maximum 1 MB fiecare. Încarcă un cod QR clar și verificat, cu marginea albă păstrată. Fișierele originale vor însoți comanda.</p>
+    <label for="businessText">Textul din partea stângă *</label><textarea id="businessText" required maxlength="800" rows="5" placeholder="Scrie prezentarea și informațiile dorite" style="box-sizing:border-box;width:100%;padding:12px;margin:10px 0 18px"></textarea>
+    <label for="businessPhone">Număr de telefon de imprimat *</label><input id="businessPhone" type="tel" required maxlength="30" autocomplete="tel" placeholder="Ex.: 07xx xxx xxx" style="box-sizing:border-box;width:100%;padding:12px;margin:10px 0 18px">
+    <p id="businessUploadStatus" role="status" aria-live="polite">Încarcă logoul și codul QR pentru a continua.</p>
+    <small>Forma și dimensiunea închisă se adaptează modelului logoului. Pentru un alt design, adaugă un set separat.</small>
+  </form>` : ""}
   ${prod.id === partySets.ID ? `
   <form id="partySetOptions" data-variants="${esc(JSON.stringify(partySets.expandPartySets(prod)))}" style="text-align:left;margin:20px 0">
     <label for="partyGuests">Număr invitați</label><select id="partyGuests" style="width:100%;padding:12px;margin:8px 0 16px">${partySets.PACKS.map(p=>`<option value="${p.guests}">${p.guests} invitați — ${p.price.toFixed(2).replace('.',',')} lei / set</option>`).join('')}</select>
@@ -1073,6 +1087,7 @@ ${prod.id === WOODEN_TREE_ID ? '<input type="hidden" id="productQuantity" value=
             ${prod.id === DAISY_ID ? 'data-options-form="daisyColors"' : ''}
             ${prod.id === BUTTERFLY_ID ? 'data-options-form="butterflyColors"' : ''}
             ${prod.id === partySets.ID ? 'data-options-form="partySetOptions" disabled' : ''}
+            ${prod.id === businessCards.ID ? 'data-options-form="businessCardOptions" disabled' : ''}
             data-id="${esc(prod.id)}"
             data-title="${esc(prod.title)}"
             data-price="${priceStr}"
@@ -1123,6 +1138,7 @@ ${prod.id === WOODEN_TREE_ID ? '<input type="hidden" id="productQuantity" value=
   </div></footer>
 
   <script src="/cart.js" defer></script>
+  ${prod.id === businessCards.ID ? '<script src="/business-card-personalization.js" defer></script><script src="/business-card-upload.js" defer></script>' : ''}
   ${prod.id === partySets.ID ? '<script src="/party-set-variants.js" defer></script><script src="/party-set-options.js" defer></script>' : ''}
   ${prod.id === WAX_TREE_ID ? '<script src="/wax-tree-color-options.js" defer></script>' : ''}
   ${prod.id === WAX_GIFT_BOX_ID ? '<script src="/wax-gift-box-options.js" defer></script>' : ''}
@@ -1461,6 +1477,7 @@ function main() {
     // Pagina existentă rămâne acelui produs; varianta simplă primește o adresă proprie.
     const slug  = id === 'lumanare-brad-straturi-craciun-001'
       ? 'lumanare-brad-craciun-straturi-ondulate'
+      : id === businessCards.ID ? "carti-de-vizita-pliabile-personalizate-set-50"
       : id === partySets.ID ? "set-aniversar-personalizat-gabby-farfurii-pahare"
       : id === "martisor-fluturas-celofan-001"
         ? "martisor-fluturas-din-ceara-in-ambalaj-celofan-martisor"
@@ -1499,6 +1516,7 @@ function main() {
       material,
       min_quantity,
       ...topperPersonalization.settings({ id, title, desc: r.desc || "" }),
+      ...(id === businessCards.ID ? {personalization_required:true,personalization_label:"Date pentru imprimare",personalization_max_length:1000} : {}),
       ...(id === partySets.ID ? {personalization_required:true,personalization_label:"Personalizare",personalization_max_length:320} : {}),
       ...(getFamilyModels(id).length > 0 ? { personalization_required: true, personalization_label: [SLED_FAMILY_ID, MUG_FAMILY_ID].includes(id) ? "Prenume" : id === FRAME_FAMILY_ID ? "Familie, prenume și an" : "Text plăcuță și prenume", personalization_max_length: 300 } : {}),
       ...(["set-5-cutiute-tort-bluey-personalizate", "set-5-cutiute-tort-patrula-catelusilor-personalizate"].includes(id) ? { personalization_required: true, personalization_label: "Nume și vârstă", personalization_max_length: 100 } : {}),
@@ -1610,6 +1628,7 @@ const staticPagesForSitemap = [
   "/",
 
   // Papetarie
+  "/carti-de-vizita-personalizate.html",
   "/invitatii.html",
   "/invitatii-nunta.html",
   "/invitatii-botez.html",

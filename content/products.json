@@ -1,5 +1,34 @@
 [
   {
+    "id": "carti-vizita-pliabile-personalizate-50",
+    "title": "Cărți de vizită pliabile personalizate cu logo și cod QR – set 50 bucăți",
+    "price": 149.99,
+    "category": "carti de vizita personalizate",
+    "product_type": "carti de vizita personalizate",
+    "desc": "Set de 50 de cărți de vizită pliabile personalizate, cu logo, cod QR, text de prezentare și număr de telefon. Un format creativ pentru prezentarea afacerii, cu exterior adaptat identității vizuale și informații în interior. Modelul se deschide pentru a pune în valoare textul din partea stângă și codul QR cu telefonul în partea dreaptă. Caracteristici: Conținut: 50 de cărți de vizită cu același design | Material: carton imprimat color, decupat și pliat | Personalizare: logo, cod QR furnizat de client, text în partea stângă și număr de telefon | Formă și dimensiune închisă: adaptate modelului logoului clientului | Preț set: 149,99 lei, cu personalizarea inclusă. Încarcă logoul și imaginea codului QR în câmpurile de pe pagină, apoi completează textul și telefonul. Fișiere acceptate: PNG, JPG sau WebP, maximum 1 MB pentru fiecare. Folosește un cod QR clar, cu marginea albă păstrată, și verifică destinația înainte de trimitere. Pentru alt design, completează din nou datele și adaugă separat un set. Fotografiile sunt exemple de prezentare; datele, culorile și logoul vor fi adaptate comenzii tale. Cantitatea din coș reprezintă numărul de seturi de 50 de bucăți.",
+    "images": [
+      "/images/carti-vizita/pliabile-inchise.webp",
+      "/images/carti-vizita/pliabile-deschise.webp",
+      "/images/carti-vizita/pliabile-set.webp"
+    ],
+    "tags": [
+      "carti de vizita personalizate",
+      "carti de vizita pliabile",
+      "carti de vizita logo",
+      "carti vizita cod qr",
+      "papetarie personalizata",
+      "promovare afacere"
+    ],
+    "slug": "carti-de-vizita-pliabile-personalizate-set-50",
+    "google_product_category": "Office Supplies > General Office Supplies > Paper Products > Business Cards",
+    "material": "",
+    "min_quantity": 1,
+    "personalization_required": true,
+    "personalization_label": "Date pentru imprimare",
+    "personalization_max_length": 1000,
+    "mpn": ""
+  },
+  {
     "id": "set-aniversar-gabby-farfurii-pahare",
     "title": "Set aniversar personalizat Gabby – Farfurii și pahare cu nume și vârstă",
     "price": 39.99,
