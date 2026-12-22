@@ -1,5 +1,39 @@
 [
   {
+    "id": "martisor-fetita-doua-fundite-elastic",
+    "title": "Mărțișor fetiță – set 2 fundițe de păr cu elastic pe cartonaș",
+    "price": 9.9,
+    "category": "martisor",
+    "product_type": "martisor",
+    "desc": "Mărțișor pentru fetițe cu două fundițe de păr cu elastic, așezate pe un cartonaș ilustrat cu o fetiță și mesajul „O primăvară frumoasă!”. Un dar de 1 Martie care poate fi purtat în păr și după oferire. Alege culoarea preferată din selector; fiecare set conține două fundițe de aceeași culoare. Caracteristici: Conținut: 2 fundițe de păr cu elastic și 1 cartonaș ilustrat | Prindere: elastic | Aspect fundițe: panglică texturată | Mesaj cartonaș: O primăvară frumoasă! | Culori disponibile: roz pudrat, bleumarin, roșu, mov, portocaliu, galben, roz intens, verde mentă, bleu și roz deschis | Preț: 9,90 lei pentru un set complet. Fotografia se actualizează în funcție de culoarea aleasă. Pentru mai multe culori, selectează fiecare variantă și adaug-o separat în coș. Nuanțele pot varia ușor în funcție de ecran și lumină.",
+    "images": [
+      "/images/martisoare-fundite/roz-pudrat.webp",
+      "/images/martisoare-fundite/bleumarin.webp",
+      "/images/martisoare-fundite/rosu.webp",
+      "/images/martisoare-fundite/mov.webp",
+      "/images/martisoare-fundite/portocaliu.webp",
+      "/images/martisoare-fundite/galben.webp",
+      "/images/martisoare-fundite/roz-intens.webp",
+      "/images/martisoare-fundite/verde-menta.webp",
+      "/images/martisoare-fundite/bleu.webp",
+      "/images/martisoare-fundite/roz-deschis.webp"
+    ],
+    "tags": [
+      "martisor",
+      "martisoare fetite",
+      "martisor fundite",
+      "fundite par",
+      "elastice par fetite",
+      "cadou 1 martie",
+      "o primavara frumoasa"
+    ],
+    "slug": "martisor-fetita-set-2-fundite-par-elastic",
+    "google_product_category": "Apparel & Accessories > Clothing Accessories > Hair Accessories > Ponytail Holders",
+    "material": "",
+    "min_quantity": 1,
+    "mpn": ""
+  },
+  {
     "id": "carti-vizita-pliabile-personalizate-50",
     "title": "Cărți de vizită pliabile personalizate cu logo și cod QR – set 50 bucăți",
     "price": 149.99,

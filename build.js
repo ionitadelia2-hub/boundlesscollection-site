@@ -1,3 +1,4 @@
+const { BOW_MARTISOR_ID, BOW_COLORS, expandBowMartisorVariants } = require("./bow-martisor-variants.js");
 const businessCards = require("./business-card-personalization.js");
 const partySets = require("./party-set-variants.js");
 const { WAX_GIFT_BOX_ID, WAX_GIFT_BOX_COLORS, expandWaxGiftBoxes } = require("./wax-gift-boxes.js");
@@ -767,6 +768,12 @@ function pageTemplate(prod) {
     </fieldset>
   </form>` : ""}
 
+  ${prod.id === BOW_MARTISOR_ID ? `
+  <form id="bowMartisorOptions" data-variants="${esc(JSON.stringify(expandBowMartisorVariants(prod)))}" style="text-align:left;margin:20px 0">
+    <label for="bowMartisorColor" style="display:block;font-weight:600;margin-bottom:8px">Culoarea fundițelor</label>
+    <select id="bowMartisorColor" required style="box-sizing:border-box;width:100%;padding:12px;border:1px solid #cdbdc2;border-radius:8px;background:#fff">${BOW_COLORS.map(c=>`<option value="${c.value}">${c.label}</option>`).join('')}</select>
+    <p>Un set conține două fundițe de aceeași culoare, cu elastic, pe cartonașul ilustrat cu mesajul „O primăvară frumoasă!”.</p>
+  </form>` : ""}
   ${prod.id === DAISY_ID ? `
   <style>
     #daisyColors{margin:20px 0;text-align:left}
@@ -1088,6 +1095,7 @@ ${prod.id === WOODEN_TREE_ID ? '<input type="hidden" id="productQuantity" value=
             ${prod.id === BUTTERFLY_ID ? 'data-options-form="butterflyColors"' : ''}
             ${prod.id === partySets.ID ? 'data-options-form="partySetOptions" disabled' : ''}
             ${prod.id === businessCards.ID ? 'data-options-form="businessCardOptions" disabled' : ''}
+            ${prod.id === BOW_MARTISOR_ID ? 'data-options-form="bowMartisorOptions" disabled' : ''}
             data-id="${esc(prod.id)}"
             data-title="${esc(prod.title)}"
             data-price="${priceStr}"
@@ -1138,6 +1146,7 @@ ${prod.id === WOODEN_TREE_ID ? '<input type="hidden" id="productQuantity" value=
   </div></footer>
 
   <script src="/cart.js" defer></script>
+  ${prod.id === BOW_MARTISOR_ID ? '<script src="/bow-martisor-options.js" defer></script>' : ''}
   ${prod.id === businessCards.ID ? '<script src="/business-card-personalization.js" defer></script><script src="/business-card-upload.js" defer></script>' : ''}
   ${prod.id === partySets.ID ? '<script src="/party-set-variants.js" defer></script><script src="/party-set-options.js" defer></script>' : ''}
   ${prod.id === WAX_TREE_ID ? '<script src="/wax-tree-color-options.js" defer></script>' : ''}
@@ -1477,6 +1486,7 @@ function main() {
     // Pagina existentă rămâne acelui produs; varianta simplă primește o adresă proprie.
     const slug  = id === 'lumanare-brad-straturi-craciun-001'
       ? 'lumanare-brad-craciun-straturi-ondulate'
+      : id === BOW_MARTISOR_ID ? "martisor-fetita-set-2-fundite-par-elastic"
       : id === businessCards.ID ? "carti-de-vizita-pliabile-personalizate-set-50"
       : id === partySets.ID ? "set-aniversar-personalizat-gabby-farfurii-pahare"
       : id === "martisor-fluturas-celofan-001"
