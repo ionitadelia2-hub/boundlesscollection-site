@@ -14,7 +14,7 @@ const COLLECTIONS={
     "url": "/inimi-de-primavara.html",
     "title": "Mărțișoare broșă cu mesaje – Inimi de primăvară",
     "intro": "Mărțișoare inimă din lemn cu urări de primăvară, mesaje de dragoste și opțiune de personalizare cu nume. Un gând bun pentru oamenii dragi.",
-    "guide": "Alege dintre cele 12 modele, inclusiv inimioara personalizată cu numele dorit și varianta simplă, fără mesaj. Prețul de 14,99 lei include broșa cu ac pe spate, cartonașul și șnurul de mărțișor."
+    "guide": "Alege dintre cele 21 de modele, inclusiv inimioara personalizată cu numele dorit și varianta simplă, fără mesaj. Prețul de 14,99 lei include broșa cu ac pe spate, cartonașul și șnurul de mărțișor."
   }
 };
 const MODELS=[
@@ -438,6 +438,114 @@ const MODELS=[
     ],
     "custom": false,
     "image": "/images/martisoare-inimi/martisor-brosa-inima-simpla-lemn.webp"
+  },
+  {
+    "id": "martisor-inima-o-primavara-fericita",
+    "slug": "martisor-brosa-lemn-o-primavara-fericita",
+    "label": "O primăvară fericită!",
+    "message": "O primăvară fericită!",
+    "collection": "inimi-de-primavara",
+    "collections": [
+      "inimi-de-primavara"
+    ],
+    "custom": false,
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-o-primavara-fericita.webp"
+  },
+  {
+    "id": "martisor-inima-o-primavara-frumoasa",
+    "slug": "martisor-brosa-lemn-o-primavara-frumoasa",
+    "label": "O primăvară frumoasă!",
+    "message": "O primăvară frumoasă!",
+    "collection": "inimi-de-primavara",
+    "collections": [
+      "inimi-de-primavara"
+    ],
+    "custom": false,
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-o-primavara-frumoasa.webp"
+  },
+  {
+    "id": "martisor-inima-un-martisor-cu-noroc",
+    "slug": "martisor-brosa-lemn-un-martisor-cu-noroc",
+    "label": "Un Mărțișor cu noroc!",
+    "message": "Un Mărțișor cu noroc!",
+    "collection": "inimi-de-primavara",
+    "collections": [
+      "inimi-de-primavara"
+    ],
+    "custom": false,
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-un-martisor-cu-noroc.webp"
+  },
+  {
+    "id": "martisor-inima-o-primavara-plina-de-bucurii",
+    "slug": "martisor-brosa-lemn-o-primavara-plina-de-bucurii",
+    "label": "O primăvară plină de bucurii!",
+    "message": "O primăvară plină de bucurii!",
+    "collection": "inimi-de-primavara",
+    "collections": [
+      "inimi-de-primavara"
+    ],
+    "custom": false,
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-o-primavara-plina-de-bucurii.webp"
+  },
+  {
+    "id": "martisor-inima-cu-drag-de-martisor",
+    "slug": "martisor-brosa-lemn-cu-drag-de-martisor",
+    "label": "Cu drag, de Mărțișor!",
+    "message": "Cu drag, de Mărțișor!",
+    "collection": "inimi-de-primavara",
+    "collections": [
+      "inimi-de-primavara"
+    ],
+    "custom": false,
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-cu-drag-de-martisor.webp"
+  },
+  {
+    "id": "martisor-inima-noroc-si-zambete",
+    "slug": "martisor-brosa-lemn-noroc-si-zambete",
+    "label": "Noroc și zâmbete!",
+    "message": "Noroc și zâmbete!",
+    "collection": "inimi-de-primavara",
+    "collections": [
+      "inimi-de-primavara"
+    ],
+    "custom": false,
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-noroc-si-zambete.webp"
+  },
+  {
+    "id": "martisor-inima-un-strop-de-primavara-pentru-tine",
+    "slug": "martisor-brosa-lemn-un-strop-de-primavara-pentru-tine",
+    "label": "Un strop de primăvară pentru tine!",
+    "message": "Un strop de primăvară pentru tine!",
+    "collection": "inimi-de-primavara",
+    "collections": [
+      "inimi-de-primavara"
+    ],
+    "custom": false,
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-un-strop-de-primavara-pentru-tine.webp"
+  },
+  {
+    "id": "martisor-inima-la-multi-ani-de-1-martie",
+    "slug": "martisor-brosa-lemn-la-multi-ani-de-1-martie",
+    "label": "La mulți ani de 1 Martie!",
+    "message": "La mulți ani de 1 Martie!",
+    "collection": "inimi-de-primavara",
+    "collections": [
+      "inimi-de-primavara"
+    ],
+    "custom": false,
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-la-multi-ani-de-1-martie.webp"
+  },
+  {
+    "id": "martisor-inima-la-multi-ani-de-8-martie",
+    "slug": "martisor-brosa-lemn-la-multi-ani-de-8-martie",
+    "label": "La mulți ani de 8 Martie!",
+    "message": "La mulți ani de 8 Martie!",
+    "collection": "inimi-de-primavara",
+    "collections": [
+      "inimi-de-primavara"
+    ],
+    "custom": false,
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-la-multi-ani-de-8-martie.webp"
   }
 ];
 const getModel=id=>MODELS.find(m=>m.id===id);
