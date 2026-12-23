@@ -1,0 +1,21 @@
+#martisorLaunchPopup{box-sizing:border-box;width:min(880px,calc(100% - 28px));max-height:calc(100dvh - 28px);margin:auto;padding:0;overflow:auto;border:1px solid #e8cfd5;border-radius:22px;background:#fffaf7;color:#382a30;box-shadow:0 24px 80px #30242a45;font-family:'Poppins',sans-serif}
+#martisorLaunchPopup:not([open]){display:none}
+#martisorLaunchPopup::backdrop{background:#302129a6;backdrop-filter:blur(3px)}
+#martisorLaunchPopup .martisor-launch-inner{padding:30px}
+#martisorLaunchPopup .martisor-launch-eyebrow{margin:0 44px 9px 0;font-size:.73rem;font-weight:600;letter-spacing:.1em;color:#9a3e62}
+#martisorLaunchPopup h2{margin:0 40px 10px 0;font-family:'Playfair Display',Georgia,serif;font-size:clamp(1.55rem,4vw,2rem);line-height:1.2;color:#4d3039}
+#martisorLaunchPopup .martisor-launch-description{margin:0 0 22px;max-width:660px;font-size:.92rem;line-height:1.7;color:#6b545d}
+#martisorLaunchPopup .martisor-launch-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+#martisorLaunchPopup .martisor-launch-card{display:block;min-width:0;overflow:hidden;border:1px solid #ecddd5;border-radius:14px;background:#fff;text-decoration:none;color:#4d3039;transition:border-color .15s,box-shadow .15s}
+#martisorLaunchPopup .martisor-launch-card:hover{border-color:#b86b88;box-shadow:0 6px 18px #9a3e6212}
+#martisorLaunchPopup .martisor-launch-card img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;background:#f5e8dc}
+#martisorLaunchPopup .martisor-launch-card span{display:block;padding:13px 12px 15px}
+#martisorLaunchPopup .martisor-launch-card strong{display:block;margin-bottom:5px;font-size:.94rem;line-height:1.4}
+#martisorLaunchPopup .martisor-launch-card small{display:block;font-size:.75rem;line-height:1.6;color:#785f66}
+#martisorLaunchPopup .martisor-launch-actions{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:22px}
+#martisorLaunchPopup .martisor-launch-main{padding:13px 22px;border-radius:12px;background:#a23366;color:#fff;text-align:center;text-decoration:none;font-size:.88rem;font-weight:600}
+#martisorLaunchPopup .martisor-launch-later{border:0;background:transparent;color:#70565f;padding:12px;font:inherit;font-size:.82rem;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+#martisorLaunchPopup .martisor-launch-close{position:absolute;top:10px;right:10px;display:grid;place-items:center;width:44px;height:44px;padding:0;border:1px solid #ead3db;border-radius:50%;background:#fff;color:#6a4053;font-size:26px;line-height:1;cursor:pointer}
+#martisorLaunchPopup :focus-visible{outline:3px solid #9a3e62;outline-offset:3px}
+@media(max-width:560px){#martisorLaunchPopup .martisor-launch-inner{padding:24px 18px 18px}#martisorLaunchPopup .martisor-launch-description{font-size:.84rem;margin-bottom:15px}#martisorLaunchPopup .martisor-launch-eyebrow{font-size:.64rem;letter-spacing:.06em}#martisorLaunchPopup .martisor-launch-cards{grid-template-columns:1fr;gap:9px}#martisorLaunchPopup .martisor-launch-card{display:grid;grid-template-columns:80px minmax(0,1fr);align-items:center}#martisorLaunchPopup .martisor-launch-card img{width:80px;height:90px;object-fit:cover}#martisorLaunchPopup .martisor-launch-card span{padding:10px 12px}#martisorLaunchPopup .martisor-launch-card strong{font-size:.87rem;margin-bottom:3px}#martisorLaunchPopup .martisor-launch-card small{font-size:.73rem}#martisorLaunchPopup .martisor-launch-actions{gap:4px;margin-top:16px}#martisorLaunchPopup .martisor-launch-main{width:100%;box-sizing:border-box}}
+@media(prefers-reduced-motion:reduce){#martisorLaunchPopup .martisor-launch-card{transition:none}}

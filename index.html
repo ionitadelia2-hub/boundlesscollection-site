@@ -111,7 +111,7 @@
 
   gtag('config', 'AW-18147990553');
 </script>
-  <link rel="stylesheet" href="/portrait-popup.css">
+  <link rel="stylesheet" href="/martisor-popup.css">
 </head>
 <body>
   <!-- HEADER -->
@@ -845,82 +845,6 @@
 
 </footer>
 
-  <!-- POPUP COLECTIA DE CRACIUN -->
-  <div class="xmas-popup-backdrop" id="xmasPopupBackdrop" hidden></div>
-
-  <div class="xmas-popup" id="xmasPopup" role="dialog" aria-modal="true"
-       aria-labelledby="xmasPopupTitle" hidden>
-    <div class="xmas-popup-card">
-      <button class="xmas-popup-close" type="button" aria-label="Inchide anuntul">&times;</button>
-
-      <div class="xmas-popup-badge">NOU</div>
-
-      <h2 id="xmasPopupTitle">Colectia de Craciun</h2>
-      <p>
-        Lumanari din ceara de soia, gnomi, brazi si decoratiuni de Craciun,
-        realizate manual – ideale pentru cadouri si aranjamente de iarna.
-      </p>
-
-      <a class="btn primary xmas-popup-cta" href="/craciun.html">
-        Vezi colectia de Craciun
-      </a>
-
-      <button class="btn ghost xmas-popup-later" type="button">
-        Poate mai tarziu
-      </button>
-    </div>
-  </div>
-
-  <!-- POPUP COLECTIA DE PASTE (pregatit, NEACTIV acum) -->
-  <div class="xmas-popup-backdrop" id="easterPopupBackdrop" hidden></div>
-
-  <div class="xmas-popup" id="easterPopup" role="dialog" aria-modal="true"
-       aria-labelledby="easterPopupTitle" hidden>
-    <div class="xmas-popup-card">
-      <button class="xmas-popup-close" type="button" aria-label="Inchide anuntul">&times;</button>
-
-      <div class="xmas-popup-badge">NOU</div>
-
-      <h2 id="easterPopupTitle">Colectia de Paste</h2>
-      <p>
-        Cadouri si decoratiuni de Paste realizate manual – detalii delicate, perfecte pentru masa festiva si surprize speciale.
-      </p>
-
-      <a class="btn primary xmas-popup-cta" href="/paste.html">
-        Vezi colectia de Paste
-      </a>
-
-      <button class="btn ghost xmas-popup-later" type="button">
-        Poate mai tarziu
-      </button>
-    </div>
-  </div>
-
-  <!-- POPUP COLECTIA DE MARTISOR (pregatit, NEACTIV acum) -->
-  <div class="xmas-popup-backdrop" id="martisorPopupBackdrop" hidden></div>
-
-  <div class="xmas-popup" id="martisorPopup" role="dialog" aria-modal="true"
-       aria-labelledby="martisorPopupTitle" hidden>
-    <div class="xmas-popup-card">
-      <button class="xmas-popup-close" type="button" aria-label="Inchide anuntul">&times;</button>
-
-      <div class="xmas-popup-badge">NOU</div>
-
-      <h2 id="martisorPopupTitle">Colectia de Martisor</h2>
-      <p>
-        Martisoare si cadouri delicate, realizate manual – elegante, feminine si perfecte pentru inceput de primavara.
-      </p>
-
-      <a class="btn primary xmas-popup-cta" href="/martisor.html">
-        Vezi colectia de Martisor
-      </a>
-
-      <button class="btn ghost xmas-popup-later" type="button">
-        Poate mai tarziu
-      </button>
-    </div>
-  </div>
-
   <!-- Buton WhatsApp plutitor -->
   <a href="https://wa.me/40760617724" class="whatsapp-wrapper" target="_blank" rel="noopener" title="Scrie pe WhatsApp">
     💬 <span>Scrie-mi pe WhatsApp</span>
@@ -1026,107 +950,6 @@
     }
   })();
   </script>
-    <script>
-  // POPUP CAMPANII (Craciun / Paste / Martisor)
-  (function () {
-    window.addEventListener('DOMContentLoaded', function () {
-      // Alege campania activa:
-      // 'xmas' | 'easter' | 'martisor' | null
-      var ACTIVE_CAMPAIGN = null; // <-- acum nu afisam niciun popup
-
-      // aratam popup doar pe home
-      var path = location.pathname.replace(/\/+$/, '');
-      var isHome =
-        path === '' ||
-        path === '/' ||
-        path === '/index' ||
-        path === '/index.html';
-
-      if (!isHome) return;
-      if (!ACTIVE_CAMPAIGN) return;
-
-      var CAMPAIGNS = {
-        xmas: {
-          popupId: 'xmasPopup',
-          backdropId: 'xmasPopupBackdrop',
-          storageKey: 'bc_popup_closed_xmas_v1',
-          delayMs: 2000
-        },
-        easter: {
-          popupId: 'easterPopup',
-          backdropId: 'easterPopupBackdrop',
-          storageKey: 'bc_popup_closed_easter_v1',
-          delayMs: 2000
-        },
-        martisor: {
-          popupId: 'martisorPopup',
-          backdropId: 'martisorPopupBackdrop',
-          storageKey: 'bc_popup_closed_martisor_v1',
-          delayMs: 2000
-        }
-      };
-
-      var cfg = CAMPAIGNS[ACTIVE_CAMPAIGN];
-      if (!cfg) return;
-
-      var popup    = document.getElementById(cfg.popupId);
-      var backdrop = document.getElementById(cfg.backdropId);
-      if (!popup || !backdrop) return;
-
-      // daca utilizatorul l-a inchis, nu il mai aratam
-      try {
-        if (localStorage.getItem(cfg.storageKey) === '1') return;
-      } catch (e) {}
-
-      var btnClose = popup.querySelector('.xmas-popup-close');
-      var btnLater = popup.querySelector('.xmas-popup-later');
-      var btnCta   = popup.querySelector('.xmas-popup-cta');
-
-      function openPopup() {
-        backdrop.hidden = false;
-        popup.hidden = false;
-
-        requestAnimationFrame(function () {
-          backdrop.classList.add('is-visible');
-          popup.classList.add('is-visible');
-        });
-      }
-
-      function closePopup() {
-        backdrop.classList.remove('is-visible');
-        popup.classList.remove('is-visible');
-
-        setTimeout(function () {
-          backdrop.hidden = true;
-          popup.hidden = true;
-        }, 260);
-
-        try { localStorage.setItem(cfg.storageKey, '1'); } catch (e) {}
-      }
-
-      setTimeout(openPopup, cfg.delayMs || 2000);
-
-      if (btnClose) btnClose.addEventListener('click', closePopup);
-      if (btnLater) btnLater.addEventListener('click', closePopup);
-
-      backdrop.addEventListener('click', function (e) {
-        if (e.target === backdrop) closePopup();
-      });
-
-      if (btnCta) {
-        btnCta.addEventListener('click', function () {
-          try { localStorage.setItem(cfg.storageKey, '1'); } catch (e) {}
-        });
-      }
-
-      document.addEventListener('keydown', function (e) {
-        if (e.key === 'Escape' && popup.classList.contains('is-visible')) {
-          closePopup();
-        }
-      });
-    });
-  })();
-  </script>
   <script src="/cart.js" defer></script>
 
   <script>
@@ -1192,22 +1015,30 @@ document.addEventListener("DOMContentLoaded", () => {
 </script>
 
 
-  <dialog id="portraitPopup" aria-labelledby="portraitPopupTitle">
-    <div class="portrait-popup-layout">
-      <a class="portrait-popup-photo" href="/p/glob-din-lemn-personalizat-cu-fotografie-gravata-glob-lem.html" aria-label="Vezi globul personalizat cu fotografie gravată">
-        <img src="/images/craciun/glob-lemn-fotografie-gravata.jpg" width="1080" height="1080" alt="Glob din lemn cu portret de cuplu gravat, într-un decor de Crăciun">
-      </a>
-      <div class="portrait-popup-copy">
-        <p class="portrait-popup-eyebrow">UN CADOU CU AMINTIRI</p>
-        <h2 id="portraitPopupTitle">Fotografia ta, gravată pe un glob</h2>
-        <p>Păstrează un moment drag în bradul de Crăciun. Încarcă fotografia și noi o gravăm pe lemn.</p>
-        <p class="portrait-popup-price">30 lei / bucată<small>Gravarea fotografiei este inclusă.</small></p>
-        <a class="portrait-popup-link" href="/p/glob-din-lemn-personalizat-cu-fotografie-gravata-glob-lem.html">Personalizează globul</a>
+  <dialog id="martisorLaunchPopup" aria-labelledby="martisorLaunchTitle" aria-describedby="martisorLaunchDescription">
+    <div class="martisor-launch-inner">
+      <p class="martisor-launch-eyebrow">COLECȚIA MĂRȚIȘOR 2027</p>
+      <h2 id="martisorLaunchTitle">Dăruiește un gând bun de primăvară</h2>
+      <p id="martisorLaunchDescription" class="martisor-launch-description">Broșe din lemn cu mesaje pentru oamenii dragi și fundițe pentru micile domnișoare. Alege mărțișorul care li se potrivește.</p>
+      <div class="martisor-launch-cards">
+        <a class="martisor-launch-card" href="/inimi-de-primavara.html">
+          <img src="/images/martisoare-inimi/martisor-brosa-lemn-primavara-in-suflet.webp" width="260" height="260" loading="lazy" decoding="async" alt="Broșă inimă din lemn cu mesajul Primăvară în suflet">
+          <span><strong>Inimi de primăvară</strong><small>Mesaje calde și nume personalizat</small></span>
+        </a>
+        <a class="martisor-launch-card" href="/inimi-cu-poveste.html">
+          <img src="/images/martisoare-inimi/martisor-brosa-lemn-inima-de-mama.webp" width="260" height="260" loading="lazy" decoding="async" alt="Mărțișor broșă din lemn Inimă de mamă">
+          <span><strong>Inimi cu poveste</strong><small>Pentru familie și persoane speciale</small></span>
+        </a>
+        <a class="martisor-launch-card" href="/p/martisor-fetita-set-2-fundite-par-elastic.html">
+          <img src="/images/martisoare-fundite/roz-pudrat.webp" width="260" height="260" loading="lazy" decoding="async" alt="Mărțișor pentru fetițe cu două fundițe roz pudrat cu elastic">
+          <span><strong>Fundițe de Mărțișor</strong><small>10 culori pentru fetițe</small></span>
+        </a>
       </div>
+      <div class="martisor-launch-actions"><a class="martisor-launch-main" href="/martisor.html">Vezi toate mărțișoarele</a><button class="martisor-launch-later" type="button">Continuă pe site</button></div>
     </div>
-    <button class="portrait-popup-close" type="button" aria-label="Închide anunțul" autofocus>×</button>
+    <button class="martisor-launch-close" type="button" aria-label="Închide anunțul de Mărțișor" autofocus>×</button>
   </dialog>
-  <script src="/portrait-popup.js" defer></script>
+  <script src="/martisor-popup.js" defer></script>
 
 </body>
 </html>
