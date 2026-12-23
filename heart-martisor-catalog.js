@@ -14,7 +14,7 @@ const COLLECTIONS={
     "url": "/inimi-de-primavara.html",
     "title": "Mărțișoare broșă cu mesaje – Inimi de primăvară",
     "intro": "Mărțișoare inimă din lemn cu urări de primăvară, mesaje de dragoste și opțiune de personalizare cu nume. Un gând bun pentru oamenii dragi.",
-    "guide": "Alege dintre cele 21 de modele, inclusiv inimioara personalizată cu numele dorit și varianta simplă, fără mesaj. Prețul de 14,99 lei include broșa cu ac pe spate, cartonașul și șnurul de mărțișor."
+    "guide": "Alege dintre cele 21 de modele, inclusiv inimioara personalizată cu numele dorit și varianta simplă, fără mesaj. Prețul de 9,90 lei include broșa cu ac pe spate, cartonașul și șnurul de mărțișor."
   }
 };
 const MODELS=[
