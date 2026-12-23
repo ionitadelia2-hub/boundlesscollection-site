@@ -15,6 +15,14 @@ const COLLECTIONS={
     "title": "Mărțișoare broșă cu mesaje – Inimi de primăvară",
     "intro": "Mărțișoare inimă din lemn cu urări de primăvară, mesaje de dragoste și opțiune de personalizare cu nume. Un gând bun pentru oamenii dragi.",
     "guide": "Alege dintre cele 21 de modele, inclusiv inimioara personalizată cu numele dorit și varianta simplă, fără mesaj. Prețul de 9,90 lei include broșa cu ac pe spate, cartonașul și șnurul de mărțișor."
+  },
+  "martisoare-pentru-copii": {
+    "name": "Bucurii de primăvară",
+    "tag": "martisoare pentru copii",
+    "url": "/martisoare-pentru-copii.html",
+    "title": "Mărțișoare pentru copii din lemn – Bucurii de primăvară",
+    "intro": "Animăluțe zâmbitoare, o floricică și un fluturaș: 12 mărțișoare din lemn pentru copii, pe cartonaș cu mesajul „O primăvară cu bucurii!”.",
+    "guide": "Alege dintre cele 12 modele. Fiecare mărțișor costă 9,90 lei/bucată și include broșa din lemn, cartonașul de prezentare și șnurul fin alb-roșu. Poți comanda modelele individual sau combina mai multe modele în aceeași comandă."
   }
 };
 const MODELS=[
@@ -546,6 +554,174 @@ const MODELS=[
     ],
     "custom": false,
     "image": "/images/martisoare-inimi/martisor-brosa-lemn-la-multi-ani-de-8-martie-cartonas-primavara.webp"
+  },
+  {
+    "id": "martisor-copii-albinuta",
+    "slug": "martisor-copii-brosa-lemn-albinuta",
+    "key": "albinuta",
+    "label": "Albinuță cu floricică",
+    "position": "rândul 1, coloana 1",
+    "image": "/images/martisoare-copii/martisor-copii-brosa-lemn-albinuta.webp",
+    "collection": "martisoare-pentru-copii",
+    "collections": [
+      "martisoare-pentru-copii"
+    ],
+    "custom": false,
+    "message": "O primăvară cu bucurii!"
+  },
+  {
+    "id": "martisor-copii-buburuza",
+    "slug": "martisor-copii-brosa-lemn-buburuza",
+    "key": "buburuza",
+    "label": "Buburuză cu inimioare",
+    "position": "rândul 1, coloana 2",
+    "image": "/images/martisoare-copii/martisor-copii-brosa-lemn-buburuza.webp",
+    "collection": "martisoare-pentru-copii",
+    "collections": [
+      "martisoare-pentru-copii"
+    ],
+    "custom": false,
+    "message": "O primăvară cu bucurii!"
+  },
+  {
+    "id": "martisor-copii-fluturas",
+    "slug": "martisor-copii-brosa-lemn-fluturas",
+    "key": "fluturas",
+    "label": "Fluturaș",
+    "position": "rândul 1, coloana 3",
+    "image": "/images/martisoare-copii/martisor-copii-brosa-lemn-fluturas.webp",
+    "collection": "martisoare-pentru-copii",
+    "collections": [
+      "martisoare-pentru-copii"
+    ],
+    "custom": false,
+    "message": "O primăvară cu bucurii!"
+  },
+  {
+    "id": "martisor-copii-floricica",
+    "slug": "martisor-copii-brosa-lemn-floricica",
+    "key": "floricica",
+    "label": "Floricică zâmbitoare",
+    "position": "rândul 1, coloana 4",
+    "image": "/images/martisoare-copii/martisor-copii-brosa-lemn-floricica.webp",
+    "collection": "martisoare-pentru-copii",
+    "collections": [
+      "martisoare-pentru-copii"
+    ],
+    "custom": false,
+    "message": "O primăvară cu bucurii!"
+  },
+  {
+    "id": "martisor-copii-arici",
+    "slug": "martisor-copii-brosa-lemn-arici",
+    "key": "arici",
+    "label": "Arici cu frunză",
+    "position": "rândul 2, coloana 1",
+    "image": "/images/martisoare-copii/martisor-copii-brosa-lemn-arici.webp",
+    "collection": "martisoare-pentru-copii",
+    "collections": [
+      "martisoare-pentru-copii"
+    ],
+    "custom": false,
+    "message": "O primăvară cu bucurii!"
+  },
+  {
+    "id": "martisor-copii-iepuras",
+    "slug": "martisor-copii-brosa-lemn-iepuras",
+    "key": "iepuras",
+    "label": "Iepuraș cu lalea",
+    "position": "rândul 2, coloana 2",
+    "image": "/images/martisoare-copii/martisor-copii-brosa-lemn-iepuras.webp",
+    "collection": "martisoare-pentru-copii",
+    "collections": [
+      "martisoare-pentru-copii"
+    ],
+    "custom": false,
+    "message": "O primăvară cu bucurii!"
+  },
+  {
+    "id": "martisor-copii-pisicuta",
+    "slug": "martisor-copii-brosa-lemn-pisicuta",
+    "key": "pisicuta",
+    "label": "Pisicuță cu floricică",
+    "position": "rândul 2, coloana 3",
+    "image": "/images/martisoare-copii/martisor-copii-brosa-lemn-pisicuta.webp",
+    "collection": "martisoare-pentru-copii",
+    "collections": [
+      "martisoare-pentru-copii"
+    ],
+    "custom": false,
+    "message": "O primăvară cu bucurii!"
+  },
+  {
+    "id": "martisor-copii-vulpita",
+    "slug": "martisor-copii-brosa-lemn-vulpita",
+    "key": "vulpita",
+    "label": "Vulpiță",
+    "position": "rândul 2, coloana 4",
+    "image": "/images/martisoare-copii/martisor-copii-brosa-lemn-vulpita.webp",
+    "collection": "martisoare-pentru-copii",
+    "collections": [
+      "martisoare-pentru-copii"
+    ],
+    "custom": false,
+    "message": "O primăvară cu bucurii!"
+  },
+  {
+    "id": "martisor-copii-ursulet",
+    "slug": "martisor-copii-brosa-lemn-ursulet",
+    "key": "ursulet",
+    "label": "Ursuleț cu papion",
+    "position": "rândul 3, coloana 1",
+    "image": "/images/martisoare-copii/martisor-copii-brosa-lemn-ursulet.webp",
+    "collection": "martisoare-pentru-copii",
+    "collections": [
+      "martisoare-pentru-copii"
+    ],
+    "custom": false,
+    "message": "O primăvară cu bucurii!"
+  },
+  {
+    "id": "martisor-copii-elefantel",
+    "slug": "martisor-copii-brosa-lemn-elefantel",
+    "key": "elefantel",
+    "label": "Elefănțel cu floricică",
+    "position": "rândul 3, coloana 2",
+    "image": "/images/martisoare-copii/martisor-copii-brosa-lemn-elefantel.webp",
+    "collection": "martisoare-pentru-copii",
+    "collections": [
+      "martisoare-pentru-copii"
+    ],
+    "custom": false,
+    "message": "O primăvară cu bucurii!"
+  },
+  {
+    "id": "martisor-copii-dinozaur",
+    "slug": "martisor-copii-brosa-lemn-dinozaur",
+    "key": "dinozaur",
+    "label": "Dinozaur prietenos",
+    "position": "rândul 3, coloana 3",
+    "image": "/images/martisoare-copii/martisor-copii-brosa-lemn-dinozaur.webp",
+    "collection": "martisoare-pentru-copii",
+    "collections": [
+      "martisoare-pentru-copii"
+    ],
+    "custom": false,
+    "message": "O primăvară cu bucurii!"
+  },
+  {
+    "id": "martisor-copii-girafa",
+    "slug": "martisor-copii-brosa-lemn-girafa",
+    "key": "girafa",
+    "label": "Girafă zâmbitoare",
+    "position": "rândul 3, coloana 4",
+    "image": "/images/martisoare-copii/martisor-copii-brosa-lemn-girafa.webp",
+    "collection": "martisoare-pentru-copii",
+    "collections": [
+      "martisoare-pentru-copii"
+    ],
+    "custom": false,
+    "message": "O primăvară cu bucurii!"
   }
 ];
 const getModel=id=>MODELS.find(m=>m.id===id);

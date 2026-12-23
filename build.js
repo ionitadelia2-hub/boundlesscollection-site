@@ -215,6 +215,7 @@ const jsTagIfExists  = (filename) => exists(ROOT, filename)
 
 // ---- map categorii pentru breadcrumbs ----
 const CATEGORY_MAP = {
+  "martisoare pentru copii": {name:"Mărțișoare pentru copii",url:"/martisoare-pentru-copii.html"},
   "inimi cu poveste": {name:"Inimi cu poveste",url:"/inimi-cu-poveste.html"},
   "inimi de primavara": {name:"Inimi de primăvară",url:"/inimi-de-primavara.html"},
   "carti de vizita personalizate": {name:"Cărți de vizită personalizate",url:"/carti-de-vizita-personalizate.html"},
@@ -359,6 +360,7 @@ const PRODUCTS_DROPDOWN_HTML = `
     <a role="menuitem" href="/martisoare-din-lemn.html">Mărțișoare din lemn</a>
     <a role="menuitem" href="/inimi-de-primavara.html">Inimi de primăvară</a>
     <a role="menuitem" href="/inimi-cu-poveste.html">Inimi cu poveste</a>
+    <a role="menuitem" href="/martisoare-pentru-copii.html">Mărțișoare pentru copii</a>
   </li>
 
 </ul>
@@ -801,7 +803,7 @@ function pageTemplate(prod) {
         <p>Adăugăm numele sau clasa pe cartonaș. Pentru texte diferite, adaugă fiecare variantă separat în coș.</p>
       </div>
     </fieldset>` : ''}
-    <div class="heart-collection-switch"><a href="/inimi-de-primavara.html">Inimi de primăvară</a><a href="/inimi-cu-poveste.html">Inimi cu poveste</a><a href="/martisoare-din-lemn.html">Toate inimioarele din lemn</a></div>
+    <div class="heart-collection-switch"><a href="/inimi-de-primavara.html">Inimi de primăvară</a><a href="/inimi-cu-poveste.html">Inimi cu poveste</a><a href="/martisoare-pentru-copii.html">Mărțișoare pentru copii</a><a href="/martisoare-din-lemn.html">Toate mărțișoarele din lemn</a></div>
   </form>` : ""}
   ${prod.id === BOW_MARTISOR_ID ? `
   <form id="bowMartisorOptions" data-variants="${esc(JSON.stringify(expandBowMartisorVariants(prod)))}" style="text-align:left;margin:20px 0">
@@ -1744,6 +1746,7 @@ const staticPagesForSitemap = [
   "/martisoare-din-lemn.html",
   "/inimi-de-primavara.html",
   "/inimi-cu-poveste.html",
+  "/martisoare-pentru-copii.html",
   "/martisor.html"
 ];
 

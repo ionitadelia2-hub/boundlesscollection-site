@@ -7,6 +7,9 @@
   function groupFor(p,category){
     const title=normalize(p.title),text=normalize([p.title,p.desc,...(p.tags||[])].join(' '));
     if(category==='martisor'){
+      const tags=(p.tags||[]).map(normalize);
+      if(tags.includes('martisoare pentru copii'))return 'Pentru copii';
+      if(tags.includes('martisoare din lemn'))return 'Mărțișoare din lemn';
       if(/buchet/.test(title))return 'Buchete';
       if(/aranjament|\bvas\b/.test(title))return 'Aranjamente';
       if(/wax melt|fluturas|bujorel/.test(title))return 'Wax melts';
