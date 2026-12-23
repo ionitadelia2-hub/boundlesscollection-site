@@ -136,7 +136,7 @@ const MODELS=[
       "inimi-cu-poveste"
     ],
     "custom": false,
-    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-educatoare.webp"
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-educatoare-cartonas-profesori.webp"
   },
   {
     "id": "martisor-inima-inima-de-invatatoare",
@@ -148,7 +148,7 @@ const MODELS=[
       "inimi-cu-poveste"
     ],
     "custom": false,
-    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-invatatoare.webp"
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-invatatoare-cartonas-profesori.webp"
   },
   {
     "id": "martisor-inima-inima-de-profesoara",
@@ -160,7 +160,7 @@ const MODELS=[
       "inimi-cu-poveste"
     ],
     "custom": false,
-    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-profesoara.webp"
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-profesoara-cartonas-profesori.webp"
   },
   {
     "id": "martisor-inima-inima-de-diriginta",
@@ -172,7 +172,7 @@ const MODELS=[
       "inimi-cu-poveste"
     ],
     "custom": false,
-    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-diriginta.webp"
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-diriginta-cartonas-profesori.webp"
   },
   {
     "id": "martisor-inima-inima-de-doctorita",

@@ -1,3 +1,4 @@
+import heartCardVariants from "../heart-card-variants.js";
 import bowMartisorVariants from "../bow-martisor-variants.js";
 import businessCards from "../business-card-personalization.js";
 import partySets from "../party-set-variants.js";
@@ -26,7 +27,7 @@ const catalog = JSON.parse(
 );
 
 const productsById = new Map(
-  catalog.flatMap(bowMartisorVariants.expandBowMartisorVariants).flatMap(partySets.expandPartySets).flatMap(envelopePaperOptions.expandEnvelopeVariants).flatMap(candyBoxVariants.expandCandyBoxVariants).flatMap(nicolaeVariants.expandNicolaeVariants).flatMap(woodenOrnamentVariants.expandWoodenOrnamentVariants).flatMap(woodenTreePacks.expandWoodenTreePacks).flatMap(waxTreeColors.expandWaxTreeColors).flatMap(miniFloralColors.expandMiniFloralColors).flatMap(floralPotModels.expandFloralPotModels).flatMap(daisyColors.expandDaisyColors).flatMap(butterflyColors.expandButterflyColors).flatMap(familyStockingVariants.expandFamilyStockingVariants).flatMap(gnomeFamilyVariants.expandGnomeFamilyVariants).flatMap(waxGiftBoxes.expandWaxGiftBoxes).map(product => [product.id, product])
+  catalog.flatMap(heartCardVariants.expandHeartCardVariants).flatMap(bowMartisorVariants.expandBowMartisorVariants).flatMap(partySets.expandPartySets).flatMap(envelopePaperOptions.expandEnvelopeVariants).flatMap(candyBoxVariants.expandCandyBoxVariants).flatMap(nicolaeVariants.expandNicolaeVariants).flatMap(woodenOrnamentVariants.expandWoodenOrnamentVariants).flatMap(woodenTreePacks.expandWoodenTreePacks).flatMap(waxTreeColors.expandWaxTreeColors).flatMap(miniFloralColors.expandMiniFloralColors).flatMap(floralPotModels.expandFloralPotModels).flatMap(daisyColors.expandDaisyColors).flatMap(butterflyColors.expandButterflyColors).flatMap(familyStockingVariants.expandFamilyStockingVariants).flatMap(gnomeFamilyVariants.expandGnomeFamilyVariants).flatMap(waxGiftBoxes.expandWaxGiftBoxes).map(product => [product.id, product])
 );
 
 const caricatureImagesByTheme = new Map([

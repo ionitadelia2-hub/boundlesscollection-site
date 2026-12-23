@@ -1,3 +1,4 @@
+const heartCards = require("./heart-card-variants.js");
 const heartMartisors = require("./heart-martisor-catalog.js");
 const { BOW_MARTISOR_ID, BOW_COLORS, expandBowMartisorVariants } = require("./bow-martisor-variants.js");
 const businessCards = require("./business-card-personalization.js");
@@ -47,7 +48,7 @@ const GOOGLE_TAG = `
 
 
 function versionCatalogAssets(html) {
-  return html.replace(/(href|src)=(["'])\/(order-flow\.css|order-summary\.js|checkout-validation\.js|order-confirmation\.js|style\.css|product-page\.css|category-page\.css|category-catalog\.js|script\.js|navigation\.js)(?:\?[^"']*)?\2/g, (match, attribute, quote, filename) => {
+  return html.replace(/(href|src)=(["'])\/(order-flow\.css|order-summary\.js|checkout-validation\.js|order-confirmation\.js|style\.css|product-page\.css|category-page\.css|category-catalog\.js|heart-martisor-options\.js|script\.js|navigation\.js)(?:\?[^"']*)?\2/g, (match, attribute, quote, filename) => {
     const source = path.join(ROOT, filename);
     if (!fs.existsSync(source)) return match;
     const version = crypto.createHash("sha256").update(fs.readFileSync(source)).digest("hex").slice(0, 12);
@@ -784,11 +785,22 @@ function pageTemplate(prod) {
   </form>` : ""}
 
   ${heartModel ? `
-  <form id="heartMartisorOptions" style="text-align:left;margin:20px 0">
+  <form id="heartMartisorOptions" ${heartCards.isTeacherHeart(prod.id) ? `data-card-variants="${esc(JSON.stringify(heartCards.expandHeartCardVariants(prod)))}"` : ''} style="text-align:left;margin:20px 0">
     <p><strong>Broșă cu ac pe spate · Cartonaș și șnur incluse</strong></p>
     <label for="heartMartisorModel" style="display:block;font-weight:600;margin-bottom:8px">Model din colecția ${esc(heartMartisors.COLLECTIONS[heartModel.collection].name)}</label>
     <select id="heartMartisorModel" style="box-sizing:border-box;width:100%;padding:12px;border:1px solid #cdbdc2;border-radius:8px;background:#fff">${heartMartisors.getModels(heartModel.collection).map(m=>`<option value="/p/${m.slug}.html"${m.id===prod.id?' selected':''}>${esc(m.label)}</option>`).join('')}</select>
     ${heartModel.custom ? `<label for="heartMartisorName" style="display:block;font-weight:600;margin:18px 0 8px">Numele pentru gravură *</label><input id="heartMartisorName" type="text" required maxlength="40" autocomplete="off" placeholder="Ex.: Maria" style="box-sizing:border-box;width:100%;padding:12px;border:1px solid #cdbdc2;border-radius:8px"><p>Personalizarea cu nume este inclusă. Maria din fotografie este doar un exemplu. Pentru nume diferite, adaugă separat în coș.</p>` : ''}
+    ${heartCards.isTeacherHeart(prod.id) ? `
+    <fieldset style="margin:20px 0;padding:16px;border:1px solid #d6bdc9;border-radius:10px">
+      <legend>Cartonaș de prezentare</legend>
+      <p>Varianta standard nu are nume sau semnătură: „${esc(heartCards.TEACHER_CARD_MESSAGE)}”</p>
+      <label style="display:flex;align-items:center;gap:10px"><input type="checkbox" id="heartCardPersonalize" style="appearance:auto;-webkit-appearance:checkbox;width:18px;height:18px;flex:0 0 18px;accent-color:#a23366"> Personalizare cartonaș cu nume sau clasă (+2 lei / buc.)</label>
+      <div id="heartCardTextGroup" hidden style="margin-top:14px">
+        <label for="heartCardText" style="display:block;font-weight:600;margin-bottom:8px">Numele copilului sau clasa *</label>
+        <input id="heartCardText" type="text" maxlength="80" disabled placeholder="Ex.: Andrei / Clasa a III-a B" style="box-sizing:border-box;width:100%;padding:12px;border:1px solid #cdbdc2;border-radius:8px;background:#fff">
+        <p>Adăugăm numele sau clasa pe cartonaș. Pentru texte diferite, adaugă fiecare variantă separat în coș.</p>
+      </div>
+    </fieldset>` : ''}
     <div class="heart-collection-switch"><a href="/inimi-de-primavara.html">Inimi de primăvară</a><a href="/inimi-cu-poveste.html">Inimi cu poveste</a><a href="/martisoare-din-lemn.html">Toate inimioarele din lemn</a></div>
   </form>` : ""}
   ${prod.id === BOW_MARTISOR_ID ? `
