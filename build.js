@@ -1,3 +1,4 @@
+const heartMartisors = require("./heart-martisor-catalog.js");
 const { BOW_MARTISOR_ID, BOW_COLORS, expandBowMartisorVariants } = require("./bow-martisor-variants.js");
 const businessCards = require("./business-card-personalization.js");
 const partySets = require("./party-set-variants.js");
@@ -213,6 +214,8 @@ const jsTagIfExists  = (filename) => exists(ROOT, filename)
 
 // ---- map categorii pentru breadcrumbs ----
 const CATEGORY_MAP = {
+  "inimi cu poveste": {name:"Inimi cu poveste",url:"/inimi-cu-poveste.html"},
+  "inimi de primavara": {name:"Inimi de primăvară",url:"/inimi-de-primavara.html"},
   "carti de vizita personalizate": {name:"Cărți de vizită personalizate",url:"/carti-de-vizita-personalizate.html"},
   "cadouri din lemn": { name: "Cadouri din lemn", url: "/cadouri-din-lemn.html" },
   "caricaturi personalizate": { name: "Caricaturi personalizate", url: "/caricaturi-personalizate.html" },
@@ -352,6 +355,9 @@ const PRODUCTS_DROPDOWN_HTML = `
     <a role="menuitem" href="/craciun.html">Crăciun &amp; Moș Nicolae</a>
     <a role="menuitem" href="/paste.html">Colectia de Paste</a>
     <a role="menuitem" href="/martisor.html">Colectia de Martisor</a>
+    <a role="menuitem" href="/martisoare-din-lemn.html">Mărțișoare din lemn</a>
+    <a role="menuitem" href="/inimi-de-primavara.html">Inimi de primăvară</a>
+    <a role="menuitem" href="/inimi-cu-poveste.html">Inimi cu poveste</a>
   </li>
 
 </ul>
@@ -516,6 +522,7 @@ function pageTemplate(prod) {
   // -------- JSON-LD: Product + BreadcrumbList --------
   const priceValidUntil = new Date(new Date().getFullYear() + 1, 11, 31)
     .toISOString().slice(0, 10);
+  const heartModel = heartMartisors.getModel(prod.id);
   const bc = CATEGORY_MAP[prod.product_type || prod.category] || { name: "Produse", url: "/index.html#produse" };
   const productLd = {
     "@context": "https://schema.org",
@@ -550,7 +557,13 @@ function pageTemplate(prod) {
   const breadcrumbLd = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
-    itemListElement: [
+    itemListElement: heartModel ? [
+      {"@type":"ListItem",position:1,name:"Acasă",item:`${ORIGIN}/`},
+      {"@type":"ListItem",position:2,name:"Mărțișor",item:`${ORIGIN}/martisor.html`},
+      {"@type":"ListItem",position:3,name:"Mărțișoare din lemn",item:`${ORIGIN}/martisoare-din-lemn.html`},
+      {"@type":"ListItem",position:4,name:bc.name,item:`${ORIGIN}${bc.url}`},
+      {"@type":"ListItem",position:5,name:prod.title,item:url}
+    ] : [
       { "@type": "ListItem", position: 1, name: "Acasă", item: `${ORIGIN}/` },
       { "@type": "ListItem", position: 2, name: bc.name, item: `${ORIGIN}${bc.url}` },
       { "@type": "ListItem", position: 3, name: prod.title || "", item: url }
@@ -563,6 +576,7 @@ function pageTemplate(prod) {
   ${GOOGLE_TAG}
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
   <title>${seoTitle} – ${brand}</title>
+  ${heartModel ? '<link rel="stylesheet" href="/heart-collections.css">' : ''}
   <meta name="description" content="${desc}">
   <link rel="canonical" href="${url}">
   <meta property="og:type" content="product">
@@ -710,6 +724,7 @@ function pageTemplate(prod) {
 </div>
 
       <div class="hero-text">
+        ${heartModel ? `<nav class="heart-collection-breadcrumb" aria-label="Fir de navigare"><a href="/martisor.html">Mărțișor</a><span>/</span><a href="/martisoare-din-lemn.html">Mărțișoare din lemn</a><span>/</span><a href="${bc.url}">${esc(bc.name)}</a></nav>` : ''}
         <h1 class="product-title">${title}</h1>
         <p class="price price-badge">${price}</p>
         ${productDetails.teaser(prod)}
@@ -768,6 +783,14 @@ function pageTemplate(prod) {
     </fieldset>
   </form>` : ""}
 
+  ${heartModel ? `
+  <form id="heartMartisorOptions" style="text-align:left;margin:20px 0">
+    <p><strong>Broșă cu ac pe spate · Cartonaș și șnur incluse</strong></p>
+    <label for="heartMartisorModel" style="display:block;font-weight:600;margin-bottom:8px">Model din colecția ${esc(heartMartisors.COLLECTIONS[heartModel.collection].name)}</label>
+    <select id="heartMartisorModel" style="box-sizing:border-box;width:100%;padding:12px;border:1px solid #cdbdc2;border-radius:8px;background:#fff">${heartMartisors.getModels(heartModel.collection).map(m=>`<option value="/p/${m.slug}.html"${m.id===prod.id?' selected':''}>${esc(m.label)}</option>`).join('')}</select>
+    ${heartModel.custom ? `<label for="heartMartisorName" style="display:block;font-weight:600;margin:18px 0 8px">Numele pentru gravură *</label><input id="heartMartisorName" type="text" required maxlength="40" autocomplete="off" placeholder="Ex.: Maria" style="box-sizing:border-box;width:100%;padding:12px;border:1px solid #cdbdc2;border-radius:8px"><p>Personalizarea cu nume este inclusă. Maria din fotografie este doar un exemplu. Pentru nume diferite, adaugă separat în coș.</p>` : ''}
+    <div class="heart-collection-switch"><a href="/inimi-de-primavara.html">Inimi de primăvară</a><a href="/inimi-cu-poveste.html">Inimi cu poveste</a><a href="/martisoare-din-lemn.html">Toate inimioarele din lemn</a></div>
+  </form>` : ""}
   ${prod.id === BOW_MARTISOR_ID ? `
   <form id="bowMartisorOptions" data-variants="${esc(JSON.stringify(expandBowMartisorVariants(prod)))}" style="text-align:left;margin:20px 0">
     <label for="bowMartisorColor" style="display:block;font-weight:600;margin-bottom:8px">Culoarea fundițelor</label>
@@ -1096,6 +1119,7 @@ ${prod.id === WOODEN_TREE_ID ? '<input type="hidden" id="productQuantity" value=
             ${prod.id === partySets.ID ? 'data-options-form="partySetOptions" disabled' : ''}
             ${prod.id === businessCards.ID ? 'data-options-form="businessCardOptions" disabled' : ''}
             ${prod.id === BOW_MARTISOR_ID ? 'data-options-form="bowMartisorOptions" disabled' : ''}
+            ${heartModel ? 'data-options-form="heartMartisorOptions"' : ''}
             data-id="${esc(prod.id)}"
             data-title="${esc(prod.title)}"
             data-price="${priceStr}"
@@ -1146,6 +1170,7 @@ ${prod.id === WOODEN_TREE_ID ? '<input type="hidden" id="productQuantity" value=
   </div></footer>
 
   <script src="/cart.js" defer></script>
+  ${heartModel ? '<script src="/heart-martisor-options.js" defer></script>' : ''}
   ${prod.id === BOW_MARTISOR_ID ? '<script src="/bow-martisor-options.js" defer></script>' : ''}
   ${prod.id === businessCards.ID ? '<script src="/business-card-personalization.js" defer></script><script src="/business-card-upload.js" defer></script>' : ''}
   ${prod.id === partySets.ID ? '<script src="/party-set-variants.js" defer></script><script src="/party-set-options.js" defer></script>' : ''}
@@ -1486,6 +1511,7 @@ function main() {
     // Pagina existentă rămâne acelui produs; varianta simplă primește o adresă proprie.
     const slug  = id === 'lumanare-brad-straturi-craciun-001'
       ? 'lumanare-brad-craciun-straturi-ondulate'
+      : heartMartisors.getModel(id) ? heartMartisors.getModel(id).slug
       : id === BOW_MARTISOR_ID ? "martisor-fetita-set-2-fundite-par-elastic"
       : id === businessCards.ID ? "carti-de-vizita-pliabile-personalizate-set-50"
       : id === partySets.ID ? "set-aniversar-personalizat-gabby-farfurii-pahare"
@@ -1503,7 +1529,7 @@ function main() {
       .split("|").map(s => s.trim()).filter(Boolean);
 
     const category = r.category || "";
-    const product_type = r.product_type || (tags.includes("wax melts parfumate") ? "wax melts parfumate" : category) || "";
+    const product_type = (heartMartisors.getModel(id) ? heartMartisors.COLLECTIONS[heartMartisors.getModel(id).collection].tag : "") || r.product_type || (tags.includes("wax melts parfumate") ? "wax melts parfumate" : category) || "";
     const gpc = r.google_product_category || "";
     const material = r.material || "";
 
@@ -1526,6 +1552,7 @@ function main() {
       material,
       min_quantity,
       ...topperPersonalization.settings({ id, title, desc: r.desc || "" }),
+      ...(heartMartisors.getModel(id)?.custom ? {personalization_required:true,personalization_label:"Nume",personalization_max_length:40} : {}),
       ...(id === businessCards.ID ? {personalization_required:true,personalization_label:"Date pentru imprimare",personalization_max_length:1000} : {}),
       ...(id === partySets.ID ? {personalization_required:true,personalization_label:"Personalizare",personalization_max_length:320} : {}),
       ...(getFamilyModels(id).length > 0 ? { personalization_required: true, personalization_label: [SLED_FAMILY_ID, MUG_FAMILY_ID].includes(id) ? "Prenume" : id === FRAME_FAMILY_ID ? "Familie, prenume și an" : "Text plăcuță și prenume", personalization_max_length: 300 } : {}),
@@ -1702,6 +1729,9 @@ const staticPagesForSitemap = [
   "/craciun.html",
   "/globuri-din-lemn.html",
   "/paste.html",
+  "/martisoare-din-lemn.html",
+  "/inimi-de-primavara.html",
+  "/inimi-cu-poveste.html",
   "/martisor.html"
 ];
 

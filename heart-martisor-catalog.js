@@ -1,0 +1,445 @@
+'use strict';
+const COLLECTIONS={
+  "inimi-cu-poveste": {
+    "name": "Inimi cu poveste",
+    "tag": "inimi cu poveste",
+    "url": "/inimi-cu-poveste.html",
+    "title": "Mărțișoare broșă din lemn – Inimi cu poveste",
+    "intro": "Inimioare din lemn cu mesaje pentru mamă, bunică, educatoare, învățătoare și alte persoane dragi. Alege mesajul care spune povestea ta.",
+    "guide": "Colecția reunește 24 de modele: mesaje dedicate familiei, profesiilor și oamenilor cu suflet bun, plus o inimă simplă, fără mesaj. Fiecare mărțișor este o broșă cu ac pe spate, oferită pe cartonaș cu șnur alb-roșu inclus."
+  },
+  "inimi-de-primavara": {
+    "name": "Inimi de primăvară",
+    "tag": "inimi de primavara",
+    "url": "/inimi-de-primavara.html",
+    "title": "Mărțișoare broșă cu mesaje – Inimi de primăvară",
+    "intro": "Mărțișoare inimă din lemn cu urări de primăvară, mesaje de dragoste și opțiune de personalizare cu nume. Un gând bun pentru oamenii dragi.",
+    "guide": "Alege dintre cele 12 modele, inclusiv inimioara personalizată cu numele dorit și varianta simplă, fără mesaj. Prețul de 14,99 lei include broșa cu ac pe spate, cartonașul și șnurul de mărțișor."
+  }
+};
+const MODELS=[
+  {
+    "id": "martisor-inima-inima-de-mama",
+    "slug": "martisor-brosa-lemn-inima-de-mama",
+    "label": "Inimă de mamă",
+    "message": "Inimă de mamă",
+    "collection": "inimi-cu-poveste",
+    "collections": [
+      "inimi-cu-poveste"
+    ],
+    "custom": false,
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-mama.webp"
+  },
+  {
+    "id": "martisor-inima-inima-de-bunica",
+    "slug": "martisor-brosa-lemn-inima-de-bunica",
+    "label": "Inimă de bunică",
+    "message": "Inimă de bunică",
+    "collection": "inimi-cu-poveste",
+    "collections": [
+      "inimi-cu-poveste"
+    ],
+    "custom": false,
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-bunica.webp"
+  },
+  {
+    "id": "martisor-inima-inima-de-sora",
+    "slug": "martisor-brosa-lemn-inima-de-sora",
+    "label": "Inimă de soră",
+    "message": "Inimă de soră",
+    "collection": "inimi-cu-poveste",
+    "collections": [
+      "inimi-cu-poveste"
+    ],
+    "custom": false,
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-sora.webp"
+  },
+  {
+    "id": "martisor-inima-inima-de-fiica",
+    "slug": "martisor-brosa-lemn-inima-de-fiica",
+    "label": "Inimă de fiică",
+    "message": "Inimă de fiică",
+    "collection": "inimi-cu-poveste",
+    "collections": [
+      "inimi-cu-poveste"
+    ],
+    "custom": false,
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-fiica.webp"
+  },
+  {
+    "id": "martisor-inima-inima-de-matusa",
+    "slug": "martisor-brosa-lemn-inima-de-matusa",
+    "label": "Inimă de mătușă",
+    "message": "Inimă de mătușă",
+    "collection": "inimi-cu-poveste",
+    "collections": [
+      "inimi-cu-poveste"
+    ],
+    "custom": false,
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-matusa.webp"
+  },
+  {
+    "id": "martisor-inima-inima-de-nasa",
+    "slug": "martisor-brosa-lemn-inima-de-nasa",
+    "label": "Inimă de nașă",
+    "message": "Inimă de nașă",
+    "collection": "inimi-cu-poveste",
+    "collections": [
+      "inimi-cu-poveste"
+    ],
+    "custom": false,
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-nasa.webp"
+  },
+  {
+    "id": "martisor-inima-inima-de-fina",
+    "slug": "martisor-brosa-lemn-inima-de-fina",
+    "label": "Inimă de fină",
+    "message": "Inimă de fină",
+    "collection": "inimi-cu-poveste",
+    "collections": [
+      "inimi-cu-poveste"
+    ],
+    "custom": false,
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-fina.webp"
+  },
+  {
+    "id": "martisor-inima-mama-de-fata",
+    "slug": "martisor-brosa-lemn-mama-de-fata",
+    "label": "Mamă de fată",
+    "message": "Mamă de fată",
+    "collection": "inimi-cu-poveste",
+    "collections": [
+      "inimi-cu-poveste"
+    ],
+    "custom": false,
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-mama-de-fata.webp"
+  },
+  {
+    "id": "martisor-inima-mama-de-baiat",
+    "slug": "martisor-brosa-lemn-mama-de-baiat",
+    "label": "Mamă de băiat",
+    "message": "Mamă de băiat",
+    "collection": "inimi-cu-poveste",
+    "collections": [
+      "inimi-cu-poveste"
+    ],
+    "custom": false,
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-mama-de-baiat.webp"
+  },
+  {
+    "id": "martisor-inima-inima-de-educatoare",
+    "slug": "martisor-brosa-lemn-inima-de-educatoare",
+    "label": "Inimă de educatoare",
+    "message": "Inimă de educatoare",
+    "collection": "inimi-cu-poveste",
+    "collections": [
+      "inimi-cu-poveste"
+    ],
+    "custom": false,
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-educatoare.webp"
+  },
+  {
+    "id": "martisor-inima-inima-de-invatatoare",
+    "slug": "martisor-brosa-lemn-inima-de-invatatoare",
+    "label": "Inimă de învățătoare",
+    "message": "Inimă de învățătoare",
+    "collection": "inimi-cu-poveste",
+    "collections": [
+      "inimi-cu-poveste"
+    ],
+    "custom": false,
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-invatatoare.webp"
+  },
+  {
+    "id": "martisor-inima-inima-de-profesoara",
+    "slug": "martisor-brosa-lemn-inima-de-profesoara",
+    "label": "Inimă de profesoară",
+    "message": "Inimă de profesoară",
+    "collection": "inimi-cu-poveste",
+    "collections": [
+      "inimi-cu-poveste"
+    ],
+    "custom": false,
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-profesoara.webp"
+  },
+  {
+    "id": "martisor-inima-inima-de-diriginta",
+    "slug": "martisor-brosa-lemn-inima-de-diriginta",
+    "label": "Inimă de dirigintă",
+    "message": "Inimă de dirigintă",
+    "collection": "inimi-cu-poveste",
+    "collections": [
+      "inimi-cu-poveste"
+    ],
+    "custom": false,
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-diriginta.webp"
+  },
+  {
+    "id": "martisor-inima-inima-de-doctorita",
+    "slug": "martisor-brosa-lemn-inima-de-doctorita",
+    "label": "Inimă de doctoriță",
+    "message": "Inimă de doctoriță",
+    "collection": "inimi-cu-poveste",
+    "collections": [
+      "inimi-cu-poveste"
+    ],
+    "custom": false,
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-doctorita.webp"
+  },
+  {
+    "id": "martisor-inima-inima-de-asistenta",
+    "slug": "martisor-brosa-lemn-inima-de-asistenta",
+    "label": "Inimă de asistentă",
+    "message": "Inimă de asistentă",
+    "collection": "inimi-cu-poveste",
+    "collections": [
+      "inimi-cu-poveste"
+    ],
+    "custom": false,
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-asistenta.webp"
+  },
+  {
+    "id": "martisor-inima-inima-de-farmacista",
+    "slug": "martisor-brosa-lemn-inima-de-farmacista",
+    "label": "Inimă de farmacistă",
+    "message": "Inimă de farmacistă",
+    "collection": "inimi-cu-poveste",
+    "collections": [
+      "inimi-cu-poveste"
+    ],
+    "custom": false,
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-farmacista.webp"
+  },
+  {
+    "id": "martisor-inima-inima-de-fotograf",
+    "slug": "martisor-brosa-lemn-inima-de-fotograf",
+    "label": "Inimă de fotograf",
+    "message": "Inimă de fotograf",
+    "collection": "inimi-cu-poveste",
+    "collections": [
+      "inimi-cu-poveste"
+    ],
+    "custom": false,
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-fotograf.webp"
+  },
+  {
+    "id": "martisor-inima-inima-de-prietena",
+    "slug": "martisor-brosa-lemn-inima-de-prietena",
+    "label": "Inimă de prietenă",
+    "message": "Inimă de prietenă",
+    "collection": "inimi-cu-poveste",
+    "collections": [
+      "inimi-cu-poveste"
+    ],
+    "custom": false,
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-prietena.webp"
+  },
+  {
+    "id": "martisor-inima-inima-de-invingatoare",
+    "slug": "martisor-brosa-lemn-inima-de-invingatoare",
+    "label": "Inimă de învingătoare",
+    "message": "Inimă de învingătoare",
+    "collection": "inimi-cu-poveste",
+    "collections": [
+      "inimi-cu-poveste"
+    ],
+    "custom": false,
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-invingatoare.webp"
+  },
+  {
+    "id": "martisor-inima-inima-de-femeie",
+    "slug": "martisor-brosa-lemn-inima-de-femeie",
+    "label": "Inimă de femeie",
+    "message": "Inimă de femeie",
+    "collection": "inimi-cu-poveste",
+    "collections": [
+      "inimi-cu-poveste"
+    ],
+    "custom": false,
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-femeie.webp"
+  },
+  {
+    "id": "martisor-inima-inima-de-inger",
+    "slug": "martisor-brosa-lemn-inima-de-inger",
+    "label": "Inimă de înger",
+    "message": "Inimă de înger",
+    "collection": "inimi-cu-poveste",
+    "collections": [
+      "inimi-cu-poveste"
+    ],
+    "custom": false,
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-inger.webp"
+  },
+  {
+    "id": "martisor-inima-inima-de-aur",
+    "slug": "martisor-brosa-lemn-inima-de-aur",
+    "label": "Inimă de aur",
+    "message": "Inimă de aur",
+    "collection": "inimi-cu-poveste",
+    "collections": [
+      "inimi-cu-poveste"
+    ],
+    "custom": false,
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-aur.webp"
+  },
+  {
+    "id": "martisor-inima-inima-de-artist",
+    "slug": "martisor-brosa-lemn-inima-de-artist",
+    "label": "Inimă de artist",
+    "message": "Inimă de artist",
+    "collection": "inimi-cu-poveste",
+    "collections": [
+      "inimi-cu-poveste"
+    ],
+    "custom": false,
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-artist.webp"
+  },
+  {
+    "id": "martisor-inima-mama-iubita",
+    "slug": "martisor-brosa-lemn-mama-iubita",
+    "label": "Mamă iubită",
+    "message": "Mamă iubită",
+    "collection": "inimi-de-primavara",
+    "collections": [
+      "inimi-de-primavara"
+    ],
+    "custom": false,
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-mama-iubita.webp"
+  },
+  {
+    "id": "martisor-inima-bunica-mea",
+    "slug": "martisor-brosa-lemn-bunica-mea",
+    "label": "Bunica mea",
+    "message": "Bunica mea",
+    "collection": "inimi-de-primavara",
+    "collections": [
+      "inimi-de-primavara"
+    ],
+    "custom": false,
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-bunica-mea.webp"
+  },
+  {
+    "id": "martisor-inima-sora-mea",
+    "slug": "martisor-brosa-lemn-sora-mea",
+    "label": "Sora mea",
+    "message": "Sora mea",
+    "collection": "inimi-de-primavara",
+    "collections": [
+      "inimi-de-primavara"
+    ],
+    "custom": false,
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-sora-mea.webp"
+  },
+  {
+    "id": "martisor-inima-suflet-frumos",
+    "slug": "martisor-brosa-lemn-suflet-frumos",
+    "label": "Suflet frumos",
+    "message": "Suflet frumos",
+    "collection": "inimi-de-primavara",
+    "collections": [
+      "inimi-de-primavara"
+    ],
+    "custom": false,
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-suflet-frumos.webp"
+  },
+  {
+    "id": "martisor-inima-te-iubesc",
+    "slug": "martisor-brosa-lemn-te-iubesc",
+    "label": "Te iubesc",
+    "message": "Te iubesc",
+    "collection": "inimi-de-primavara",
+    "collections": [
+      "inimi-de-primavara"
+    ],
+    "custom": false,
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-te-iubesc.webp"
+  },
+  {
+    "id": "martisor-inima-cu-drag",
+    "slug": "martisor-brosa-lemn-cu-drag",
+    "label": "Cu drag!",
+    "message": "Cu drag!",
+    "collection": "inimi-de-primavara",
+    "collections": [
+      "inimi-de-primavara"
+    ],
+    "custom": false,
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-cu-drag.webp"
+  },
+  {
+    "id": "martisor-inima-femeie-minunata",
+    "slug": "martisor-brosa-lemn-femeie-minunata",
+    "label": "Femeie minunată",
+    "message": "Femeie minunată",
+    "collection": "inimi-de-primavara",
+    "collections": [
+      "inimi-de-primavara"
+    ],
+    "custom": false,
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-femeie-minunata.webp"
+  },
+  {
+    "id": "martisor-inima-primavara-in-suflet",
+    "slug": "martisor-brosa-lemn-primavara-in-suflet",
+    "label": "Primăvară în suflet",
+    "message": "Primăvară în suflet",
+    "collection": "inimi-de-primavara",
+    "collections": [
+      "inimi-de-primavara"
+    ],
+    "custom": false,
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-primavara-in-suflet.webp"
+  },
+  {
+    "id": "martisor-inima-noroc-si-bucurie",
+    "slug": "martisor-brosa-lemn-noroc-si-bucurie",
+    "label": "Noroc și bucurie",
+    "message": "Noroc și bucurie",
+    "collection": "inimi-de-primavara",
+    "collections": [
+      "inimi-de-primavara"
+    ],
+    "custom": false,
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-noroc-si-bucurie.webp"
+  },
+  {
+    "id": "martisor-inima-doamna-draga",
+    "slug": "martisor-brosa-lemn-doamna-draga",
+    "label": "Doamnă dragă",
+    "message": "Doamnă dragă",
+    "collection": "inimi-de-primavara",
+    "collections": [
+      "inimi-de-primavara"
+    ],
+    "custom": false,
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-doamna-draga.webp"
+  },
+  {
+    "id": "martisor-inima-nume-personalizat",
+    "slug": "martisor-brosa-inima-lemn-nume-personalizat",
+    "label": "Cu nume la alegere",
+    "message": "Numele ales de tine",
+    "collection": "inimi-de-primavara",
+    "collections": [
+      "inimi-de-primavara"
+    ],
+    "custom": true,
+    "image": "/images/martisoare-inimi/martisor-brosa-inima-lemn-nume-personalizat.webp"
+  },
+  {
+    "id": "martisor-inima-simpla-lemn",
+    "slug": "martisor-brosa-inima-simpla-lemn",
+    "label": "Inimă simplă, fără mesaj",
+    "message": "Fără mesaj gravat",
+    "collection": "inimi-de-primavara",
+    "collections": [
+      "inimi-cu-poveste",
+      "inimi-de-primavara"
+    ],
+    "custom": false,
+    "image": "/images/martisoare-inimi/martisor-brosa-inima-simpla-lemn.webp"
+  }
+];
+const getModel=id=>MODELS.find(m=>m.id===id);
+const getModels=collection=>MODELS.filter(m=>m.collections.includes(collection));
+module.exports={COLLECTIONS,MODELS,getModel,getModels};
