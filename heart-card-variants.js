@@ -6,7 +6,7 @@ const TEACHER_HEART_IDS = new Set([
   'martisor-inima-inima-de-diriginta'
 ]);
 const CARD_PERSONALIZATION_PRICE = 2;
-const TEACHER_CARD_MESSAGE = 'Un mărțișor mic, o mulțumire din suflet. Vă doresc o primăvară frumoasă!';
+const TEACHER_CARD_MESSAGE = 'Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!';
 function isTeacherHeart(id) { return TEACHER_HEART_IDS.has(id); }
 function expandHeartCardVariants(product) {
   if (!isTeacherHeart(product.id)) return [product];
