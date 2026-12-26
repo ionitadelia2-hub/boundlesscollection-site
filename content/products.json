@@ -5,9 +5,10 @@
     "price": 9.9,
     "category": "martisor",
     "product_type": "inimi cu poveste",
-    "desc": "Un mesaj de dragoste pentru mama care îți este mereu aproape. Face parte din colecția „Inimi cu poveste”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Inimă de mamă | Colecție: Inimi cu poveste | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta.",
+    "desc": "Un mesaj de dragoste pentru mama care îți este mereu aproape. Face parte din colecția „Inimi cu poveste”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Inimă de mamă | Colecție: Inimi cu poveste | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta. Disponibilă în două variante de material: lemn natur sau MDF alb, la alegere, la același preț. Pe MDF alb, suprafața este albă, cu gravură și margine în nuanțe de maro.",
     "images": [
-      "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-mama-cartonas-primavara.webp"
+      "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-mama-cartonas-primavara.webp",
+      "/images/martisoare-inimi-albe/martisor-brosa-lemn-inima-de-mama-mdf-alb.webp"
     ],
     "tags": [
       "martisor",
@@ -19,7 +20,8 @@
     ],
     "slug": "martisor-brosa-lemn-inima-de-mama",
     "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
-    "material": "",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
     "min_quantity": 1,
     "mpn": ""
   },
@@ -29,9 +31,10 @@
     "price": 9.9,
     "category": "martisor",
     "product_type": "inimi cu poveste",
-    "desc": "Un mic semn de recunoștință pentru bunica și grija ei de fiecare zi. Face parte din colecția „Inimi cu poveste”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Inimă de bunică | Colecție: Inimi cu poveste | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta.",
+    "desc": "Un mic semn de recunoștință pentru bunica și grija ei de fiecare zi. Face parte din colecția „Inimi cu poveste”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Inimă de bunică | Colecție: Inimi cu poveste | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta. Disponibilă în două variante de material: lemn natur sau MDF alb, la alegere, la același preț. Pe MDF alb, suprafața este albă, cu gravură și margine în nuanțe de maro.",
     "images": [
-      "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-bunica-cartonas-primavara.webp"
+      "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-bunica-cartonas-primavara.webp",
+      "/images/martisoare-inimi-albe/martisor-brosa-lemn-inima-de-bunica-mdf-alb.webp"
     ],
     "tags": [
       "martisor",
@@ -43,7 +46,8 @@
     ],
     "slug": "martisor-brosa-lemn-inima-de-bunica",
     "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
-    "material": "",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
     "min_quantity": 1,
     "mpn": ""
   },
@@ -53,9 +57,10 @@
     "price": 9.9,
     "category": "martisor",
     "product_type": "inimi cu poveste",
-    "desc": "O inimioară pentru legătura dintre surori și amintirile împărtășite. Face parte din colecția „Inimi cu poveste”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Inimă de soră | Colecție: Inimi cu poveste | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta.",
+    "desc": "O inimioară pentru legătura dintre surori și amintirile împărtășite. Face parte din colecția „Inimi cu poveste”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Inimă de soră | Colecție: Inimi cu poveste | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta. Disponibilă în două variante de material: lemn natur sau MDF alb, la alegere, la același preț. Pe MDF alb, suprafața este albă, cu gravură și margine în nuanțe de maro.",
     "images": [
-      "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-sora-cartonas-primavara.webp"
+      "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-sora-cartonas-primavara.webp",
+      "/images/martisoare-inimi-albe/martisor-brosa-lemn-inima-de-sora-mdf-alb.webp"
     ],
     "tags": [
       "martisor",
@@ -67,7 +72,8 @@
     ],
     "slug": "martisor-brosa-lemn-inima-de-sora",
     "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
-    "material": "",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
     "min_quantity": 1,
     "mpn": ""
   },
@@ -77,9 +83,10 @@
     "price": 9.9,
     "category": "martisor",
     "product_type": "inimi cu poveste",
-    "desc": "Un dar de primăvară pentru fiica ta, cu un mesaj de afecțiune. Face parte din colecția „Inimi cu poveste”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Inimă de fiică | Colecție: Inimi cu poveste | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta.",
+    "desc": "Un dar de primăvară pentru fiica ta, cu un mesaj de afecțiune. Face parte din colecția „Inimi cu poveste”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Inimă de fiică | Colecție: Inimi cu poveste | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta. Disponibilă în două variante de material: lemn natur sau MDF alb, la alegere, la același preț. Pe MDF alb, suprafața este albă, cu gravură și margine în nuanțe de maro.",
     "images": [
-      "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-fiica-cartonas-primavara.webp"
+      "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-fiica-cartonas-primavara.webp",
+      "/images/martisoare-inimi-albe/martisor-brosa-lemn-inima-de-fiica-mdf-alb.webp"
     ],
     "tags": [
       "martisor",
@@ -91,7 +98,8 @@
     ],
     "slug": "martisor-brosa-lemn-inima-de-fiica",
     "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
-    "material": "",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
     "min_quantity": 1,
     "mpn": ""
   },
@@ -101,9 +109,10 @@
     "price": 9.9,
     "category": "martisor",
     "product_type": "inimi cu poveste",
-    "desc": "Un gând bun pentru mătușa care îți aduce mereu bucurie. Face parte din colecția „Inimi cu poveste”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Inimă de mătușă | Colecție: Inimi cu poveste | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta.",
+    "desc": "Un gând bun pentru mătușa care îți aduce mereu bucurie. Face parte din colecția „Inimi cu poveste”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Inimă de mătușă | Colecție: Inimi cu poveste | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta. Disponibilă în două variante de material: lemn natur sau MDF alb, la alegere, la același preț. Pe MDF alb, suprafața este albă, cu gravură și margine în nuanțe de maro.",
     "images": [
-      "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-matusa-cartonas-primavara.webp"
+      "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-matusa-cartonas-primavara.webp",
+      "/images/martisoare-inimi-albe/martisor-brosa-lemn-inima-de-matusa-mdf-alb.webp"
     ],
     "tags": [
       "martisor",
@@ -115,7 +124,8 @@
     ],
     "slug": "martisor-brosa-lemn-inima-de-matusa",
     "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
-    "material": "",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
     "min_quantity": 1,
     "mpn": ""
   },
@@ -125,9 +135,10 @@
     "price": 9.9,
     "category": "martisor",
     "product_type": "inimi cu poveste",
-    "desc": "O atenție de 1 Martie pentru nașa care are un loc special în familie. Face parte din colecția „Inimi cu poveste”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Inimă de nașă | Colecție: Inimi cu poveste | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta.",
+    "desc": "O atenție de 1 Martie pentru nașa care are un loc special în familie. Face parte din colecția „Inimi cu poveste”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Inimă de nașă | Colecție: Inimi cu poveste | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta. Disponibilă în două variante de material: lemn natur sau MDF alb, la alegere, la același preț. Pe MDF alb, suprafața este albă, cu gravură și margine în nuanțe de maro.",
     "images": [
-      "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-nasa-cartonas-primavara.webp"
+      "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-nasa-cartonas-primavara.webp",
+      "/images/martisoare-inimi-albe/martisor-brosa-lemn-inima-de-nasa-mdf-alb.webp"
     ],
     "tags": [
       "martisor",
@@ -139,7 +150,8 @@
     ],
     "slug": "martisor-brosa-lemn-inima-de-nasa",
     "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
-    "material": "",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
     "min_quantity": 1,
     "mpn": ""
   },
@@ -149,9 +161,10 @@
     "price": 9.9,
     "category": "martisor",
     "product_type": "inimi cu poveste",
-    "desc": "O inimioară oferită finei, cu drag și urări de primăvară. Face parte din colecția „Inimi cu poveste”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Inimă de fină | Colecție: Inimi cu poveste | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta.",
+    "desc": "O inimioară oferită finei, cu drag și urări de primăvară. Face parte din colecția „Inimi cu poveste”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Inimă de fină | Colecție: Inimi cu poveste | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta. Disponibilă în două variante de material: lemn natur sau MDF alb, la alegere, la același preț. Pe MDF alb, suprafața este albă, cu gravură și margine în nuanțe de maro.",
     "images": [
-      "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-fina-cartonas-primavara.webp"
+      "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-fina-cartonas-primavara.webp",
+      "/images/martisoare-inimi-albe/martisor-brosa-lemn-inima-de-fina-mdf-alb.webp"
     ],
     "tags": [
       "martisor",
@@ -163,7 +176,8 @@
     ],
     "slug": "martisor-brosa-lemn-inima-de-fina",
     "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
-    "material": "",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
     "min_quantity": 1,
     "mpn": ""
   },
@@ -173,9 +187,10 @@
     "price": 9.9,
     "category": "martisor",
     "product_type": "inimi cu poveste",
-    "desc": "Un mesaj dedicat bucuriei și legăturii dintre o mamă și fiica ei. Face parte din colecția „Inimi cu poveste”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Mamă de fată | Colecție: Inimi cu poveste | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta.",
+    "desc": "Un mesaj dedicat bucuriei și legăturii dintre o mamă și fiica ei. Face parte din colecția „Inimi cu poveste”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Mamă de fată | Colecție: Inimi cu poveste | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta. Disponibilă în două variante de material: lemn natur sau MDF alb, la alegere, la același preț. Pe MDF alb, suprafața este albă, cu gravură și margine în nuanțe de maro.",
     "images": [
-      "/images/martisoare-inimi/martisor-brosa-lemn-mama-de-fata-cartonas-primavara.webp"
+      "/images/martisoare-inimi/martisor-brosa-lemn-mama-de-fata-cartonas-primavara.webp",
+      "/images/martisoare-inimi-albe/martisor-brosa-lemn-mama-de-fata-mdf-alb.webp"
     ],
     "tags": [
       "martisor",
@@ -187,7 +202,8 @@
     ],
     "slug": "martisor-brosa-lemn-mama-de-fata",
     "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
-    "material": "",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
     "min_quantity": 1,
     "mpn": ""
   },
@@ -197,9 +213,10 @@
     "price": 9.9,
     "category": "martisor",
     "product_type": "inimi cu poveste",
-    "desc": "Un dar simbolic pentru mama de băiat și povestea ei de familie. Face parte din colecția „Inimi cu poveste”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Mamă de băiat | Colecție: Inimi cu poveste | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta.",
+    "desc": "Un dar simbolic pentru mama de băiat și povestea ei de familie. Face parte din colecția „Inimi cu poveste”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Mamă de băiat | Colecție: Inimi cu poveste | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta. Disponibilă în două variante de material: lemn natur sau MDF alb, la alegere, la același preț. Pe MDF alb, suprafața este albă, cu gravură și margine în nuanțe de maro.",
     "images": [
-      "/images/martisoare-inimi/martisor-brosa-lemn-mama-de-baiat-cartonas-primavara.webp"
+      "/images/martisoare-inimi/martisor-brosa-lemn-mama-de-baiat-cartonas-primavara.webp",
+      "/images/martisoare-inimi-albe/martisor-brosa-lemn-mama-de-baiat-mdf-alb.webp"
     ],
     "tags": [
       "martisor",
@@ -211,7 +228,8 @@
     ],
     "slug": "martisor-brosa-lemn-mama-de-baiat",
     "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
-    "material": "",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
     "min_quantity": 1,
     "mpn": ""
   },
@@ -221,9 +239,10 @@
     "price": 9.9,
     "category": "martisor",
     "product_type": "inimi cu poveste",
-    "desc": "Un semn de mulțumire pentru educatoarea care îi însoțește pe cei mici în primii pași. Face parte din colecția „Inimi cu poveste”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Inimă de educatoare | Colecție: Inimi cu poveste | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta. Varianta standard are cartonaș fără nume sau semnătură. Exclusiv pe site, personalizarea cartonașului cu numele copilului sau clasa este opțională, +2 lei/bucată (11,90 lei cu personalizare).",
+    "desc": "Un semn de mulțumire pentru educatoarea care îi însoțește pe cei mici în primii pași. Face parte din colecția „Inimi cu poveste”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Inimă de educatoare | Colecție: Inimi cu poveste | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta. Varianta standard are cartonaș fără nume sau semnătură. Exclusiv pe site, personalizarea cartonașului cu numele copilului sau clasa este opțională, +2 lei/bucată (11,90 lei cu personalizare). Disponibilă în două variante de material: lemn natur sau MDF alb, la alegere, la același preț. Pe MDF alb, suprafața este albă, cu gravură și margine în nuanțe de maro.",
     "images": [
-      "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-educatoare-cartonas-primavara.webp"
+      "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-educatoare-cartonas-primavara.webp",
+      "/images/martisoare-inimi-albe/martisor-brosa-lemn-inima-de-educatoare-mdf-alb.webp"
     ],
     "tags": [
       "martisor",
@@ -235,7 +254,8 @@
     ],
     "slug": "martisor-brosa-lemn-inima-de-educatoare",
     "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
-    "material": "",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
     "min_quantity": 1,
     "mpn": ""
   },
@@ -245,9 +265,10 @@
     "price": 9.9,
     "category": "martisor",
     "product_type": "inimi cu poveste",
-    "desc": "O atenție de primăvară pentru învățătoare, ca mulțumire pentru răbdare și îndrumare. Face parte din colecția „Inimi cu poveste”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Inimă de învățătoare | Colecție: Inimi cu poveste | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta. Varianta standard are cartonaș fără nume sau semnătură. Exclusiv pe site, personalizarea cartonașului cu numele copilului sau clasa este opțională, +2 lei/bucată (11,90 lei cu personalizare).",
+    "desc": "O atenție de primăvară pentru învățătoare, ca mulțumire pentru răbdare și îndrumare. Face parte din colecția „Inimi cu poveste”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Inimă de învățătoare | Colecție: Inimi cu poveste | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta. Varianta standard are cartonaș fără nume sau semnătură. Exclusiv pe site, personalizarea cartonașului cu numele copilului sau clasa este opțională, +2 lei/bucată (11,90 lei cu personalizare). Disponibilă în două variante de material: lemn natur sau MDF alb, la alegere, la același preț. Pe MDF alb, suprafața este albă, cu gravură și margine în nuanțe de maro.",
     "images": [
-      "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-invatatoare-cartonas-primavara.webp"
+      "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-invatatoare-cartonas-primavara.webp",
+      "/images/martisoare-inimi-albe/martisor-brosa-lemn-inima-de-invatatoare-mdf-alb.webp"
     ],
     "tags": [
       "martisor",
@@ -259,7 +280,8 @@
     ],
     "slug": "martisor-brosa-lemn-inima-de-invatatoare",
     "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
-    "material": "",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
     "min_quantity": 1,
     "mpn": ""
   },
@@ -269,9 +291,10 @@
     "price": 9.9,
     "category": "martisor",
     "product_type": "inimi cu poveste",
-    "desc": "Un mesaj de apreciere pentru profesoara care inspiră și transmite cunoaștere. Face parte din colecția „Inimi cu poveste”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Inimă de profesoară | Colecție: Inimi cu poveste | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta. Varianta standard are cartonaș fără nume sau semnătură. Exclusiv pe site, personalizarea cartonașului cu numele copilului sau clasa este opțională, +2 lei/bucată (11,90 lei cu personalizare).",
+    "desc": "Un mesaj de apreciere pentru profesoara care inspiră și transmite cunoaștere. Face parte din colecția „Inimi cu poveste”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Inimă de profesoară | Colecție: Inimi cu poveste | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta. Varianta standard are cartonaș fără nume sau semnătură. Exclusiv pe site, personalizarea cartonașului cu numele copilului sau clasa este opțională, +2 lei/bucată (11,90 lei cu personalizare). Disponibilă în două variante de material: lemn natur sau MDF alb, la alegere, la același preț. Pe MDF alb, suprafața este albă, cu gravură și margine în nuanțe de maro.",
     "images": [
-      "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-profesoara-cartonas-primavara.webp"
+      "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-profesoara-cartonas-primavara.webp",
+      "/images/martisoare-inimi-albe/martisor-brosa-lemn-inima-de-profesoara-mdf-alb.webp"
     ],
     "tags": [
       "martisor",
@@ -283,7 +306,8 @@
     ],
     "slug": "martisor-brosa-lemn-inima-de-profesoara",
     "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
-    "material": "",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
     "min_quantity": 1,
     "mpn": ""
   },
@@ -293,9 +317,10 @@
     "price": 9.9,
     "category": "martisor",
     "product_type": "inimi cu poveste",
-    "desc": "Un gând de mulțumire pentru diriginta care este alături de clasa ei. Face parte din colecția „Inimi cu poveste”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Inimă de dirigintă | Colecție: Inimi cu poveste | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta. Varianta standard are cartonaș fără nume sau semnătură. Exclusiv pe site, personalizarea cartonașului cu numele copilului sau clasa este opțională, +2 lei/bucată (11,90 lei cu personalizare).",
+    "desc": "Un gând de mulțumire pentru diriginta care este alături de clasa ei. Face parte din colecția „Inimi cu poveste”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Inimă de dirigintă | Colecție: Inimi cu poveste | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta. Varianta standard are cartonaș fără nume sau semnătură. Exclusiv pe site, personalizarea cartonașului cu numele copilului sau clasa este opțională, +2 lei/bucată (11,90 lei cu personalizare). Disponibilă în două variante de material: lemn natur sau MDF alb, la alegere, la același preț. Pe MDF alb, suprafața este albă, cu gravură și margine în nuanțe de maro.",
     "images": [
-      "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-diriginta-cartonas-primavara.webp"
+      "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-diriginta-cartonas-primavara.webp",
+      "/images/martisoare-inimi-albe/martisor-brosa-lemn-inima-de-diriginta-mdf-alb.webp"
     ],
     "tags": [
       "martisor",
@@ -307,7 +332,8 @@
     ],
     "slug": "martisor-brosa-lemn-inima-de-diriginta",
     "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
-    "material": "",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
     "min_quantity": 1,
     "mpn": ""
   },
@@ -317,9 +343,10 @@
     "price": 9.9,
     "category": "martisor",
     "product_type": "inimi cu poveste",
-    "desc": "O atenție simbolică pentru doctoriță, cu apreciere pentru grija oferită. Face parte din colecția „Inimi cu poveste”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Inimă de doctoriță | Colecție: Inimi cu poveste | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta.",
+    "desc": "O atenție simbolică pentru doctoriță, cu apreciere pentru grija oferită. Face parte din colecția „Inimi cu poveste”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Inimă de doctoriță | Colecție: Inimi cu poveste | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta. Disponibilă în două variante de material: lemn natur sau MDF alb, la alegere, la același preț. Pe MDF alb, suprafața este albă, cu gravură și margine în nuanțe de maro.",
     "images": [
-      "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-doctorita-cartonas-primavara.webp"
+      "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-doctorita-cartonas-primavara.webp",
+      "/images/martisoare-inimi-albe/martisor-brosa-lemn-inima-de-doctorita-mdf-alb.webp"
     ],
     "tags": [
       "martisor",
@@ -331,7 +358,8 @@
     ],
     "slug": "martisor-brosa-lemn-inima-de-doctorita",
     "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
-    "material": "",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
     "min_quantity": 1,
     "mpn": ""
   },
@@ -341,9 +369,10 @@
     "price": 9.9,
     "category": "martisor",
     "product_type": "inimi cu poveste",
-    "desc": "Un mesaj de recunoștință pentru asistenta medicală și atenția acordată oamenilor. Face parte din colecția „Inimi cu poveste”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Inimă de asistentă | Colecție: Inimi cu poveste | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta.",
+    "desc": "Un mesaj de recunoștință pentru asistenta medicală și atenția acordată oamenilor. Face parte din colecția „Inimi cu poveste”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Inimă de asistentă | Colecție: Inimi cu poveste | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta. Disponibilă în două variante de material: lemn natur sau MDF alb, la alegere, la același preț. Pe MDF alb, suprafața este albă, cu gravură și margine în nuanțe de maro.",
     "images": [
-      "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-asistenta-cartonas-primavara.webp"
+      "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-asistenta-cartonas-primavara.webp",
+      "/images/martisoare-inimi-albe/martisor-brosa-lemn-inima-de-asistenta-mdf-alb.webp"
     ],
     "tags": [
       "martisor",
@@ -355,7 +384,8 @@
     ],
     "slug": "martisor-brosa-lemn-inima-de-asistenta",
     "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
-    "material": "",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
     "min_quantity": 1,
     "mpn": ""
   },
@@ -365,9 +395,10 @@
     "price": 9.9,
     "category": "martisor",
     "product_type": "inimi cu poveste",
-    "desc": "Un mic dar de 1 Martie pentru farmacista pe care dorești să o apreciezi. Face parte din colecția „Inimi cu poveste”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Inimă de farmacistă | Colecție: Inimi cu poveste | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta.",
+    "desc": "Un mic dar de 1 Martie pentru farmacista pe care dorești să o apreciezi. Face parte din colecția „Inimi cu poveste”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Inimă de farmacistă | Colecție: Inimi cu poveste | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta. Disponibilă în două variante de material: lemn natur sau MDF alb, la alegere, la același preț. Pe MDF alb, suprafața este albă, cu gravură și margine în nuanțe de maro.",
     "images": [
-      "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-farmacista-cartonas-primavara.webp"
+      "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-farmacista-cartonas-primavara.webp",
+      "/images/martisoare-inimi-albe/martisor-brosa-lemn-inima-de-farmacista-mdf-alb.webp"
     ],
     "tags": [
       "martisor",
@@ -379,7 +410,8 @@
     ],
     "slug": "martisor-brosa-lemn-inima-de-farmacista",
     "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
-    "material": "",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
     "min_quantity": 1,
     "mpn": ""
   },
@@ -389,9 +421,10 @@
     "price": 9.9,
     "category": "martisor",
     "product_type": "inimi cu poveste",
-    "desc": "O inimioară pentru persoana care surprinde și păstrează amintiri prin fotografii. Face parte din colecția „Inimi cu poveste”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Inimă de fotograf | Colecție: Inimi cu poveste | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta.",
+    "desc": "O inimioară pentru persoana care surprinde și păstrează amintiri prin fotografii. Face parte din colecția „Inimi cu poveste”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Inimă de fotograf | Colecție: Inimi cu poveste | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta. Disponibilă în două variante de material: lemn natur sau MDF alb, la alegere, la același preț. Pe MDF alb, suprafața este albă, cu gravură și margine în nuanțe de maro.",
     "images": [
-      "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-fotograf-cartonas-primavara.webp"
+      "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-fotograf-cartonas-primavara.webp",
+      "/images/martisoare-inimi-albe/martisor-brosa-lemn-inima-de-fotograf-mdf-alb.webp"
     ],
     "tags": [
       "martisor",
@@ -403,7 +436,8 @@
     ],
     "slug": "martisor-brosa-lemn-inima-de-fotograf",
     "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
-    "material": "",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
     "min_quantity": 1,
     "mpn": ""
   },
@@ -413,9 +447,10 @@
     "price": 9.9,
     "category": "martisor",
     "product_type": "inimi cu poveste",
-    "desc": "Un dar pentru prietena cu care împarți povești, râsete și momente importante. Face parte din colecția „Inimi cu poveste”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Inimă de prietenă | Colecție: Inimi cu poveste | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta.",
+    "desc": "Un dar pentru prietena cu care împarți povești, râsete și momente importante. Face parte din colecția „Inimi cu poveste”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Inimă de prietenă | Colecție: Inimi cu poveste | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta. Disponibilă în două variante de material: lemn natur sau MDF alb, la alegere, la același preț. Pe MDF alb, suprafața este albă, cu gravură și margine în nuanțe de maro.",
     "images": [
-      "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-prietena-cartonas-primavara.webp"
+      "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-prietena-cartonas-primavara.webp",
+      "/images/martisoare-inimi-albe/martisor-brosa-lemn-inima-de-prietena-mdf-alb.webp"
     ],
     "tags": [
       "martisor",
@@ -427,7 +462,8 @@
     ],
     "slug": "martisor-brosa-lemn-inima-de-prietena",
     "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
-    "material": "",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
     "min_quantity": 1,
     "mpn": ""
   },
@@ -437,9 +473,10 @@
     "price": 9.9,
     "category": "martisor",
     "product_type": "inimi cu poveste",
-    "desc": "Un mesaj care celebrează curajul, perseverența și puterea de a merge înainte. Face parte din colecția „Inimi cu poveste”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Inimă de învingătoare | Colecție: Inimi cu poveste | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta.",
+    "desc": "Un mesaj care celebrează curajul, perseverența și puterea de a merge înainte. Face parte din colecția „Inimi cu poveste”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Inimă de învingătoare | Colecție: Inimi cu poveste | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta. Disponibilă în două variante de material: lemn natur sau MDF alb, la alegere, la același preț. Pe MDF alb, suprafața este albă, cu gravură și margine în nuanțe de maro.",
     "images": [
-      "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-invingatoare-cartonas-primavara.webp"
+      "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-invingatoare-cartonas-primavara.webp",
+      "/images/martisoare-inimi-albe/martisor-brosa-lemn-inima-de-invingatoare-mdf-alb.webp"
     ],
     "tags": [
       "martisor",
@@ -451,7 +488,8 @@
     ],
     "slug": "martisor-brosa-lemn-inima-de-invingatoare",
     "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
-    "material": "",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
     "min_quantity": 1,
     "mpn": ""
   },
@@ -461,9 +499,10 @@
     "price": 9.9,
     "category": "martisor",
     "product_type": "inimi cu poveste",
-    "desc": "Un gând de primăvară dedicat unei femei pe care o apreciezi. Face parte din colecția „Inimi cu poveste”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Inimă de femeie | Colecție: Inimi cu poveste | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta.",
+    "desc": "Un gând de primăvară dedicat unei femei pe care o apreciezi. Face parte din colecția „Inimi cu poveste”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Inimă de femeie | Colecție: Inimi cu poveste | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta. Disponibilă în două variante de material: lemn natur sau MDF alb, la alegere, la același preț. Pe MDF alb, suprafața este albă, cu gravură și margine în nuanțe de maro.",
     "images": [
-      "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-femeie-cartonas-primavara.webp"
+      "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-femeie-cartonas-primavara.webp",
+      "/images/martisoare-inimi-albe/martisor-brosa-lemn-inima-de-femeie-mdf-alb.webp"
     ],
     "tags": [
       "martisor",
@@ -475,7 +514,8 @@
     ],
     "slug": "martisor-brosa-lemn-inima-de-femeie",
     "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
-    "material": "",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
     "min_quantity": 1,
     "mpn": ""
   },
@@ -485,9 +525,10 @@
     "price": 9.9,
     "category": "martisor",
     "product_type": "inimi cu poveste",
-    "desc": "O inimioară pentru cineva care aduce bunătate și lumină în jur. Face parte din colecția „Inimi cu poveste”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Inimă de înger | Colecție: Inimi cu poveste | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta.",
+    "desc": "O inimioară pentru cineva care aduce bunătate și lumină în jur. Face parte din colecția „Inimi cu poveste”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Inimă de înger | Colecție: Inimi cu poveste | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta. Disponibilă în două variante de material: lemn natur sau MDF alb, la alegere, la același preț. Pe MDF alb, suprafața este albă, cu gravură și margine în nuanțe de maro.",
     "images": [
-      "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-inger-cartonas-primavara.webp"
+      "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-inger-cartonas-primavara.webp",
+      "/images/martisoare-inimi-albe/martisor-brosa-lemn-inima-de-inger-mdf-alb.webp"
     ],
     "tags": [
       "martisor",
@@ -499,7 +540,8 @@
     ],
     "slug": "martisor-brosa-lemn-inima-de-inger",
     "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
-    "material": "",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
     "min_quantity": 1,
     "mpn": ""
   },
@@ -509,9 +551,10 @@
     "price": 9.9,
     "category": "martisor",
     "product_type": "inimi cu poveste",
-    "desc": "Un mesaj pentru persoana cu inimă bună care dăruiește din suflet. Face parte din colecția „Inimi cu poveste”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Inimă de aur | Colecție: Inimi cu poveste | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta.",
+    "desc": "Un mesaj pentru persoana cu inimă bună care dăruiește din suflet. Face parte din colecția „Inimi cu poveste”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Inimă de aur | Colecție: Inimi cu poveste | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta. Disponibilă în două variante de material: lemn natur sau MDF alb, la alegere, la același preț. Pe MDF alb, suprafața este albă, cu gravură și margine în nuanțe de maro.",
     "images": [
-      "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-aur-cartonas-primavara.webp"
+      "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-aur-cartonas-primavara.webp",
+      "/images/martisoare-inimi-albe/martisor-brosa-lemn-inima-de-aur-mdf-alb.webp"
     ],
     "tags": [
       "martisor",
@@ -523,7 +566,8 @@
     ],
     "slug": "martisor-brosa-lemn-inima-de-aur",
     "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
-    "material": "",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
     "min_quantity": 1,
     "mpn": ""
   },
@@ -533,9 +577,10 @@
     "price": 9.9,
     "category": "martisor",
     "product_type": "inimi cu poveste",
-    "desc": "Un mic dar pentru un suflet creativ, care privește lumea prin artă. Face parte din colecția „Inimi cu poveste”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Inimă de artist | Colecție: Inimi cu poveste | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta.",
+    "desc": "Un mic dar pentru un suflet creativ, care privește lumea prin artă. Face parte din colecția „Inimi cu poveste”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Inimă de artist | Colecție: Inimi cu poveste | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta. Disponibilă în două variante de material: lemn natur sau MDF alb, la alegere, la același preț. Pe MDF alb, suprafața este albă, cu gravură și margine în nuanțe de maro.",
     "images": [
-      "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-artist-cartonas-primavara.webp"
+      "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-artist-cartonas-primavara.webp",
+      "/images/martisoare-inimi-albe/martisor-brosa-lemn-inima-de-artist-mdf-alb.webp"
     ],
     "tags": [
       "martisor",
@@ -547,7 +592,8 @@
     ],
     "slug": "martisor-brosa-lemn-inima-de-artist",
     "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
-    "material": "",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
     "min_quantity": 1,
     "mpn": ""
   },
@@ -557,9 +603,10 @@
     "price": 9.9,
     "category": "martisor",
     "product_type": "inimi de primavara",
-    "desc": "Un mesaj simplu și cald pentru mama iubită. Face parte din colecția „Inimi de primăvară”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Mamă iubită | Colecție: Inimi de primăvară | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta.",
+    "desc": "Un mesaj simplu și cald pentru mama iubită. Face parte din colecția „Inimi de primăvară”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Mamă iubită | Colecție: Inimi de primăvară | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta. Disponibilă în două variante de material: lemn natur sau MDF alb, la alegere, la același preț. Pe MDF alb, suprafața este albă, cu gravură și margine în nuanțe de maro.",
     "images": [
-      "/images/martisoare-inimi/martisor-brosa-lemn-mama-iubita-cartonas-primavara.webp"
+      "/images/martisoare-inimi/martisor-brosa-lemn-mama-iubita-cartonas-primavara.webp",
+      "/images/martisoare-inimi-albe/martisor-brosa-lemn-mama-iubita-mdf-alb.webp"
     ],
     "tags": [
       "martisor",
@@ -571,7 +618,8 @@
     ],
     "slug": "martisor-brosa-lemn-mama-iubita",
     "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
-    "material": "",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
     "min_quantity": 1,
     "mpn": ""
   },
@@ -581,9 +629,10 @@
     "price": 9.9,
     "category": "martisor",
     "product_type": "inimi de primavara",
-    "desc": "O inimioară pentru bunica ta și locul ei special în familie. Face parte din colecția „Inimi de primăvară”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Bunica mea | Colecție: Inimi de primăvară | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta.",
+    "desc": "O inimioară pentru bunica ta și locul ei special în familie. Face parte din colecția „Inimi de primăvară”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Bunica mea | Colecție: Inimi de primăvară | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta. Disponibilă în două variante de material: lemn natur sau MDF alb, la alegere, la același preț. Pe MDF alb, suprafața este albă, cu gravură și margine în nuanțe de maro.",
     "images": [
-      "/images/martisoare-inimi/martisor-brosa-lemn-bunica-mea-cartonas-primavara.webp"
+      "/images/martisoare-inimi/martisor-brosa-lemn-bunica-mea-cartonas-primavara.webp",
+      "/images/martisoare-inimi-albe/martisor-brosa-lemn-bunica-mea-mdf-alb.webp"
     ],
     "tags": [
       "martisor",
@@ -595,7 +644,8 @@
     ],
     "slug": "martisor-brosa-lemn-bunica-mea",
     "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
-    "material": "",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
     "min_quantity": 1,
     "mpn": ""
   },
@@ -605,9 +655,10 @@
     "price": 9.9,
     "category": "martisor",
     "product_type": "inimi de primavara",
-    "desc": "Un gând de primăvară pentru sora care îți este aproape. Face parte din colecția „Inimi de primăvară”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Sora mea | Colecție: Inimi de primăvară | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta.",
+    "desc": "Un gând de primăvară pentru sora care îți este aproape. Face parte din colecția „Inimi de primăvară”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Sora mea | Colecție: Inimi de primăvară | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta. Disponibilă în două variante de material: lemn natur sau MDF alb, la alegere, la același preț. Pe MDF alb, suprafața este albă, cu gravură și margine în nuanțe de maro.",
     "images": [
-      "/images/martisoare-inimi/martisor-brosa-lemn-sora-mea-cartonas-primavara.webp"
+      "/images/martisoare-inimi/martisor-brosa-lemn-sora-mea-cartonas-primavara.webp",
+      "/images/martisoare-inimi-albe/martisor-brosa-lemn-sora-mea-mdf-alb.webp"
     ],
     "tags": [
       "martisor",
@@ -619,7 +670,8 @@
     ],
     "slug": "martisor-brosa-lemn-sora-mea",
     "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
-    "material": "",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
     "min_quantity": 1,
     "mpn": ""
   },
@@ -629,9 +681,10 @@
     "price": 9.9,
     "category": "martisor",
     "product_type": "inimi de primavara",
-    "desc": "Un mesaj pentru un suflet frumos care îți face zilele mai luminoase. Face parte din colecția „Inimi de primăvară”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Suflet frumos | Colecție: Inimi de primăvară | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta.",
+    "desc": "Un mesaj pentru un suflet frumos care îți face zilele mai luminoase. Face parte din colecția „Inimi de primăvară”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Suflet frumos | Colecție: Inimi de primăvară | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta. Disponibilă în două variante de material: lemn natur sau MDF alb, la alegere, la același preț. Pe MDF alb, suprafața este albă, cu gravură și margine în nuanțe de maro.",
     "images": [
-      "/images/martisoare-inimi/martisor-brosa-lemn-suflet-frumos-cartonas-primavara.webp"
+      "/images/martisoare-inimi/martisor-brosa-lemn-suflet-frumos-cartonas-primavara.webp",
+      "/images/martisoare-inimi-albe/martisor-brosa-lemn-suflet-frumos-mdf-alb.webp"
     ],
     "tags": [
       "martisor",
@@ -643,7 +696,8 @@
     ],
     "slug": "martisor-brosa-lemn-suflet-frumos",
     "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
-    "material": "",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
     "min_quantity": 1,
     "mpn": ""
   },
@@ -653,9 +707,10 @@
     "price": 9.9,
     "category": "martisor",
     "product_type": "inimi de primavara",
-    "desc": "O declarație de dragoste într-un dar mic, de purtat aproape. Face parte din colecția „Inimi de primăvară”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Te iubesc | Colecție: Inimi de primăvară | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta.",
+    "desc": "O declarație de dragoste într-un dar mic, de purtat aproape. Face parte din colecția „Inimi de primăvară”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Te iubesc | Colecție: Inimi de primăvară | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta. Disponibilă în două variante de material: lemn natur sau MDF alb, la alegere, la același preț. Pe MDF alb, suprafața este albă, cu gravură și margine în nuanțe de maro.",
     "images": [
-      "/images/martisoare-inimi/martisor-brosa-lemn-te-iubesc-cartonas-primavara.webp"
+      "/images/martisoare-inimi/martisor-brosa-lemn-te-iubesc-cartonas-primavara.webp",
+      "/images/martisoare-inimi-albe/martisor-brosa-lemn-te-iubesc-mdf-alb.webp"
     ],
     "tags": [
       "martisor",
@@ -667,7 +722,8 @@
     ],
     "slug": "martisor-brosa-lemn-te-iubesc",
     "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
-    "material": "",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
     "min_quantity": 1,
     "mpn": ""
   },
@@ -677,9 +733,10 @@
     "price": 9.9,
     "category": "martisor",
     "product_type": "inimi de primavara",
-    "desc": "Un dar de 1 Martie care transmite un gând bun fără alte cuvinte. Face parte din colecția „Inimi de primăvară”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Cu drag! | Colecție: Inimi de primăvară | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta.",
+    "desc": "Un dar de 1 Martie care transmite un gând bun fără alte cuvinte. Face parte din colecția „Inimi de primăvară”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Cu drag! | Colecție: Inimi de primăvară | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta. Disponibilă în două variante de material: lemn natur sau MDF alb, la alegere, la același preț. Pe MDF alb, suprafața este albă, cu gravură și margine în nuanțe de maro.",
     "images": [
-      "/images/martisoare-inimi/martisor-brosa-lemn-cu-drag-cartonas-primavara.webp"
+      "/images/martisoare-inimi/martisor-brosa-lemn-cu-drag-cartonas-primavara.webp",
+      "/images/martisoare-inimi-albe/martisor-brosa-lemn-cu-drag-mdf-alb.webp"
     ],
     "tags": [
       "martisor",
@@ -691,7 +748,8 @@
     ],
     "slug": "martisor-brosa-lemn-cu-drag",
     "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
-    "material": "",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
     "min_quantity": 1,
     "mpn": ""
   },
@@ -701,9 +759,10 @@
     "price": 9.9,
     "category": "martisor",
     "product_type": "inimi de primavara",
-    "desc": "O atenție pentru femeia minunată pe care dorești să o sărbătorești. Face parte din colecția „Inimi de primăvară”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Femeie minunată | Colecție: Inimi de primăvară | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta.",
+    "desc": "O atenție pentru femeia minunată pe care dorești să o sărbătorești. Face parte din colecția „Inimi de primăvară”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Femeie minunată | Colecție: Inimi de primăvară | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta. Disponibilă în două variante de material: lemn natur sau MDF alb, la alegere, la același preț. Pe MDF alb, suprafața este albă, cu gravură și margine în nuanțe de maro.",
     "images": [
-      "/images/martisoare-inimi/martisor-brosa-lemn-femeie-minunata-cartonas-primavara.webp"
+      "/images/martisoare-inimi/martisor-brosa-lemn-femeie-minunata-cartonas-primavara.webp",
+      "/images/martisoare-inimi-albe/martisor-brosa-lemn-femeie-minunata-mdf-alb.webp"
     ],
     "tags": [
       "martisor",
@@ -715,7 +774,8 @@
     ],
     "slug": "martisor-brosa-lemn-femeie-minunata",
     "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
-    "material": "",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
     "min_quantity": 1,
     "mpn": ""
   },
@@ -725,9 +785,10 @@
     "price": 9.9,
     "category": "martisor",
     "product_type": "inimi de primavara",
-    "desc": "O urare de primăvară, cu seninătate și bucurie. Face parte din colecția „Inimi de primăvară”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Primăvară în suflet | Colecție: Inimi de primăvară | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta.",
+    "desc": "O urare de primăvară, cu seninătate și bucurie. Face parte din colecția „Inimi de primăvară”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Primăvară în suflet | Colecție: Inimi de primăvară | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta. Disponibilă în două variante de material: lemn natur sau MDF alb, la alegere, la același preț. Pe MDF alb, suprafața este albă, cu gravură și margine în nuanțe de maro.",
     "images": [
-      "/images/martisoare-inimi/martisor-brosa-lemn-primavara-in-suflet-cartonas-primavara.webp"
+      "/images/martisoare-inimi/martisor-brosa-lemn-primavara-in-suflet-cartonas-primavara.webp",
+      "/images/martisoare-inimi-albe/martisor-brosa-lemn-primavara-in-suflet-mdf-alb.webp"
     ],
     "tags": [
       "martisor",
@@ -739,7 +800,8 @@
     ],
     "slug": "martisor-brosa-lemn-primavara-in-suflet",
     "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
-    "material": "",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
     "min_quantity": 1,
     "mpn": ""
   },
@@ -749,9 +811,10 @@
     "price": 9.9,
     "category": "martisor",
     "product_type": "inimi de primavara",
-    "desc": "O inimioară cu urări de noroc și bucurie pentru noul anotimp. Face parte din colecția „Inimi de primăvară”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Noroc și bucurie | Colecție: Inimi de primăvară | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta.",
+    "desc": "O inimioară cu urări de noroc și bucurie pentru noul anotimp. Face parte din colecția „Inimi de primăvară”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Noroc și bucurie | Colecție: Inimi de primăvară | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta. Disponibilă în două variante de material: lemn natur sau MDF alb, la alegere, la același preț. Pe MDF alb, suprafața este albă, cu gravură și margine în nuanțe de maro.",
     "images": [
-      "/images/martisoare-inimi/martisor-brosa-lemn-noroc-si-bucurie-cartonas-primavara.webp"
+      "/images/martisoare-inimi/martisor-brosa-lemn-noroc-si-bucurie-cartonas-primavara.webp",
+      "/images/martisoare-inimi-albe/martisor-brosa-lemn-noroc-si-bucurie-mdf-alb.webp"
     ],
     "tags": [
       "martisor",
@@ -763,7 +826,8 @@
     ],
     "slug": "martisor-brosa-lemn-noroc-si-bucurie",
     "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
-    "material": "",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
     "min_quantity": 1,
     "mpn": ""
   },
@@ -773,9 +837,10 @@
     "price": 9.9,
     "category": "martisor",
     "product_type": "inimi de primavara",
-    "desc": "Un gest de apreciere pentru o doamnă care merită un gând frumos. Face parte din colecția „Inimi de primăvară”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Doamnă dragă | Colecție: Inimi de primăvară | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta.",
+    "desc": "Un gest de apreciere pentru o doamnă care merită un gând frumos. Face parte din colecția „Inimi de primăvară”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Doamnă dragă | Colecție: Inimi de primăvară | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta. Disponibilă în două variante de material: lemn natur sau MDF alb, la alegere, la același preț. Pe MDF alb, suprafața este albă, cu gravură și margine în nuanțe de maro.",
     "images": [
-      "/images/martisoare-inimi/martisor-brosa-lemn-doamna-draga-cartonas-primavara.webp"
+      "/images/martisoare-inimi/martisor-brosa-lemn-doamna-draga-cartonas-primavara.webp",
+      "/images/martisoare-inimi-albe/martisor-brosa-lemn-doamna-draga-mdf-alb.webp"
     ],
     "tags": [
       "martisor",
@@ -787,7 +852,8 @@
     ],
     "slug": "martisor-brosa-lemn-doamna-draga",
     "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
-    "material": "",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
     "min_quantity": 1,
     "mpn": ""
   },
@@ -797,9 +863,10 @@
     "price": 9.9,
     "category": "martisor",
     "product_type": "inimi de primavara",
-    "desc": "O inimioară din lemn gravată cu numele ales de tine, pentru un mărțișor personal. Face parte din colecția „Inimi de primăvară”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Personalizare: numele dorit, inclusă în preț | Colecție: Inimi de primăvară | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Completează numele în câmpul de pe pagină înainte de adăugarea în coș. „Maria” din fotografie este doar un exemplu; se gravează numele introdus de tine. Pentru nume diferite, adaugă fiecare personalizare separat în coș. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta.",
+    "desc": "O inimioară din lemn gravată cu numele ales de tine, pentru un mărțișor personal. Face parte din colecția „Inimi de primăvară”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Personalizare: numele dorit, inclusă în preț | Colecție: Inimi de primăvară | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Completează numele în câmpul de pe pagină înainte de adăugarea în coș. „Maria” din fotografie este doar un exemplu; se gravează numele introdus de tine. Pentru nume diferite, adaugă fiecare personalizare separat în coș. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta. Disponibilă în două variante de material: lemn natur sau MDF alb, la alegere, la același preț. Pe MDF alb, suprafața este albă, cu gravură și margine în nuanțe de maro.",
     "images": [
-      "/images/martisoare-inimi/martisor-brosa-inima-lemn-nume-personalizat-cartonas-primavara.webp"
+      "/images/martisoare-inimi/martisor-brosa-inima-lemn-nume-personalizat-cartonas-primavara.webp",
+      "/images/martisoare-inimi-albe/martisor-brosa-inima-lemn-nume-personalizat-mdf-alb.webp"
     ],
     "tags": [
       "martisor",
@@ -811,7 +878,8 @@
     ],
     "slug": "martisor-brosa-inima-lemn-nume-personalizat",
     "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
-    "material": "",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
     "min_quantity": 1,
     "personalization_required": true,
     "personalization_label": "Nume",
@@ -824,9 +892,10 @@
     "price": 9.9,
     "category": "martisor",
     "product_type": "inimi de primavara",
-    "desc": "O broșă inimă din lemn natur, fără mesaj gravat, pentru un dar de primăvară discret. Disponibilă în colecțiile „Inimi de primăvară” și „Inimi cu poveste”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Fără mesaj gravat | Colecții: Inimi de primăvară și Inimi cu poveste | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta.",
+    "desc": "O broșă inimă din lemn natur, fără mesaj gravat, pentru un dar de primăvară discret. Disponibilă în colecțiile „Inimi de primăvară” și „Inimi cu poveste”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Fără mesaj gravat | Colecții: Inimi de primăvară și Inimi cu poveste | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta. Disponibilă în două variante de material: lemn natur sau MDF alb, la alegere, la același preț. Pe MDF alb, suprafața este albă, cu gravură și margine în nuanțe de maro.",
     "images": [
-      "/images/martisoare-inimi/martisor-brosa-inima-simpla-lemn-cartonas-primavara.webp"
+      "/images/martisoare-inimi/martisor-brosa-inima-simpla-lemn-cartonas-primavara.webp",
+      "/images/martisoare-inimi-albe/martisor-brosa-inima-simpla-lemn-mdf-alb.webp"
     ],
     "tags": [
       "martisor",
@@ -839,7 +908,8 @@
     ],
     "slug": "martisor-brosa-inima-simpla-lemn",
     "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
-    "material": "",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
     "min_quantity": 1,
     "mpn": ""
   },
@@ -22264,9 +22334,10 @@
     "price": 9.9,
     "category": "martisor",
     "product_type": "inimi de primavara",
-    "desc": "O inimioară din lemn cu mesajul „O primăvară fericită!”, un dar pentru 1 Martie sau 8 Martie. Face parte din colecția „Inimi de primăvară”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: O primăvară fericită! | Colecție: Inimi de primăvară | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta.",
+    "desc": "O inimioară din lemn cu mesajul „O primăvară fericită!”, un dar pentru 1 Martie sau 8 Martie. Face parte din colecția „Inimi de primăvară”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: O primăvară fericită! | Colecție: Inimi de primăvară | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta. Disponibilă în două variante de material: lemn natur sau MDF alb, la alegere, la același preț. Pe MDF alb, suprafața este albă, cu gravură și margine în nuanțe de maro.",
     "images": [
-      "/images/martisoare-inimi/martisor-brosa-lemn-o-primavara-fericita-cartonas-primavara.webp"
+      "/images/martisoare-inimi/martisor-brosa-lemn-o-primavara-fericita-cartonas-primavara.webp",
+      "/images/martisoare-inimi-albe/martisor-brosa-lemn-o-primavara-fericita-mdf-alb.webp"
     ],
     "tags": [
       "martisor",
@@ -22278,7 +22349,8 @@
     ],
     "slug": "martisor-brosa-lemn-o-primavara-fericita",
     "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
-    "material": "",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
     "min_quantity": 1,
     "mpn": ""
   },
@@ -22288,9 +22360,10 @@
     "price": 9.9,
     "category": "martisor",
     "product_type": "inimi de primavara",
-    "desc": "O inimioară din lemn cu mesajul „O primăvară frumoasă!”, un dar pentru 1 Martie sau 8 Martie. Face parte din colecția „Inimi de primăvară”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: O primăvară frumoasă! | Colecție: Inimi de primăvară | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta.",
+    "desc": "O inimioară din lemn cu mesajul „O primăvară frumoasă!”, un dar pentru 1 Martie sau 8 Martie. Face parte din colecția „Inimi de primăvară”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: O primăvară frumoasă! | Colecție: Inimi de primăvară | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta. Disponibilă în două variante de material: lemn natur sau MDF alb, la alegere, la același preț. Pe MDF alb, suprafața este albă, cu gravură și margine în nuanțe de maro.",
     "images": [
-      "/images/martisoare-inimi/martisor-brosa-lemn-o-primavara-frumoasa-cartonas-primavara.webp"
+      "/images/martisoare-inimi/martisor-brosa-lemn-o-primavara-frumoasa-cartonas-primavara.webp",
+      "/images/martisoare-inimi-albe/martisor-brosa-lemn-o-primavara-frumoasa-mdf-alb.webp"
     ],
     "tags": [
       "martisor",
@@ -22302,7 +22375,8 @@
     ],
     "slug": "martisor-brosa-lemn-o-primavara-frumoasa",
     "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
-    "material": "",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
     "min_quantity": 1,
     "mpn": ""
   },
@@ -22312,9 +22386,10 @@
     "price": 9.9,
     "category": "martisor",
     "product_type": "inimi de primavara",
-    "desc": "O inimioară din lemn cu mesajul „Un Mărțișor cu noroc!”, un dar pentru 1 Martie sau 8 Martie. Face parte din colecția „Inimi de primăvară”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Un Mărțișor cu noroc! | Colecție: Inimi de primăvară | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta.",
+    "desc": "O inimioară din lemn cu mesajul „Un Mărțișor cu noroc!”, un dar pentru 1 Martie sau 8 Martie. Face parte din colecția „Inimi de primăvară”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Un Mărțișor cu noroc! | Colecție: Inimi de primăvară | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta. Disponibilă în două variante de material: lemn natur sau MDF alb, la alegere, la același preț. Pe MDF alb, suprafața este albă, cu gravură și margine în nuanțe de maro.",
     "images": [
-      "/images/martisoare-inimi/martisor-brosa-lemn-un-martisor-cu-noroc-cartonas-primavara.webp"
+      "/images/martisoare-inimi/martisor-brosa-lemn-un-martisor-cu-noroc-cartonas-primavara.webp",
+      "/images/martisoare-inimi-albe/martisor-brosa-lemn-un-martisor-cu-noroc-mdf-alb.webp"
     ],
     "tags": [
       "martisor",
@@ -22326,7 +22401,8 @@
     ],
     "slug": "martisor-brosa-lemn-un-martisor-cu-noroc",
     "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
-    "material": "",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
     "min_quantity": 1,
     "mpn": ""
   },
@@ -22336,9 +22412,10 @@
     "price": 9.9,
     "category": "martisor",
     "product_type": "inimi de primavara",
-    "desc": "O inimioară din lemn cu mesajul „O primăvară plină de bucurii!”, un dar pentru 1 Martie sau 8 Martie. Face parte din colecția „Inimi de primăvară”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: O primăvară plină de bucurii! | Colecție: Inimi de primăvară | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta.",
+    "desc": "O inimioară din lemn cu mesajul „O primăvară plină de bucurii!”, un dar pentru 1 Martie sau 8 Martie. Face parte din colecția „Inimi de primăvară”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: O primăvară plină de bucurii! | Colecție: Inimi de primăvară | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta. Disponibilă în două variante de material: lemn natur sau MDF alb, la alegere, la același preț. Pe MDF alb, suprafața este albă, cu gravură și margine în nuanțe de maro.",
     "images": [
-      "/images/martisoare-inimi/martisor-brosa-lemn-o-primavara-plina-de-bucurii-cartonas-primavara.webp"
+      "/images/martisoare-inimi/martisor-brosa-lemn-o-primavara-plina-de-bucurii-cartonas-primavara.webp",
+      "/images/martisoare-inimi-albe/martisor-brosa-lemn-o-primavara-plina-de-bucurii-mdf-alb.webp"
     ],
     "tags": [
       "martisor",
@@ -22350,7 +22427,8 @@
     ],
     "slug": "martisor-brosa-lemn-o-primavara-plina-de-bucurii",
     "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
-    "material": "",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
     "min_quantity": 1,
     "mpn": ""
   },
@@ -22360,9 +22438,10 @@
     "price": 9.9,
     "category": "martisor",
     "product_type": "inimi de primavara",
-    "desc": "O inimioară din lemn cu mesajul „Cu drag, de Mărțișor!”, un dar pentru 1 Martie sau 8 Martie. Face parte din colecția „Inimi de primăvară”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Cu drag, de Mărțișor! | Colecție: Inimi de primăvară | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta.",
+    "desc": "O inimioară din lemn cu mesajul „Cu drag, de Mărțișor!”, un dar pentru 1 Martie sau 8 Martie. Face parte din colecția „Inimi de primăvară”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Cu drag, de Mărțișor! | Colecție: Inimi de primăvară | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta. Disponibilă în două variante de material: lemn natur sau MDF alb, la alegere, la același preț. Pe MDF alb, suprafața este albă, cu gravură și margine în nuanțe de maro.",
     "images": [
-      "/images/martisoare-inimi/martisor-brosa-lemn-cu-drag-de-martisor-cartonas-primavara.webp"
+      "/images/martisoare-inimi/martisor-brosa-lemn-cu-drag-de-martisor-cartonas-primavara.webp",
+      "/images/martisoare-inimi-albe/martisor-brosa-lemn-cu-drag-de-martisor-mdf-alb.webp"
     ],
     "tags": [
       "martisor",
@@ -22374,7 +22453,8 @@
     ],
     "slug": "martisor-brosa-lemn-cu-drag-de-martisor",
     "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
-    "material": "",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
     "min_quantity": 1,
     "mpn": ""
   },
@@ -22384,9 +22464,10 @@
     "price": 9.9,
     "category": "martisor",
     "product_type": "inimi de primavara",
-    "desc": "O inimioară din lemn cu mesajul „Noroc și zâmbete!”, un dar pentru 1 Martie sau 8 Martie. Face parte din colecția „Inimi de primăvară”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Noroc și zâmbete! | Colecție: Inimi de primăvară | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta.",
+    "desc": "O inimioară din lemn cu mesajul „Noroc și zâmbete!”, un dar pentru 1 Martie sau 8 Martie. Face parte din colecția „Inimi de primăvară”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Noroc și zâmbete! | Colecție: Inimi de primăvară | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta. Disponibilă în două variante de material: lemn natur sau MDF alb, la alegere, la același preț. Pe MDF alb, suprafața este albă, cu gravură și margine în nuanțe de maro.",
     "images": [
-      "/images/martisoare-inimi/martisor-brosa-lemn-noroc-si-zambete-cartonas-primavara.webp"
+      "/images/martisoare-inimi/martisor-brosa-lemn-noroc-si-zambete-cartonas-primavara.webp",
+      "/images/martisoare-inimi-albe/martisor-brosa-lemn-noroc-si-zambete-mdf-alb.webp"
     ],
     "tags": [
       "martisor",
@@ -22398,7 +22479,8 @@
     ],
     "slug": "martisor-brosa-lemn-noroc-si-zambete",
     "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
-    "material": "",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
     "min_quantity": 1,
     "mpn": ""
   },
@@ -22408,9 +22490,10 @@
     "price": 9.9,
     "category": "martisor",
     "product_type": "inimi de primavara",
-    "desc": "O inimioară din lemn cu mesajul „Un strop de primăvară pentru tine!”, un dar pentru 1 Martie sau 8 Martie. Face parte din colecția „Inimi de primăvară”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Un strop de primăvară pentru tine! | Colecție: Inimi de primăvară | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta.",
+    "desc": "O inimioară din lemn cu mesajul „Un strop de primăvară pentru tine!”, un dar pentru 1 Martie sau 8 Martie. Face parte din colecția „Inimi de primăvară”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: Un strop de primăvară pentru tine! | Colecție: Inimi de primăvară | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta. Disponibilă în două variante de material: lemn natur sau MDF alb, la alegere, la același preț. Pe MDF alb, suprafața este albă, cu gravură și margine în nuanțe de maro.",
     "images": [
-      "/images/martisoare-inimi/martisor-brosa-lemn-un-strop-de-primavara-pentru-tine-cartonas-primavara.webp"
+      "/images/martisoare-inimi/martisor-brosa-lemn-un-strop-de-primavara-pentru-tine-cartonas-primavara.webp",
+      "/images/martisoare-inimi-albe/martisor-brosa-lemn-un-strop-de-primavara-pentru-tine-mdf-alb.webp"
     ],
     "tags": [
       "martisor",
@@ -22422,7 +22505,8 @@
     ],
     "slug": "martisor-brosa-lemn-un-strop-de-primavara-pentru-tine",
     "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
-    "material": "",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
     "min_quantity": 1,
     "mpn": ""
   },
@@ -22432,9 +22516,10 @@
     "price": 9.9,
     "category": "martisor",
     "product_type": "inimi de primavara",
-    "desc": "O inimioară din lemn cu mesajul „La mulți ani de 1 Martie!”, un dar pentru 1 Martie sau 8 Martie. Face parte din colecția „Inimi de primăvară”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: La mulți ani de 1 Martie! | Colecție: Inimi de primăvară | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta.",
+    "desc": "O inimioară din lemn cu mesajul „La mulți ani de 1 Martie!”, un dar pentru 1 Martie sau 8 Martie. Face parte din colecția „Inimi de primăvară”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: La mulți ani de 1 Martie! | Colecție: Inimi de primăvară | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta. Disponibilă în două variante de material: lemn natur sau MDF alb, la alegere, la același preț. Pe MDF alb, suprafața este albă, cu gravură și margine în nuanțe de maro.",
     "images": [
-      "/images/martisoare-inimi/martisor-brosa-lemn-la-multi-ani-de-1-martie-cartonas-primavara.webp"
+      "/images/martisoare-inimi/martisor-brosa-lemn-la-multi-ani-de-1-martie-cartonas-primavara.webp",
+      "/images/martisoare-inimi-albe/martisor-brosa-lemn-la-multi-ani-de-1-martie-mdf-alb.webp"
     ],
     "tags": [
       "martisor",
@@ -22446,7 +22531,8 @@
     ],
     "slug": "martisor-brosa-lemn-la-multi-ani-de-1-martie",
     "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
-    "material": "",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
     "min_quantity": 1,
     "mpn": ""
   },
@@ -22456,9 +22542,10 @@
     "price": 9.9,
     "category": "martisor",
     "product_type": "inimi de primavara",
-    "desc": "O inimioară din lemn cu mesajul „La mulți ani de 8 Martie!”, un dar pentru 1 Martie sau 8 Martie. Face parte din colecția „Inimi de primăvară”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: La mulți ani de 8 Martie! | Colecție: Inimi de primăvară | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta.",
+    "desc": "O inimioară din lemn cu mesajul „La mulți ani de 8 Martie!”, un dar pentru 1 Martie sau 8 Martie. Face parte din colecția „Inimi de primăvară”, cu broșe în formă de inimă și detalii de primăvară. Caracteristici: Material: lemn | Tip: broșă cu ac pe spate | Formă: inimă | Mesaj pe inimă: La mulți ani de 8 Martie! | Colecție: Inimi de primăvară | Conținut: 1 broșă inimă din lemn, 1 cartonaș de prezentare și șnur alb-roșu | Preț: 9,90 lei/bucată, cu cartonaș și șnur incluse. Cartonașul poartă mesajul „Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii!”. Broșa poate fi purtată pe îmbrăcăminte. Fibrele și nuanțele naturale ale lemnului pot varia ușor de la o piesă la alta. Disponibilă în două variante de material: lemn natur sau MDF alb, la alegere, la același preț. Pe MDF alb, suprafața este albă, cu gravură și margine în nuanțe de maro.",
     "images": [
-      "/images/martisoare-inimi/martisor-brosa-lemn-la-multi-ani-de-8-martie-cartonas-primavara.webp"
+      "/images/martisoare-inimi/martisor-brosa-lemn-la-multi-ani-de-8-martie-cartonas-primavara.webp",
+      "/images/martisoare-inimi-albe/martisor-brosa-lemn-la-multi-ani-de-8-martie-mdf-alb.webp"
     ],
     "tags": [
       "martisor",
@@ -22470,7 +22557,8 @@
     ],
     "slug": "martisor-brosa-lemn-la-multi-ani-de-8-martie",
     "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
-    "material": "",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
     "min_quantity": 1,
     "mpn": ""
   },

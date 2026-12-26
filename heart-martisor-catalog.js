@@ -5,16 +5,16 @@ const COLLECTIONS={
     "tag": "inimi cu poveste",
     "url": "/inimi-cu-poveste.html",
     "title": "Mărțișoare broșă din lemn – Inimi cu poveste",
-    "intro": "Inimioare din lemn cu mesaje pentru mamă, bunică, educatoare, învățătoare și alte persoane dragi. Alege mesajul care spune povestea ta.",
-    "guide": "Colecția reunește 24 de modele: mesaje dedicate familiei, profesiilor și oamenilor cu suflet bun, plus o inimă simplă, fără mesaj. Fiecare mărțișor este o broșă cu ac pe spate, oferită pe cartonaș cu șnur alb-roșu inclus."
+    "intro": "Inimioare din lemn cu mesaje pentru mamă, bunică, educatoare, învățătoare și alte persoane dragi. Alege mesajul care spune povestea ta. Disponibile în variantele lemn natur și MDF alb.",
+    "guide": "Colecția reunește 24 de modele: mesaje dedicate familiei, profesiilor și oamenilor cu suflet bun, plus o inimă simplă, fără mesaj. Fiecare mărțișor este o broșă cu ac pe spate, oferită pe cartonaș cu șnur alb-roșu inclus. Alege materialul dorit din selector: lemn natur sau MDF alb, la același preț."
   },
   "inimi-de-primavara": {
     "name": "Inimi de primăvară",
     "tag": "inimi de primavara",
     "url": "/inimi-de-primavara.html",
     "title": "Mărțișoare broșă cu mesaje – Inimi de primăvară",
-    "intro": "Mărțișoare inimă din lemn cu urări de primăvară, mesaje de dragoste și opțiune de personalizare cu nume. Un gând bun pentru oamenii dragi.",
-    "guide": "Alege dintre cele 21 de modele, inclusiv inimioara personalizată cu numele dorit și varianta simplă, fără mesaj. Prețul de 9,90 lei include broșa cu ac pe spate, cartonașul și șnurul de mărțișor."
+    "intro": "Mărțișoare inimă din lemn cu urări de primăvară, mesaje de dragoste și opțiune de personalizare cu nume. Un gând bun pentru oamenii dragi. Disponibile în variantele lemn natur și MDF alb.",
+    "guide": "Alege dintre cele 21 de modele, inclusiv inimioara personalizată cu numele dorit și varianta simplă, fără mesaj. Prețul de 9,90 lei include broșa cu ac pe spate, cartonașul și șnurul de mărțișor. Alege materialul dorit din selector: lemn natur sau MDF alb, la același preț."
   },
   "martisoare-pentru-copii": {
     "name": "Bucurii de primăvară",
@@ -36,7 +36,8 @@ const MODELS=[
       "inimi-cu-poveste"
     ],
     "custom": false,
-    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-mama-cartonas-primavara.webp"
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-mama-cartonas-primavara.webp",
+    "whiteImage": "/images/martisoare-inimi-albe/martisor-brosa-lemn-inima-de-mama-mdf-alb.webp"
   },
   {
     "id": "martisor-inima-inima-de-bunica",
@@ -48,7 +49,8 @@ const MODELS=[
       "inimi-cu-poveste"
     ],
     "custom": false,
-    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-bunica-cartonas-primavara.webp"
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-bunica-cartonas-primavara.webp",
+    "whiteImage": "/images/martisoare-inimi-albe/martisor-brosa-lemn-inima-de-bunica-mdf-alb.webp"
   },
   {
     "id": "martisor-inima-inima-de-sora",
@@ -60,7 +62,8 @@ const MODELS=[
       "inimi-cu-poveste"
     ],
     "custom": false,
-    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-sora-cartonas-primavara.webp"
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-sora-cartonas-primavara.webp",
+    "whiteImage": "/images/martisoare-inimi-albe/martisor-brosa-lemn-inima-de-sora-mdf-alb.webp"
   },
   {
     "id": "martisor-inima-inima-de-fiica",
@@ -72,7 +75,8 @@ const MODELS=[
       "inimi-cu-poveste"
     ],
     "custom": false,
-    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-fiica-cartonas-primavara.webp"
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-fiica-cartonas-primavara.webp",
+    "whiteImage": "/images/martisoare-inimi-albe/martisor-brosa-lemn-inima-de-fiica-mdf-alb.webp"
   },
   {
     "id": "martisor-inima-inima-de-matusa",
@@ -84,7 +88,8 @@ const MODELS=[
       "inimi-cu-poveste"
     ],
     "custom": false,
-    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-matusa-cartonas-primavara.webp"
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-matusa-cartonas-primavara.webp",
+    "whiteImage": "/images/martisoare-inimi-albe/martisor-brosa-lemn-inima-de-matusa-mdf-alb.webp"
   },
   {
     "id": "martisor-inima-inima-de-nasa",
@@ -96,7 +101,8 @@ const MODELS=[
       "inimi-cu-poveste"
     ],
     "custom": false,
-    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-nasa-cartonas-primavara.webp"
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-nasa-cartonas-primavara.webp",
+    "whiteImage": "/images/martisoare-inimi-albe/martisor-brosa-lemn-inima-de-nasa-mdf-alb.webp"
   },
   {
     "id": "martisor-inima-inima-de-fina",
@@ -108,7 +114,8 @@ const MODELS=[
       "inimi-cu-poveste"
     ],
     "custom": false,
-    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-fina-cartonas-primavara.webp"
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-fina-cartonas-primavara.webp",
+    "whiteImage": "/images/martisoare-inimi-albe/martisor-brosa-lemn-inima-de-fina-mdf-alb.webp"
   },
   {
     "id": "martisor-inima-mama-de-fata",
@@ -120,7 +127,8 @@ const MODELS=[
       "inimi-cu-poveste"
     ],
     "custom": false,
-    "image": "/images/martisoare-inimi/martisor-brosa-lemn-mama-de-fata-cartonas-primavara.webp"
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-mama-de-fata-cartonas-primavara.webp",
+    "whiteImage": "/images/martisoare-inimi-albe/martisor-brosa-lemn-mama-de-fata-mdf-alb.webp"
   },
   {
     "id": "martisor-inima-mama-de-baiat",
@@ -132,7 +140,8 @@ const MODELS=[
       "inimi-cu-poveste"
     ],
     "custom": false,
-    "image": "/images/martisoare-inimi/martisor-brosa-lemn-mama-de-baiat-cartonas-primavara.webp"
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-mama-de-baiat-cartonas-primavara.webp",
+    "whiteImage": "/images/martisoare-inimi-albe/martisor-brosa-lemn-mama-de-baiat-mdf-alb.webp"
   },
   {
     "id": "martisor-inima-inima-de-educatoare",
@@ -144,7 +153,8 @@ const MODELS=[
       "inimi-cu-poveste"
     ],
     "custom": false,
-    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-educatoare-cartonas-primavara.webp"
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-educatoare-cartonas-primavara.webp",
+    "whiteImage": "/images/martisoare-inimi-albe/martisor-brosa-lemn-inima-de-educatoare-mdf-alb.webp"
   },
   {
     "id": "martisor-inima-inima-de-invatatoare",
@@ -156,7 +166,8 @@ const MODELS=[
       "inimi-cu-poveste"
     ],
     "custom": false,
-    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-invatatoare-cartonas-primavara.webp"
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-invatatoare-cartonas-primavara.webp",
+    "whiteImage": "/images/martisoare-inimi-albe/martisor-brosa-lemn-inima-de-invatatoare-mdf-alb.webp"
   },
   {
     "id": "martisor-inima-inima-de-profesoara",
@@ -168,7 +179,8 @@ const MODELS=[
       "inimi-cu-poveste"
     ],
     "custom": false,
-    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-profesoara-cartonas-primavara.webp"
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-profesoara-cartonas-primavara.webp",
+    "whiteImage": "/images/martisoare-inimi-albe/martisor-brosa-lemn-inima-de-profesoara-mdf-alb.webp"
   },
   {
     "id": "martisor-inima-inima-de-diriginta",
@@ -180,7 +192,8 @@ const MODELS=[
       "inimi-cu-poveste"
     ],
     "custom": false,
-    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-diriginta-cartonas-primavara.webp"
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-diriginta-cartonas-primavara.webp",
+    "whiteImage": "/images/martisoare-inimi-albe/martisor-brosa-lemn-inima-de-diriginta-mdf-alb.webp"
   },
   {
     "id": "martisor-inima-inima-de-doctorita",
@@ -192,7 +205,8 @@ const MODELS=[
       "inimi-cu-poveste"
     ],
     "custom": false,
-    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-doctorita-cartonas-primavara.webp"
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-doctorita-cartonas-primavara.webp",
+    "whiteImage": "/images/martisoare-inimi-albe/martisor-brosa-lemn-inima-de-doctorita-mdf-alb.webp"
   },
   {
     "id": "martisor-inima-inima-de-asistenta",
@@ -204,7 +218,8 @@ const MODELS=[
       "inimi-cu-poveste"
     ],
     "custom": false,
-    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-asistenta-cartonas-primavara.webp"
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-asistenta-cartonas-primavara.webp",
+    "whiteImage": "/images/martisoare-inimi-albe/martisor-brosa-lemn-inima-de-asistenta-mdf-alb.webp"
   },
   {
     "id": "martisor-inima-inima-de-farmacista",
@@ -216,7 +231,8 @@ const MODELS=[
       "inimi-cu-poveste"
     ],
     "custom": false,
-    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-farmacista-cartonas-primavara.webp"
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-farmacista-cartonas-primavara.webp",
+    "whiteImage": "/images/martisoare-inimi-albe/martisor-brosa-lemn-inima-de-farmacista-mdf-alb.webp"
   },
   {
     "id": "martisor-inima-inima-de-fotograf",
@@ -228,7 +244,8 @@ const MODELS=[
       "inimi-cu-poveste"
     ],
     "custom": false,
-    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-fotograf-cartonas-primavara.webp"
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-fotograf-cartonas-primavara.webp",
+    "whiteImage": "/images/martisoare-inimi-albe/martisor-brosa-lemn-inima-de-fotograf-mdf-alb.webp"
   },
   {
     "id": "martisor-inima-inima-de-prietena",
@@ -240,7 +257,8 @@ const MODELS=[
       "inimi-cu-poveste"
     ],
     "custom": false,
-    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-prietena-cartonas-primavara.webp"
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-prietena-cartonas-primavara.webp",
+    "whiteImage": "/images/martisoare-inimi-albe/martisor-brosa-lemn-inima-de-prietena-mdf-alb.webp"
   },
   {
     "id": "martisor-inima-inima-de-invingatoare",
@@ -252,7 +270,8 @@ const MODELS=[
       "inimi-cu-poveste"
     ],
     "custom": false,
-    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-invingatoare-cartonas-primavara.webp"
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-invingatoare-cartonas-primavara.webp",
+    "whiteImage": "/images/martisoare-inimi-albe/martisor-brosa-lemn-inima-de-invingatoare-mdf-alb.webp"
   },
   {
     "id": "martisor-inima-inima-de-femeie",
@@ -264,7 +283,8 @@ const MODELS=[
       "inimi-cu-poveste"
     ],
     "custom": false,
-    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-femeie-cartonas-primavara.webp"
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-femeie-cartonas-primavara.webp",
+    "whiteImage": "/images/martisoare-inimi-albe/martisor-brosa-lemn-inima-de-femeie-mdf-alb.webp"
   },
   {
     "id": "martisor-inima-inima-de-inger",
@@ -276,7 +296,8 @@ const MODELS=[
       "inimi-cu-poveste"
     ],
     "custom": false,
-    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-inger-cartonas-primavara.webp"
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-inger-cartonas-primavara.webp",
+    "whiteImage": "/images/martisoare-inimi-albe/martisor-brosa-lemn-inima-de-inger-mdf-alb.webp"
   },
   {
     "id": "martisor-inima-inima-de-aur",
@@ -288,7 +309,8 @@ const MODELS=[
       "inimi-cu-poveste"
     ],
     "custom": false,
-    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-aur-cartonas-primavara.webp"
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-aur-cartonas-primavara.webp",
+    "whiteImage": "/images/martisoare-inimi-albe/martisor-brosa-lemn-inima-de-aur-mdf-alb.webp"
   },
   {
     "id": "martisor-inima-inima-de-artist",
@@ -300,7 +322,8 @@ const MODELS=[
       "inimi-cu-poveste"
     ],
     "custom": false,
-    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-artist-cartonas-primavara.webp"
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-inima-de-artist-cartonas-primavara.webp",
+    "whiteImage": "/images/martisoare-inimi-albe/martisor-brosa-lemn-inima-de-artist-mdf-alb.webp"
   },
   {
     "id": "martisor-inima-mama-iubita",
@@ -312,7 +335,8 @@ const MODELS=[
       "inimi-de-primavara"
     ],
     "custom": false,
-    "image": "/images/martisoare-inimi/martisor-brosa-lemn-mama-iubita-cartonas-primavara.webp"
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-mama-iubita-cartonas-primavara.webp",
+    "whiteImage": "/images/martisoare-inimi-albe/martisor-brosa-lemn-mama-iubita-mdf-alb.webp"
   },
   {
     "id": "martisor-inima-bunica-mea",
@@ -324,7 +348,8 @@ const MODELS=[
       "inimi-de-primavara"
     ],
     "custom": false,
-    "image": "/images/martisoare-inimi/martisor-brosa-lemn-bunica-mea-cartonas-primavara.webp"
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-bunica-mea-cartonas-primavara.webp",
+    "whiteImage": "/images/martisoare-inimi-albe/martisor-brosa-lemn-bunica-mea-mdf-alb.webp"
   },
   {
     "id": "martisor-inima-sora-mea",
@@ -336,7 +361,8 @@ const MODELS=[
       "inimi-de-primavara"
     ],
     "custom": false,
-    "image": "/images/martisoare-inimi/martisor-brosa-lemn-sora-mea-cartonas-primavara.webp"
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-sora-mea-cartonas-primavara.webp",
+    "whiteImage": "/images/martisoare-inimi-albe/martisor-brosa-lemn-sora-mea-mdf-alb.webp"
   },
   {
     "id": "martisor-inima-suflet-frumos",
@@ -348,7 +374,8 @@ const MODELS=[
       "inimi-de-primavara"
     ],
     "custom": false,
-    "image": "/images/martisoare-inimi/martisor-brosa-lemn-suflet-frumos-cartonas-primavara.webp"
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-suflet-frumos-cartonas-primavara.webp",
+    "whiteImage": "/images/martisoare-inimi-albe/martisor-brosa-lemn-suflet-frumos-mdf-alb.webp"
   },
   {
     "id": "martisor-inima-te-iubesc",
@@ -360,7 +387,8 @@ const MODELS=[
       "inimi-de-primavara"
     ],
     "custom": false,
-    "image": "/images/martisoare-inimi/martisor-brosa-lemn-te-iubesc-cartonas-primavara.webp"
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-te-iubesc-cartonas-primavara.webp",
+    "whiteImage": "/images/martisoare-inimi-albe/martisor-brosa-lemn-te-iubesc-mdf-alb.webp"
   },
   {
     "id": "martisor-inima-cu-drag",
@@ -372,7 +400,8 @@ const MODELS=[
       "inimi-de-primavara"
     ],
     "custom": false,
-    "image": "/images/martisoare-inimi/martisor-brosa-lemn-cu-drag-cartonas-primavara.webp"
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-cu-drag-cartonas-primavara.webp",
+    "whiteImage": "/images/martisoare-inimi-albe/martisor-brosa-lemn-cu-drag-mdf-alb.webp"
   },
   {
     "id": "martisor-inima-femeie-minunata",
@@ -384,7 +413,8 @@ const MODELS=[
       "inimi-de-primavara"
     ],
     "custom": false,
-    "image": "/images/martisoare-inimi/martisor-brosa-lemn-femeie-minunata-cartonas-primavara.webp"
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-femeie-minunata-cartonas-primavara.webp",
+    "whiteImage": "/images/martisoare-inimi-albe/martisor-brosa-lemn-femeie-minunata-mdf-alb.webp"
   },
   {
     "id": "martisor-inima-primavara-in-suflet",
@@ -396,7 +426,8 @@ const MODELS=[
       "inimi-de-primavara"
     ],
     "custom": false,
-    "image": "/images/martisoare-inimi/martisor-brosa-lemn-primavara-in-suflet-cartonas-primavara.webp"
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-primavara-in-suflet-cartonas-primavara.webp",
+    "whiteImage": "/images/martisoare-inimi-albe/martisor-brosa-lemn-primavara-in-suflet-mdf-alb.webp"
   },
   {
     "id": "martisor-inima-noroc-si-bucurie",
@@ -408,7 +439,8 @@ const MODELS=[
       "inimi-de-primavara"
     ],
     "custom": false,
-    "image": "/images/martisoare-inimi/martisor-brosa-lemn-noroc-si-bucurie-cartonas-primavara.webp"
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-noroc-si-bucurie-cartonas-primavara.webp",
+    "whiteImage": "/images/martisoare-inimi-albe/martisor-brosa-lemn-noroc-si-bucurie-mdf-alb.webp"
   },
   {
     "id": "martisor-inima-doamna-draga",
@@ -420,7 +452,8 @@ const MODELS=[
       "inimi-de-primavara"
     ],
     "custom": false,
-    "image": "/images/martisoare-inimi/martisor-brosa-lemn-doamna-draga-cartonas-primavara.webp"
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-doamna-draga-cartonas-primavara.webp",
+    "whiteImage": "/images/martisoare-inimi-albe/martisor-brosa-lemn-doamna-draga-mdf-alb.webp"
   },
   {
     "id": "martisor-inima-nume-personalizat",
@@ -432,7 +465,8 @@ const MODELS=[
       "inimi-de-primavara"
     ],
     "custom": true,
-    "image": "/images/martisoare-inimi/martisor-brosa-inima-lemn-nume-personalizat-cartonas-primavara.webp"
+    "image": "/images/martisoare-inimi/martisor-brosa-inima-lemn-nume-personalizat-cartonas-primavara.webp",
+    "whiteImage": "/images/martisoare-inimi-albe/martisor-brosa-inima-lemn-nume-personalizat-mdf-alb.webp"
   },
   {
     "id": "martisor-inima-simpla-lemn",
@@ -445,7 +479,8 @@ const MODELS=[
       "inimi-de-primavara"
     ],
     "custom": false,
-    "image": "/images/martisoare-inimi/martisor-brosa-inima-simpla-lemn-cartonas-primavara.webp"
+    "image": "/images/martisoare-inimi/martisor-brosa-inima-simpla-lemn-cartonas-primavara.webp",
+    "whiteImage": "/images/martisoare-inimi-albe/martisor-brosa-inima-simpla-lemn-mdf-alb.webp"
   },
   {
     "id": "martisor-inima-o-primavara-fericita",
@@ -457,7 +492,8 @@ const MODELS=[
       "inimi-de-primavara"
     ],
     "custom": false,
-    "image": "/images/martisoare-inimi/martisor-brosa-lemn-o-primavara-fericita-cartonas-primavara.webp"
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-o-primavara-fericita-cartonas-primavara.webp",
+    "whiteImage": "/images/martisoare-inimi-albe/martisor-brosa-lemn-o-primavara-fericita-mdf-alb.webp"
   },
   {
     "id": "martisor-inima-o-primavara-frumoasa",
@@ -469,7 +505,8 @@ const MODELS=[
       "inimi-de-primavara"
     ],
     "custom": false,
-    "image": "/images/martisoare-inimi/martisor-brosa-lemn-o-primavara-frumoasa-cartonas-primavara.webp"
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-o-primavara-frumoasa-cartonas-primavara.webp",
+    "whiteImage": "/images/martisoare-inimi-albe/martisor-brosa-lemn-o-primavara-frumoasa-mdf-alb.webp"
   },
   {
     "id": "martisor-inima-un-martisor-cu-noroc",
@@ -481,7 +518,8 @@ const MODELS=[
       "inimi-de-primavara"
     ],
     "custom": false,
-    "image": "/images/martisoare-inimi/martisor-brosa-lemn-un-martisor-cu-noroc-cartonas-primavara.webp"
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-un-martisor-cu-noroc-cartonas-primavara.webp",
+    "whiteImage": "/images/martisoare-inimi-albe/martisor-brosa-lemn-un-martisor-cu-noroc-mdf-alb.webp"
   },
   {
     "id": "martisor-inima-o-primavara-plina-de-bucurii",
@@ -493,7 +531,8 @@ const MODELS=[
       "inimi-de-primavara"
     ],
     "custom": false,
-    "image": "/images/martisoare-inimi/martisor-brosa-lemn-o-primavara-plina-de-bucurii-cartonas-primavara.webp"
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-o-primavara-plina-de-bucurii-cartonas-primavara.webp",
+    "whiteImage": "/images/martisoare-inimi-albe/martisor-brosa-lemn-o-primavara-plina-de-bucurii-mdf-alb.webp"
   },
   {
     "id": "martisor-inima-cu-drag-de-martisor",
@@ -505,7 +544,8 @@ const MODELS=[
       "inimi-de-primavara"
     ],
     "custom": false,
-    "image": "/images/martisoare-inimi/martisor-brosa-lemn-cu-drag-de-martisor-cartonas-primavara.webp"
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-cu-drag-de-martisor-cartonas-primavara.webp",
+    "whiteImage": "/images/martisoare-inimi-albe/martisor-brosa-lemn-cu-drag-de-martisor-mdf-alb.webp"
   },
   {
     "id": "martisor-inima-noroc-si-zambete",
@@ -517,7 +557,8 @@ const MODELS=[
       "inimi-de-primavara"
     ],
     "custom": false,
-    "image": "/images/martisoare-inimi/martisor-brosa-lemn-noroc-si-zambete-cartonas-primavara.webp"
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-noroc-si-zambete-cartonas-primavara.webp",
+    "whiteImage": "/images/martisoare-inimi-albe/martisor-brosa-lemn-noroc-si-zambete-mdf-alb.webp"
   },
   {
     "id": "martisor-inima-un-strop-de-primavara-pentru-tine",
@@ -529,7 +570,8 @@ const MODELS=[
       "inimi-de-primavara"
     ],
     "custom": false,
-    "image": "/images/martisoare-inimi/martisor-brosa-lemn-un-strop-de-primavara-pentru-tine-cartonas-primavara.webp"
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-un-strop-de-primavara-pentru-tine-cartonas-primavara.webp",
+    "whiteImage": "/images/martisoare-inimi-albe/martisor-brosa-lemn-un-strop-de-primavara-pentru-tine-mdf-alb.webp"
   },
   {
     "id": "martisor-inima-la-multi-ani-de-1-martie",
@@ -541,7 +583,8 @@ const MODELS=[
       "inimi-de-primavara"
     ],
     "custom": false,
-    "image": "/images/martisoare-inimi/martisor-brosa-lemn-la-multi-ani-de-1-martie-cartonas-primavara.webp"
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-la-multi-ani-de-1-martie-cartonas-primavara.webp",
+    "whiteImage": "/images/martisoare-inimi-albe/martisor-brosa-lemn-la-multi-ani-de-1-martie-mdf-alb.webp"
   },
   {
     "id": "martisor-inima-la-multi-ani-de-8-martie",
@@ -553,7 +596,8 @@ const MODELS=[
       "inimi-de-primavara"
     ],
     "custom": false,
-    "image": "/images/martisoare-inimi/martisor-brosa-lemn-la-multi-ani-de-8-martie-cartonas-primavara.webp"
+    "image": "/images/martisoare-inimi/martisor-brosa-lemn-la-multi-ani-de-8-martie-cartonas-primavara.webp",
+    "whiteImage": "/images/martisoare-inimi-albe/martisor-brosa-lemn-la-multi-ani-de-8-martie-mdf-alb.webp"
   },
   {
     "id": "martisor-copii-albinuta",

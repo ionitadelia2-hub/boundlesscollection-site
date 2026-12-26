@@ -1,3 +1,4 @@
+const heartMaterials = require("./heart-material-variants.js");
 const heartCards = require("./heart-card-variants.js");
 const heartMartisors = require("./heart-martisor-catalog.js");
 const { BOW_MARTISOR_ID, BOW_COLORS, expandBowMartisorVariants } = require("./bow-martisor-variants.js");
@@ -787,10 +788,11 @@ function pageTemplate(prod) {
   </form>` : ""}
 
   ${heartModel ? `
-  <form id="heartMartisorOptions" ${heartCards.isTeacherHeart(prod.id) ? `data-card-variants="${esc(JSON.stringify(heartCards.expandHeartCardVariants(prod)))}"` : ''} style="text-align:left;margin:20px 0">
+  <form id="heartMartisorOptions" ${heartMaterials.isHeart(prod.id) ? `data-material-variants="${esc(JSON.stringify(heartCards.expandHeartCardVariants(prod).flatMap(heartMaterials.expandHeartMaterialVariants)))}"` : ''} ${heartCards.isTeacherHeart(prod.id) ? `data-card-variants="${esc(JSON.stringify(heartCards.expandHeartCardVariants(prod)))}"` : ''} style="text-align:left;margin:20px 0">
     <p><strong>Broșă cu ac pe spate · Cartonaș și șnur incluse</strong></p>
     <label for="heartMartisorModel" style="display:block;font-weight:600;margin-bottom:8px">Model din colecția ${esc(heartMartisors.COLLECTIONS[heartModel.collection].name)}</label>
     <select id="heartMartisorModel" style="box-sizing:border-box;width:100%;padding:12px;border:1px solid #cdbdc2;border-radius:8px;background:#fff">${heartMartisors.getModels(heartModel.collection).map(m=>`<option value="/p/${m.slug}.html"${m.id===prod.id?' selected':''}>${esc(m.label)}</option>`).join('')}</select>
+    ${heartMaterials.isHeart(prod.id) ? `<label for="heartMartisorMaterial" style="display:block;font-weight:600;margin:18px 0 8px">Material</label><select id="heartMartisorMaterial" style="box-sizing:border-box;width:100%;padding:12px;border:1px solid #cdbdc2;border-radius:8px;background:#fff"><option value="natur">Lemn natur</option><option value="mdf-alb">MDF alb</option></select>` : ''}
     ${heartModel.custom ? `<label for="heartMartisorName" style="display:block;font-weight:600;margin:18px 0 8px">Numele pentru gravură *</label><input id="heartMartisorName" type="text" required maxlength="40" autocomplete="off" placeholder="Ex.: Maria" style="box-sizing:border-box;width:100%;padding:12px;border:1px solid #cdbdc2;border-radius:8px"><p>Personalizarea cu nume este inclusă. Maria din fotografie este doar un exemplu. Pentru nume diferite, adaugă separat în coș.</p>` : ''}
     ${heartCards.isTeacherHeart(prod.id) ? `
     <fieldset style="margin:20px 0;padding:16px;border:1px solid #d6bdc9;border-radius:10px">
@@ -1367,6 +1369,7 @@ ${prod.id === WOODEN_TREE_ID ? '<input type="hidden" id="productQuantity" value=
 
         dots.forEach((d,k)=> d.style.opacity = (k===idx ? '1' : '.35'));
         thumbs.forEach((b,k)=> b.classList.toggle('is-active', k===idx));
+        g.dispatchEvent(new CustomEvent('product-image-change', {detail:{index:idx}}));
       }
 
       prev?.addEventListener('click', (e)=>{ e.preventDefault(); setIndex(idx-1); });
@@ -1564,6 +1567,7 @@ function main() {
       slug,
       google_product_category: gpc,
       material,
+      ...(heartMaterials.isHeart(id) ? {heart_material_options:true,material:"Lemn natur / MDF alb"} : {}),
       min_quantity,
       ...topperPersonalization.settings({ id, title, desc: r.desc || "" }),
       ...(heartMartisors.getModel(id)?.custom ? {personalization_required:true,personalization_label:"Nume",personalization_max_length:40} : {}),
