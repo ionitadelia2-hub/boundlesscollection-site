@@ -23,6 +23,14 @@ const COLLECTIONS={
     "title": "Mărțișoare pentru copii din lemn – Bucurii de primăvară",
     "intro": "Animăluțe zâmbitoare, o floricică și un fluturaș: 12 mărțișoare din lemn pentru copii, pe cartonaș cu mesajul „O primăvară cu bucurii!”.",
     "guide": "Alege dintre cele 12 modele. Fiecare mărțișor costă 9,90 lei/bucată și include broșa din lemn, cartonașul de prezentare și șnurul fin alb-roșu. Poți comanda modelele individual sau combina mai multe modele în aceeași comandă."
+  },
+  "simboluri-de-primavara": {
+    "name": "Simboluri de primăvară",
+    "tag": "simboluri de primavara",
+    "url": "/simboluri-de-primavara.html",
+    "title": "Mărțișoare broșă – Simboluri de primăvară",
+    "intro": "15 modele cu flori, motive tradiționale și simboluri de noroc, disponibile în lemn natur sau MDF alb. Alege ghiocei, lalele, fluturi, trifoi, potcoavă și alte mici daruri de primăvară.",
+    "guide": "Fiecare mărțișor costă 9,90 lei/bucată și include acul de broșă, cartonașul cu mesaj și șnurul fin alb-roșu. Dimensiunea este de aproximativ 4 cm, în funcție de model. Alege modelul și materialul din selector; pentru modele sau materiale diferite, adaugă fiecare variantă separat în coș."
   }
 };
 const MODELS=[
@@ -766,6 +774,216 @@ const MODELS=[
     ],
     "custom": false,
     "message": "O primăvară cu bucurii!"
+  },
+  {
+    "id": "martisor-simbol-ghiocei",
+    "slug": "martisor-brosa-ghiocei",
+    "label": "Ghiocei",
+    "message": "Ghiocei",
+    "collection": "simboluri-de-primavara",
+    "collections": [
+      "simboluri-de-primavara"
+    ],
+    "custom": false,
+    "materialOptions": true,
+    "image": "/images/martisoare-simboluri/martisor-brosa-ghiocei-lemn-natur.webp",
+    "whiteImage": "/images/martisoare-simboluri/martisor-brosa-ghiocei-mdf-alb.webp"
+  },
+  {
+    "id": "martisor-simbol-inima-florala",
+    "slug": "martisor-brosa-inima-florala",
+    "label": "Inimă florală",
+    "message": "Inimă florală",
+    "collection": "simboluri-de-primavara",
+    "collections": [
+      "simboluri-de-primavara"
+    ],
+    "custom": false,
+    "materialOptions": true,
+    "image": "/images/martisoare-simboluri/martisor-brosa-inima-florala-lemn-natur.webp",
+    "whiteImage": "/images/martisoare-simboluri/martisor-brosa-inima-florala-mdf-alb.webp"
+  },
+  {
+    "id": "martisor-simbol-femeie-florala",
+    "slug": "martisor-brosa-femeie-florala",
+    "label": "Femeie florală",
+    "message": "Femeie florală",
+    "collection": "simboluri-de-primavara",
+    "collections": [
+      "simboluri-de-primavara"
+    ],
+    "custom": false,
+    "materialOptions": true,
+    "image": "/images/martisoare-simboluri/martisor-brosa-femeie-florala-lemn-natur.webp",
+    "whiteImage": "/images/martisoare-simboluri/martisor-brosa-femeie-florala-mdf-alb.webp"
+  },
+  {
+    "id": "martisor-simbol-lalele",
+    "slug": "martisor-brosa-lalele",
+    "label": "Buchet de lalele",
+    "message": "Buchet de lalele",
+    "collection": "simboluri-de-primavara",
+    "collections": [
+      "simboluri-de-primavara"
+    ],
+    "custom": false,
+    "materialOptions": true,
+    "image": "/images/martisoare-simboluri/martisor-brosa-lalele-lemn-natur.webp",
+    "whiteImage": "/images/martisoare-simboluri/martisor-brosa-lalele-mdf-alb.webp"
+  },
+  {
+    "id": "martisor-simbol-fluture-floral",
+    "slug": "martisor-brosa-fluture-floral",
+    "label": "Fluture floral",
+    "message": "Fluture floral",
+    "collection": "simboluri-de-primavara",
+    "collections": [
+      "simboluri-de-primavara"
+    ],
+    "custom": false,
+    "materialOptions": true,
+    "image": "/images/martisoare-simboluri/martisor-brosa-fluture-floral-lemn-natur.webp",
+    "whiteImage": "/images/martisoare-simboluri/martisor-brosa-fluture-floral-mdf-alb.webp"
+  },
+  {
+    "id": "martisor-simbol-medalion-traditional",
+    "slug": "martisor-brosa-medalion-traditional",
+    "label": "Medalion tradițional",
+    "message": "Medalion tradițional",
+    "collection": "simboluri-de-primavara",
+    "collections": [
+      "simboluri-de-primavara"
+    ],
+    "custom": false,
+    "materialOptions": true,
+    "image": "/images/martisoare-simboluri/martisor-brosa-medalion-traditional-lemn-natur.webp",
+    "whiteImage": "/images/martisoare-simboluri/martisor-brosa-medalion-traditional-mdf-alb.webp"
+  },
+  {
+    "id": "martisor-simbol-lacramioare",
+    "slug": "martisor-brosa-lacramioare",
+    "label": "Lăcrămioare",
+    "message": "Lăcrămioare",
+    "collection": "simboluri-de-primavara",
+    "collections": [
+      "simboluri-de-primavara"
+    ],
+    "custom": false,
+    "materialOptions": true,
+    "image": "/images/martisoare-simboluri/martisor-brosa-lacramioare-lemn-natur.webp",
+    "whiteImage": "/images/martisoare-simboluri/martisor-brosa-lacramioare-mdf-alb.webp"
+  },
+  {
+    "id": "martisor-simbol-randunica-florala",
+    "slug": "martisor-brosa-randunica-florala",
+    "label": "Rândunică florală",
+    "message": "Rândunică florală",
+    "collection": "simboluri-de-primavara",
+    "collections": [
+      "simboluri-de-primavara"
+    ],
+    "custom": false,
+    "materialOptions": true,
+    "image": "/images/martisoare-simboluri/martisor-brosa-randunica-florala-lemn-natur.webp",
+    "whiteImage": "/images/martisoare-simboluri/martisor-brosa-randunica-florala-mdf-alb.webp"
+  },
+  {
+    "id": "martisor-simbol-carte-florala",
+    "slug": "martisor-brosa-carte-florala",
+    "label": "Carte cu flori",
+    "message": "Carte cu flori",
+    "collection": "simboluri-de-primavara",
+    "collections": [
+      "simboluri-de-primavara"
+    ],
+    "custom": false,
+    "materialOptions": true,
+    "image": "/images/martisoare-simboluri/martisor-brosa-carte-florala-lemn-natur.webp",
+    "whiteImage": "/images/martisoare-simboluri/martisor-brosa-carte-florala-mdf-alb.webp"
+  },
+  {
+    "id": "martisor-simbol-ie-traditionala",
+    "slug": "martisor-brosa-ie-traditionala",
+    "label": "Ie tradițională",
+    "message": "Ie tradițională",
+    "collection": "simboluri-de-primavara",
+    "collections": [
+      "simboluri-de-primavara"
+    ],
+    "custom": false,
+    "materialOptions": true,
+    "image": "/images/martisoare-simboluri/martisor-brosa-ie-traditionala-lemn-natur.webp",
+    "whiteImage": "/images/martisoare-simboluri/martisor-brosa-ie-traditionala-mdf-alb.webp"
+  },
+  {
+    "id": "martisor-simbol-trifoi-ornamental",
+    "slug": "martisor-brosa-trifoi-ornamental",
+    "label": "Trifoi ornamental",
+    "message": "Trifoi ornamental",
+    "collection": "simboluri-de-primavara",
+    "collections": [
+      "simboluri-de-primavara"
+    ],
+    "custom": false,
+    "materialOptions": true,
+    "image": "/images/martisoare-simboluri/martisor-brosa-trifoi-ornamental-lemn-natur.webp",
+    "whiteImage": "/images/martisoare-simboluri/martisor-brosa-trifoi-ornamental-mdf-alb.webp"
+  },
+  {
+    "id": "martisor-simbol-trifoi-1-martie",
+    "slug": "martisor-brosa-trifoi-1-martie",
+    "label": "Trifoi „1 Martie”",
+    "message": "Trifoi „1 Martie”",
+    "collection": "simboluri-de-primavara",
+    "collections": [
+      "simboluri-de-primavara"
+    ],
+    "custom": false,
+    "materialOptions": true,
+    "image": "/images/martisoare-simboluri/martisor-brosa-trifoi-1-martie-lemn-natur.webp",
+    "whiteImage": "/images/martisoare-simboluri/martisor-brosa-trifoi-1-martie-mdf-alb.webp"
+  },
+  {
+    "id": "martisor-simbol-trifoi-floral",
+    "slug": "martisor-brosa-trifoi-floral",
+    "label": "Trifoi floral",
+    "message": "Trifoi floral",
+    "collection": "simboluri-de-primavara",
+    "collections": [
+      "simboluri-de-primavara"
+    ],
+    "custom": false,
+    "materialOptions": true,
+    "image": "/images/martisoare-simboluri/martisor-brosa-trifoi-floral-lemn-natur.webp",
+    "whiteImage": "/images/martisoare-simboluri/martisor-brosa-trifoi-floral-mdf-alb.webp"
+  },
+  {
+    "id": "martisor-simbol-potcoava-florala",
+    "slug": "martisor-brosa-potcoava-florala",
+    "label": "Potcoavă florală",
+    "message": "Potcoavă florală",
+    "collection": "simboluri-de-primavara",
+    "collections": [
+      "simboluri-de-primavara"
+    ],
+    "custom": false,
+    "materialOptions": true,
+    "image": "/images/martisoare-simboluri/martisor-brosa-potcoava-florala-lemn-natur.webp",
+    "whiteImage": "/images/martisoare-simboluri/martisor-brosa-potcoava-florala-mdf-alb.webp"
+  },
+  {
+    "id": "martisor-simbol-cosar-floral",
+    "slug": "martisor-brosa-cosar-floral",
+    "label": "Coșar cu flori",
+    "message": "Coșar cu flori",
+    "collection": "simboluri-de-primavara",
+    "collections": [
+      "simboluri-de-primavara"
+    ],
+    "custom": false,
+    "materialOptions": true,
+    "image": "/images/martisoare-simboluri/martisor-brosa-cosar-floral-lemn-natur.webp",
+    "whiteImage": "/images/martisoare-simboluri/martisor-brosa-cosar-floral-mdf-alb.webp"
   }
 ];
 const getModel=id=>MODELS.find(m=>m.id===id);

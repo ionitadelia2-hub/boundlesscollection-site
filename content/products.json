@@ -22849,5 +22849,395 @@
     "material": "",
     "min_quantity": 1,
     "mpn": ""
+  },
+  {
+    "id": "martisor-simbol-ghiocei",
+    "title": "Mărțișor broșă Ghiocei – lemn natur sau MDF alb",
+    "price": 9.9,
+    "category": "martisor",
+    "product_type": "simboluri de primavara",
+    "desc": "Un buchet de ghiocei gravați, într-un mărțișor de purtat ca broșă, pentru începutul primăverii. Face parte din colecția „Simboluri de primăvară”. Caracteristici: Material la alegere: lemn natur sau MDF alb | Model: Ghiocei | Dimensiune: aproximativ 4 cm, în funcție de model | Decor: gravură | Prindere: ac tip broșă pe spate | Mesaj pe cartonaș: Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii! | Conținut: 1 broșă, 1 cartonaș și șnur fin alb-roșu | Preț: 9,90 lei/bucată, pentru oricare dintre cele două materiale. Fotografia se schimbă în funcție de materialul ales. La lemnul natur, fibrele și nuanțele pot varia ușor; varianta MDF alb are suprafață albă și gravură în nuanțe de maro.",
+    "images": [
+      "/images/martisoare-simboluri/martisor-brosa-ghiocei-lemn-natur.webp",
+      "/images/martisoare-simboluri/martisor-brosa-ghiocei-mdf-alb.webp"
+    ],
+    "tags": [
+      "martisor",
+      "martisoare din lemn",
+      "simboluri de primavara",
+      "martisor brosa",
+      "mdf alb",
+      "martisor floral"
+    ],
+    "slug": "martisor-brosa-ghiocei",
+    "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
+    "min_quantity": 1,
+    "mpn": ""
+  },
+  {
+    "id": "martisor-simbol-inima-florala",
+    "title": "Mărțișor broșă Inimă florală – lemn natur sau MDF alb",
+    "price": 9.9,
+    "category": "martisor",
+    "product_type": "simboluri de primavara",
+    "desc": "O inimă decorată cu flori și frunze gravate, pentru un gând bun oferit de 1 sau 8 Martie. Face parte din colecția „Simboluri de primăvară”. Caracteristici: Material la alegere: lemn natur sau MDF alb | Model: Inimă florală | Dimensiune: aproximativ 4 cm, în funcție de model | Decor: gravură | Prindere: ac tip broșă pe spate | Mesaj pe cartonaș: Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii! | Conținut: 1 broșă, 1 cartonaș și șnur fin alb-roșu | Preț: 9,90 lei/bucată, pentru oricare dintre cele două materiale. Fotografia se schimbă în funcție de materialul ales. La lemnul natur, fibrele și nuanțele pot varia ușor; varianta MDF alb are suprafață albă și gravură în nuanțe de maro.",
+    "images": [
+      "/images/martisoare-simboluri/martisor-brosa-inima-florala-lemn-natur.webp",
+      "/images/martisoare-simboluri/martisor-brosa-inima-florala-mdf-alb.webp"
+    ],
+    "tags": [
+      "martisor",
+      "martisoare din lemn",
+      "simboluri de primavara",
+      "martisor brosa",
+      "mdf alb",
+      "martisor floral"
+    ],
+    "slug": "martisor-brosa-inima-florala",
+    "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
+    "min_quantity": 1,
+    "mpn": ""
+  },
+  {
+    "id": "martisor-simbol-femeie-florala",
+    "title": "Mărțișor broșă Femeie florală – lemn natur sau MDF alb",
+    "price": 9.9,
+    "category": "martisor",
+    "product_type": "simboluri de primavara",
+    "desc": "Un portret feminin în profil, încadrat de flori, într-o broșă cu siluetă ovală. Face parte din colecția „Simboluri de primăvară”. Caracteristici: Material la alegere: lemn natur sau MDF alb | Model: Femeie florală | Dimensiune: aproximativ 4 cm, în funcție de model | Decor: gravură | Prindere: ac tip broșă pe spate | Mesaj pe cartonaș: Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii! | Conținut: 1 broșă, 1 cartonaș și șnur fin alb-roșu | Preț: 9,90 lei/bucată, pentru oricare dintre cele două materiale. Fotografia se schimbă în funcție de materialul ales. La lemnul natur, fibrele și nuanțele pot varia ușor; varianta MDF alb are suprafață albă și gravură în nuanțe de maro.",
+    "images": [
+      "/images/martisoare-simboluri/martisor-brosa-femeie-florala-lemn-natur.webp",
+      "/images/martisoare-simboluri/martisor-brosa-femeie-florala-mdf-alb.webp"
+    ],
+    "tags": [
+      "martisor",
+      "martisoare din lemn",
+      "simboluri de primavara",
+      "martisor brosa",
+      "mdf alb",
+      "martisor floral"
+    ],
+    "slug": "martisor-brosa-femeie-florala",
+    "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
+    "min_quantity": 1,
+    "mpn": ""
+  },
+  {
+    "id": "martisor-simbol-lalele",
+    "title": "Mărțișor broșă Buchet de lalele – lemn natur sau MDF alb",
+    "price": 9.9,
+    "category": "martisor",
+    "product_type": "simboluri de primavara",
+    "desc": "Un buchet de lalele cu detalii gravate, oferit ca mic dar de primăvară. Face parte din colecția „Simboluri de primăvară”. Caracteristici: Material la alegere: lemn natur sau MDF alb | Model: Buchet de lalele | Dimensiune: aproximativ 4 cm, în funcție de model | Decor: gravură | Prindere: ac tip broșă pe spate | Mesaj pe cartonaș: Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii! | Conținut: 1 broșă, 1 cartonaș și șnur fin alb-roșu | Preț: 9,90 lei/bucată, pentru oricare dintre cele două materiale. Fotografia se schimbă în funcție de materialul ales. La lemnul natur, fibrele și nuanțele pot varia ușor; varianta MDF alb are suprafață albă și gravură în nuanțe de maro.",
+    "images": [
+      "/images/martisoare-simboluri/martisor-brosa-lalele-lemn-natur.webp",
+      "/images/martisoare-simboluri/martisor-brosa-lalele-mdf-alb.webp"
+    ],
+    "tags": [
+      "martisor",
+      "martisoare din lemn",
+      "simboluri de primavara",
+      "martisor brosa",
+      "mdf alb",
+      "martisor floral"
+    ],
+    "slug": "martisor-brosa-lalele",
+    "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
+    "min_quantity": 1,
+    "mpn": ""
+  },
+  {
+    "id": "martisor-simbol-fluture-floral",
+    "title": "Mărțișor broșă Fluture floral – lemn natur sau MDF alb",
+    "price": 9.9,
+    "category": "martisor",
+    "product_type": "simboluri de primavara",
+    "desc": "Un fluture cu aripi decorate cu flori și frunze, pentru un mărțișor delicat. Face parte din colecția „Simboluri de primăvară”. Caracteristici: Material la alegere: lemn natur sau MDF alb | Model: Fluture floral | Dimensiune: aproximativ 4 cm, în funcție de model | Decor: gravură | Prindere: ac tip broșă pe spate | Mesaj pe cartonaș: Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii! | Conținut: 1 broșă, 1 cartonaș și șnur fin alb-roșu | Preț: 9,90 lei/bucată, pentru oricare dintre cele două materiale. Fotografia se schimbă în funcție de materialul ales. La lemnul natur, fibrele și nuanțele pot varia ușor; varianta MDF alb are suprafață albă și gravură în nuanțe de maro.",
+    "images": [
+      "/images/martisoare-simboluri/martisor-brosa-fluture-floral-lemn-natur.webp",
+      "/images/martisoare-simboluri/martisor-brosa-fluture-floral-mdf-alb.webp"
+    ],
+    "tags": [
+      "martisor",
+      "martisoare din lemn",
+      "simboluri de primavara",
+      "martisor brosa",
+      "mdf alb",
+      "martisor floral"
+    ],
+    "slug": "martisor-brosa-fluture-floral",
+    "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
+    "min_quantity": 1,
+    "mpn": ""
+  },
+  {
+    "id": "martisor-simbol-medalion-traditional",
+    "title": "Mărțișor broșă Medalion tradițional – lemn natur sau MDF alb",
+    "price": 9.9,
+    "category": "martisor",
+    "product_type": "simboluri de primavara",
+    "desc": "Un medalion rotund cu motiv vegetal și ornamente simetrice inspirate din decorul tradițional. Face parte din colecția „Simboluri de primăvară”. Caracteristici: Material la alegere: lemn natur sau MDF alb | Model: Medalion tradițional | Dimensiune: aproximativ 4 cm, în funcție de model | Decor: gravură | Prindere: ac tip broșă pe spate | Mesaj pe cartonaș: Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii! | Conținut: 1 broșă, 1 cartonaș și șnur fin alb-roșu | Preț: 9,90 lei/bucată, pentru oricare dintre cele două materiale. Fotografia se schimbă în funcție de materialul ales. La lemnul natur, fibrele și nuanțele pot varia ușor; varianta MDF alb are suprafață albă și gravură în nuanțe de maro.",
+    "images": [
+      "/images/martisoare-simboluri/martisor-brosa-medalion-traditional-lemn-natur.webp",
+      "/images/martisoare-simboluri/martisor-brosa-medalion-traditional-mdf-alb.webp"
+    ],
+    "tags": [
+      "martisor",
+      "martisoare din lemn",
+      "simboluri de primavara",
+      "martisor brosa",
+      "mdf alb",
+      "martisor traditional"
+    ],
+    "slug": "martisor-brosa-medalion-traditional",
+    "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
+    "min_quantity": 1,
+    "mpn": ""
+  },
+  {
+    "id": "martisor-simbol-lacramioare",
+    "title": "Mărțișor broșă Lăcrămioare – lemn natur sau MDF alb",
+    "price": 9.9,
+    "category": "martisor",
+    "product_type": "simboluri de primavara",
+    "desc": "Lăcrămioare cu flori-clopoțel și frunze gravate, încadrate de un contur delicat. Face parte din colecția „Simboluri de primăvară”. Caracteristici: Material la alegere: lemn natur sau MDF alb | Model: Lăcrămioare | Dimensiune: aproximativ 4 cm, în funcție de model | Decor: gravură | Prindere: ac tip broșă pe spate | Mesaj pe cartonaș: Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii! | Conținut: 1 broșă, 1 cartonaș și șnur fin alb-roșu | Preț: 9,90 lei/bucată, pentru oricare dintre cele două materiale. Fotografia se schimbă în funcție de materialul ales. La lemnul natur, fibrele și nuanțele pot varia ușor; varianta MDF alb are suprafață albă și gravură în nuanțe de maro.",
+    "images": [
+      "/images/martisoare-simboluri/martisor-brosa-lacramioare-lemn-natur.webp",
+      "/images/martisoare-simboluri/martisor-brosa-lacramioare-mdf-alb.webp"
+    ],
+    "tags": [
+      "martisor",
+      "martisoare din lemn",
+      "simboluri de primavara",
+      "martisor brosa",
+      "mdf alb",
+      "martisor floral"
+    ],
+    "slug": "martisor-brosa-lacramioare",
+    "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
+    "min_quantity": 1,
+    "mpn": ""
+  },
+  {
+    "id": "martisor-simbol-randunica-florala",
+    "title": "Mărțișor broșă Rândunică florală – lemn natur sau MDF alb",
+    "price": 9.9,
+    "category": "martisor",
+    "product_type": "simboluri de primavara",
+    "desc": "O rândunică în zbor, cu detalii florale și o crenguță, într-un mic dar de primăvară. Face parte din colecția „Simboluri de primăvară”. Caracteristici: Material la alegere: lemn natur sau MDF alb | Model: Rândunică florală | Dimensiune: aproximativ 4 cm, în funcție de model | Decor: gravură | Prindere: ac tip broșă pe spate | Mesaj pe cartonaș: Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii! | Conținut: 1 broșă, 1 cartonaș și șnur fin alb-roșu | Preț: 9,90 lei/bucată, pentru oricare dintre cele două materiale. Fotografia se schimbă în funcție de materialul ales. La lemnul natur, fibrele și nuanțele pot varia ușor; varianta MDF alb are suprafață albă și gravură în nuanțe de maro.",
+    "images": [
+      "/images/martisoare-simboluri/martisor-brosa-randunica-florala-lemn-natur.webp",
+      "/images/martisoare-simboluri/martisor-brosa-randunica-florala-mdf-alb.webp"
+    ],
+    "tags": [
+      "martisor",
+      "martisoare din lemn",
+      "simboluri de primavara",
+      "martisor brosa",
+      "mdf alb",
+      "martisor floral"
+    ],
+    "slug": "martisor-brosa-randunica-florala",
+    "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
+    "min_quantity": 1,
+    "mpn": ""
+  },
+  {
+    "id": "martisor-simbol-carte-florala",
+    "title": "Mărțișor broșă Carte cu flori – lemn natur sau MDF alb",
+    "price": 9.9,
+    "category": "martisor",
+    "product_type": "simboluri de primavara",
+    "desc": "O carte deschisă din care se înalță flori gravate: un mărțișor potrivit pentru iubitoarele de lectură, educatoare, învățătoare sau profesoare. Face parte din colecția „Simboluri de primăvară”. Caracteristici: Material la alegere: lemn natur sau MDF alb | Model: Carte cu flori | Dimensiune: aproximativ 4 cm, în funcție de model | Decor: gravură | Prindere: ac tip broșă pe spate | Mesaj pe cartonaș: Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii! | Conținut: 1 broșă, 1 cartonaș și șnur fin alb-roșu | Preț: 9,90 lei/bucată, pentru oricare dintre cele două materiale. Fotografia se schimbă în funcție de materialul ales. La lemnul natur, fibrele și nuanțele pot varia ușor; varianta MDF alb are suprafață albă și gravură în nuanțe de maro.",
+    "images": [
+      "/images/martisoare-simboluri/martisor-brosa-carte-florala-lemn-natur.webp",
+      "/images/martisoare-simboluri/martisor-brosa-carte-florala-mdf-alb.webp"
+    ],
+    "tags": [
+      "martisor",
+      "martisoare din lemn",
+      "simboluri de primavara",
+      "martisor brosa",
+      "mdf alb",
+      "martisor floral"
+    ],
+    "slug": "martisor-brosa-carte-florala",
+    "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
+    "min_quantity": 1,
+    "mpn": ""
+  },
+  {
+    "id": "martisor-simbol-ie-traditionala",
+    "title": "Mărțișor broșă Ie tradițională – lemn natur sau MDF alb",
+    "price": 9.9,
+    "category": "martisor",
+    "product_type": "simboluri de primavara",
+    "desc": "O broșă în formă de ie românească, decorată cu motive florale și geometrice gravate. Face parte din colecția „Simboluri de primăvară”. Caracteristici: Material la alegere: lemn natur sau MDF alb | Model: Ie tradițională | Dimensiune: aproximativ 4 cm, în funcție de model | Decor: gravură | Prindere: ac tip broșă pe spate | Mesaj pe cartonaș: Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii! | Conținut: 1 broșă, 1 cartonaș și șnur fin alb-roșu | Preț: 9,90 lei/bucată, pentru oricare dintre cele două materiale. Fotografia se schimbă în funcție de materialul ales. La lemnul natur, fibrele și nuanțele pot varia ușor; varianta MDF alb are suprafață albă și gravură în nuanțe de maro.",
+    "images": [
+      "/images/martisoare-simboluri/martisor-brosa-ie-traditionala-lemn-natur.webp",
+      "/images/martisoare-simboluri/martisor-brosa-ie-traditionala-mdf-alb.webp"
+    ],
+    "tags": [
+      "martisor",
+      "martisoare din lemn",
+      "simboluri de primavara",
+      "martisor brosa",
+      "mdf alb",
+      "martisor traditional"
+    ],
+    "slug": "martisor-brosa-ie-traditionala",
+    "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
+    "min_quantity": 1,
+    "mpn": ""
+  },
+  {
+    "id": "martisor-simbol-trifoi-ornamental",
+    "title": "Mărțișor broșă Trifoi ornamental – lemn natur sau MDF alb",
+    "price": 9.9,
+    "category": "martisor",
+    "product_type": "simboluri de primavara",
+    "desc": "Un trifoi cu patru foi, decorat cu motive vegetale ornamentale, pentru o urare de noroc. Face parte din colecția „Simboluri de primăvară”. Caracteristici: Material la alegere: lemn natur sau MDF alb | Model: Trifoi ornamental | Dimensiune: aproximativ 4 cm, în funcție de model | Decor: gravură | Prindere: ac tip broșă pe spate | Mesaj pe cartonaș: Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii! | Conținut: 1 broșă, 1 cartonaș și șnur fin alb-roșu | Preț: 9,90 lei/bucată, pentru oricare dintre cele două materiale. Fotografia se schimbă în funcție de materialul ales. La lemnul natur, fibrele și nuanțele pot varia ușor; varianta MDF alb are suprafață albă și gravură în nuanțe de maro.",
+    "images": [
+      "/images/martisoare-simboluri/martisor-brosa-trifoi-ornamental-lemn-natur.webp",
+      "/images/martisoare-simboluri/martisor-brosa-trifoi-ornamental-mdf-alb.webp"
+    ],
+    "tags": [
+      "martisor",
+      "martisoare din lemn",
+      "simboluri de primavara",
+      "martisor brosa",
+      "mdf alb",
+      "martisor floral"
+    ],
+    "slug": "martisor-brosa-trifoi-ornamental",
+    "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
+    "min_quantity": 1,
+    "mpn": ""
+  },
+  {
+    "id": "martisor-simbol-trifoi-1-martie",
+    "title": "Mărțișor broșă Trifoi „1 Martie” – lemn natur sau MDF alb",
+    "price": 9.9,
+    "category": "martisor",
+    "product_type": "simboluri de primavara",
+    "desc": "Un trifoi cu patru foi și decor floral, cu mesajul „1 Martie” gravat în centru. Face parte din colecția „Simboluri de primăvară”. Caracteristici: Material la alegere: lemn natur sau MDF alb | Model: Trifoi „1 Martie” | Dimensiune: aproximativ 4 cm, în funcție de model | Decor: gravură | Prindere: ac tip broșă pe spate | Mesaj pe cartonaș: Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii! | Conținut: 1 broșă, 1 cartonaș și șnur fin alb-roșu | Preț: 9,90 lei/bucată, pentru oricare dintre cele două materiale. Fotografia se schimbă în funcție de materialul ales. La lemnul natur, fibrele și nuanțele pot varia ușor; varianta MDF alb are suprafață albă și gravură în nuanțe de maro.",
+    "images": [
+      "/images/martisoare-simboluri/martisor-brosa-trifoi-1-martie-lemn-natur.webp",
+      "/images/martisoare-simboluri/martisor-brosa-trifoi-1-martie-mdf-alb.webp"
+    ],
+    "tags": [
+      "martisor",
+      "martisoare din lemn",
+      "simboluri de primavara",
+      "martisor brosa",
+      "mdf alb",
+      "martisor floral"
+    ],
+    "slug": "martisor-brosa-trifoi-1-martie",
+    "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
+    "min_quantity": 1,
+    "mpn": ""
+  },
+  {
+    "id": "martisor-simbol-trifoi-floral",
+    "title": "Mărțișor broșă Trifoi floral – lemn natur sau MDF alb",
+    "price": 9.9,
+    "category": "martisor",
+    "product_type": "simboluri de primavara",
+    "desc": "Un trifoi cu patru foi, flori și frunze gravate, pentru un dar simbolic de primăvară. Face parte din colecția „Simboluri de primăvară”. Caracteristici: Material la alegere: lemn natur sau MDF alb | Model: Trifoi floral | Dimensiune: aproximativ 4 cm, în funcție de model | Decor: gravură | Prindere: ac tip broșă pe spate | Mesaj pe cartonaș: Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii! | Conținut: 1 broșă, 1 cartonaș și șnur fin alb-roșu | Preț: 9,90 lei/bucată, pentru oricare dintre cele două materiale. Fotografia se schimbă în funcție de materialul ales. La lemnul natur, fibrele și nuanțele pot varia ușor; varianta MDF alb are suprafață albă și gravură în nuanțe de maro.",
+    "images": [
+      "/images/martisoare-simboluri/martisor-brosa-trifoi-floral-lemn-natur.webp",
+      "/images/martisoare-simboluri/martisor-brosa-trifoi-floral-mdf-alb.webp"
+    ],
+    "tags": [
+      "martisor",
+      "martisoare din lemn",
+      "simboluri de primavara",
+      "martisor brosa",
+      "mdf alb",
+      "martisor floral"
+    ],
+    "slug": "martisor-brosa-trifoi-floral",
+    "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
+    "min_quantity": 1,
+    "mpn": ""
+  },
+  {
+    "id": "martisor-simbol-potcoava-florala",
+    "title": "Mărțișor broșă Potcoavă florală – lemn natur sau MDF alb",
+    "price": 9.9,
+    "category": "martisor",
+    "product_type": "simboluri de primavara",
+    "desc": "O potcoavă decorată cu flori gravate, un simbol de noroc oferit de Mărțișor. Face parte din colecția „Simboluri de primăvară”. Caracteristici: Material la alegere: lemn natur sau MDF alb | Model: Potcoavă florală | Dimensiune: aproximativ 4 cm, în funcție de model | Decor: gravură | Prindere: ac tip broșă pe spate | Mesaj pe cartonaș: Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii! | Conținut: 1 broșă, 1 cartonaș și șnur fin alb-roșu | Preț: 9,90 lei/bucată, pentru oricare dintre cele două materiale. Fotografia se schimbă în funcție de materialul ales. La lemnul natur, fibrele și nuanțele pot varia ușor; varianta MDF alb are suprafață albă și gravură în nuanțe de maro.",
+    "images": [
+      "/images/martisoare-simboluri/martisor-brosa-potcoava-florala-lemn-natur.webp",
+      "/images/martisoare-simboluri/martisor-brosa-potcoava-florala-mdf-alb.webp"
+    ],
+    "tags": [
+      "martisor",
+      "martisoare din lemn",
+      "simboluri de primavara",
+      "martisor brosa",
+      "mdf alb",
+      "martisor floral"
+    ],
+    "slug": "martisor-brosa-potcoava-florala",
+    "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
+    "min_quantity": 1,
+    "mpn": ""
+  },
+  {
+    "id": "martisor-simbol-cosar-floral",
+    "title": "Mărțișor broșă Coșar cu flori – lemn natur sau MDF alb",
+    "price": 9.9,
+    "category": "martisor",
+    "product_type": "simboluri de primavara",
+    "desc": "Un coșar cu joben, scară și detalii florale, într-un mărțișor cu simbol de noroc. Face parte din colecția „Simboluri de primăvară”. Caracteristici: Material la alegere: lemn natur sau MDF alb | Model: Coșar cu flori | Dimensiune: aproximativ 4 cm, în funcție de model | Decor: gravură | Prindere: ac tip broșă pe spate | Mesaj pe cartonaș: Un mic dar de primăvară, cu gânduri bune, noroc și multe bucurii! | Conținut: 1 broșă, 1 cartonaș și șnur fin alb-roșu | Preț: 9,90 lei/bucată, pentru oricare dintre cele două materiale. Fotografia se schimbă în funcție de materialul ales. La lemnul natur, fibrele și nuanțele pot varia ușor; varianta MDF alb are suprafață albă și gravură în nuanțe de maro.",
+    "images": [
+      "/images/martisoare-simboluri/martisor-brosa-cosar-floral-lemn-natur.webp",
+      "/images/martisoare-simboluri/martisor-brosa-cosar-floral-mdf-alb.webp"
+    ],
+    "tags": [
+      "martisor",
+      "martisoare din lemn",
+      "simboluri de primavara",
+      "martisor brosa",
+      "mdf alb",
+      "martisor floral"
+    ],
+    "slug": "martisor-brosa-cosar-floral",
+    "google_product_category": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
+    "material": "Lemn natur / MDF alb",
+    "heart_material_options": true,
+    "min_quantity": 1,
+    "mpn": ""
   }
 ]

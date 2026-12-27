@@ -2,7 +2,7 @@
 const {MODELS}=require('./heart-martisor-catalog.js');
 function modelFor(id){
   const base=String(id||'').replace(/-cartonas-personalizat$/,'');
-  return MODELS.find(m=>m.id===base&&m.id.startsWith('martisor-inima-'));
+  return MODELS.find(m=>m.id===base&&(m.id.startsWith('martisor-inima-')||m.materialOptions===true));
 }
 function isHeart(id){return Boolean(modelFor(id));}
 function expandHeartMaterialVariants(product){
