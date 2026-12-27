@@ -786,8 +786,8 @@ const MODELS=[
     ],
     "custom": false,
     "materialOptions": true,
-    "image": "/images/martisoare-simboluri/martisor-brosa-ghiocei-lemn-natur.webp",
-    "whiteImage": "/images/martisoare-simboluri/martisor-brosa-ghiocei-mdf-alb.webp"
+    "image": "/images/martisoare-simboluri/martisor-brosa-ghiocei-lemn-natur-snur-fin.webp",
+    "whiteImage": "/images/martisoare-simboluri/martisor-brosa-ghiocei-mdf-alb-snur-fin.webp"
   },
   {
     "id": "martisor-simbol-inima-florala",
@@ -800,8 +800,8 @@ const MODELS=[
     ],
     "custom": false,
     "materialOptions": true,
-    "image": "/images/martisoare-simboluri/martisor-brosa-inima-florala-lemn-natur.webp",
-    "whiteImage": "/images/martisoare-simboluri/martisor-brosa-inima-florala-mdf-alb.webp"
+    "image": "/images/martisoare-simboluri/martisor-brosa-inima-florala-lemn-natur-snur-fin.webp",
+    "whiteImage": "/images/martisoare-simboluri/martisor-brosa-inima-florala-mdf-alb-snur-fin.webp"
   },
   {
     "id": "martisor-simbol-femeie-florala",
@@ -814,8 +814,8 @@ const MODELS=[
     ],
     "custom": false,
     "materialOptions": true,
-    "image": "/images/martisoare-simboluri/martisor-brosa-femeie-florala-lemn-natur.webp",
-    "whiteImage": "/images/martisoare-simboluri/martisor-brosa-femeie-florala-mdf-alb.webp"
+    "image": "/images/martisoare-simboluri/martisor-brosa-femeie-florala-lemn-natur-snur-fin.webp",
+    "whiteImage": "/images/martisoare-simboluri/martisor-brosa-femeie-florala-mdf-alb-snur-fin.webp"
   },
   {
     "id": "martisor-simbol-lalele",
@@ -828,8 +828,8 @@ const MODELS=[
     ],
     "custom": false,
     "materialOptions": true,
-    "image": "/images/martisoare-simboluri/martisor-brosa-lalele-lemn-natur.webp",
-    "whiteImage": "/images/martisoare-simboluri/martisor-brosa-lalele-mdf-alb.webp"
+    "image": "/images/martisoare-simboluri/martisor-brosa-lalele-lemn-natur-snur-fin.webp",
+    "whiteImage": "/images/martisoare-simboluri/martisor-brosa-lalele-mdf-alb-snur-fin.webp"
   },
   {
     "id": "martisor-simbol-fluture-floral",
@@ -842,8 +842,8 @@ const MODELS=[
     ],
     "custom": false,
     "materialOptions": true,
-    "image": "/images/martisoare-simboluri/martisor-brosa-fluture-floral-lemn-natur.webp",
-    "whiteImage": "/images/martisoare-simboluri/martisor-brosa-fluture-floral-mdf-alb.webp"
+    "image": "/images/martisoare-simboluri/martisor-brosa-fluture-floral-lemn-natur-snur-fin.webp",
+    "whiteImage": "/images/martisoare-simboluri/martisor-brosa-fluture-floral-mdf-alb-snur-fin.webp"
   },
   {
     "id": "martisor-simbol-medalion-traditional",
@@ -856,8 +856,8 @@ const MODELS=[
     ],
     "custom": false,
     "materialOptions": true,
-    "image": "/images/martisoare-simboluri/martisor-brosa-medalion-traditional-lemn-natur.webp",
-    "whiteImage": "/images/martisoare-simboluri/martisor-brosa-medalion-traditional-mdf-alb.webp"
+    "image": "/images/martisoare-simboluri/martisor-brosa-medalion-traditional-lemn-natur-snur-fin.webp",
+    "whiteImage": "/images/martisoare-simboluri/martisor-brosa-medalion-traditional-mdf-alb-snur-fin.webp"
   },
   {
     "id": "martisor-simbol-lacramioare",
@@ -870,8 +870,8 @@ const MODELS=[
     ],
     "custom": false,
     "materialOptions": true,
-    "image": "/images/martisoare-simboluri/martisor-brosa-lacramioare-lemn-natur.webp",
-    "whiteImage": "/images/martisoare-simboluri/martisor-brosa-lacramioare-mdf-alb.webp"
+    "image": "/images/martisoare-simboluri/martisor-brosa-lacramioare-lemn-natur-snur-fin.webp",
+    "whiteImage": "/images/martisoare-simboluri/martisor-brosa-lacramioare-mdf-alb-snur-fin.webp"
   },
   {
     "id": "martisor-simbol-randunica-florala",
@@ -884,8 +884,8 @@ const MODELS=[
     ],
     "custom": false,
     "materialOptions": true,
-    "image": "/images/martisoare-simboluri/martisor-brosa-randunica-florala-lemn-natur.webp",
-    "whiteImage": "/images/martisoare-simboluri/martisor-brosa-randunica-florala-mdf-alb.webp"
+    "image": "/images/martisoare-simboluri/martisor-brosa-randunica-florala-lemn-natur-snur-fin.webp",
+    "whiteImage": "/images/martisoare-simboluri/martisor-brosa-randunica-florala-mdf-alb-snur-fin.webp"
   },
   {
     "id": "martisor-simbol-carte-florala",
@@ -898,8 +898,8 @@ const MODELS=[
     ],
     "custom": false,
     "materialOptions": true,
-    "image": "/images/martisoare-simboluri/martisor-brosa-carte-florala-lemn-natur.webp",
-    "whiteImage": "/images/martisoare-simboluri/martisor-brosa-carte-florala-mdf-alb.webp"
+    "image": "/images/martisoare-simboluri/martisor-brosa-carte-florala-lemn-natur-snur-fin.webp",
+    "whiteImage": "/images/martisoare-simboluri/martisor-brosa-carte-florala-mdf-alb-snur-fin.webp"
   },
   {
     "id": "martisor-simbol-ie-traditionala",
@@ -912,8 +912,8 @@ const MODELS=[
     ],
     "custom": false,
     "materialOptions": true,
-    "image": "/images/martisoare-simboluri/martisor-brosa-ie-traditionala-lemn-natur.webp",
-    "whiteImage": "/images/martisoare-simboluri/martisor-brosa-ie-traditionala-mdf-alb.webp"
+    "image": "/images/martisoare-simboluri/martisor-brosa-ie-traditionala-lemn-natur-snur-fin.webp",
+    "whiteImage": "/images/martisoare-simboluri/martisor-brosa-ie-traditionala-mdf-alb-snur-fin.webp"
   },
   {
     "id": "martisor-simbol-trifoi-ornamental",
@@ -926,8 +926,8 @@ const MODELS=[
     ],
     "custom": false,
     "materialOptions": true,
-    "image": "/images/martisoare-simboluri/martisor-brosa-trifoi-ornamental-lemn-natur.webp",
-    "whiteImage": "/images/martisoare-simboluri/martisor-brosa-trifoi-ornamental-mdf-alb.webp"
+    "image": "/images/martisoare-simboluri/martisor-brosa-trifoi-ornamental-lemn-natur-snur-fin.webp",
+    "whiteImage": "/images/martisoare-simboluri/martisor-brosa-trifoi-ornamental-mdf-alb-snur-fin.webp"
   },
   {
     "id": "martisor-simbol-trifoi-1-martie",
@@ -940,8 +940,8 @@ const MODELS=[
     ],
     "custom": false,
     "materialOptions": true,
-    "image": "/images/martisoare-simboluri/martisor-brosa-trifoi-1-martie-lemn-natur.webp",
-    "whiteImage": "/images/martisoare-simboluri/martisor-brosa-trifoi-1-martie-mdf-alb.webp"
+    "image": "/images/martisoare-simboluri/martisor-brosa-trifoi-1-martie-lemn-natur-snur-fin.webp",
+    "whiteImage": "/images/martisoare-simboluri/martisor-brosa-trifoi-1-martie-mdf-alb-snur-fin.webp"
   },
   {
     "id": "martisor-simbol-trifoi-floral",
@@ -954,8 +954,8 @@ const MODELS=[
     ],
     "custom": false,
     "materialOptions": true,
-    "image": "/images/martisoare-simboluri/martisor-brosa-trifoi-floral-lemn-natur.webp",
-    "whiteImage": "/images/martisoare-simboluri/martisor-brosa-trifoi-floral-mdf-alb.webp"
+    "image": "/images/martisoare-simboluri/martisor-brosa-trifoi-floral-lemn-natur-snur-fin.webp",
+    "whiteImage": "/images/martisoare-simboluri/martisor-brosa-trifoi-floral-mdf-alb-snur-fin.webp"
   },
   {
     "id": "martisor-simbol-potcoava-florala",
@@ -968,8 +968,8 @@ const MODELS=[
     ],
     "custom": false,
     "materialOptions": true,
-    "image": "/images/martisoare-simboluri/martisor-brosa-potcoava-florala-lemn-natur.webp",
-    "whiteImage": "/images/martisoare-simboluri/martisor-brosa-potcoava-florala-mdf-alb.webp"
+    "image": "/images/martisoare-simboluri/martisor-brosa-potcoava-florala-lemn-natur-snur-fin.webp",
+    "whiteImage": "/images/martisoare-simboluri/martisor-brosa-potcoava-florala-mdf-alb-snur-fin.webp"
   },
   {
     "id": "martisor-simbol-cosar-floral",
@@ -982,8 +982,8 @@ const MODELS=[
     ],
     "custom": false,
     "materialOptions": true,
-    "image": "/images/martisoare-simboluri/martisor-brosa-cosar-floral-lemn-natur.webp",
-    "whiteImage": "/images/martisoare-simboluri/martisor-brosa-cosar-floral-mdf-alb.webp"
+    "image": "/images/martisoare-simboluri/martisor-brosa-cosar-floral-lemn-natur-snur-fin.webp",
+    "whiteImage": "/images/martisoare-simboluri/martisor-brosa-cosar-floral-mdf-alb-snur-fin.webp"
   }
 ];
 const getModel=id=>MODELS.find(m=>m.id===id);
