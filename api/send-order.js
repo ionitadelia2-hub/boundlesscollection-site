@@ -147,7 +147,7 @@ for (const [orderProductIndex, item] of products.entries()) {
     id: product.id,
     scent: fragrance?.id || "",
     title: product.title + (fragrance ? " — Aromă: " + fragrance.label : "") + (theme ? " — tematică: " + theme : "") + (productName ? " — " + (product.personalization_label || "Nume") + ": " + productName : ""),
-    price: product.price,
+    price: blankHearts.priceForVariant(product.id,quantity,product.price),
     quantity,
     image: isCaricature ? caricatureImagesByTheme.get(theme) : product.images?.[0] || ""
   });

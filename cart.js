@@ -21,13 +21,14 @@ function getCart() {
             item.price >= 0 &&
             Number.isSafeInteger(item.quantity) &&
             item.quantity > 0
-        );
+        ).map(item=>globalThis.BlankHearts?BlankHearts.repriceItem(item):item);
     } catch {
         return [];
     }
 }
 
 function saveCart(cart) {
+    if(globalThis.BlankHearts)cart=cart.map(BlankHearts.repriceItem);
     localStorage.setItem("boundless_cart", JSON.stringify(cart));
     updateCartIconCount();
 }
@@ -110,6 +111,11 @@ const image = rawImage
         let cart = getCart();
         const existingIndex = cart.findIndex(item => item.id === id && (item.theme || "") === chosenTheme && (item.personalization || "") === personalization && (item.photoUploadKey || "") === photoUploadKey && (item.scent || "") === scent);
 
+        const isBulkBlank=globalThis.BlankHearts?.basePriceForVariant(id)!=null;
+        if(isBulkBlank&&selectedQuantity+(existingIndex>-1?cart[existingIndex].quantity:0)>10000){
+            window.alert("Cantitatea maximă pentru o variantă este de 10.000 bucăți.");
+            return;
+        }
         if (existingIndex > -1) {
 
             // Actualizăm datele variantei dacă produsul exista deja în coș.
@@ -146,7 +152,8 @@ const image = rawImage
 
         saveCart(cart);
 
-        showCartConfirmation({ title, image, price, quantity: selectedQuantity }, btn);
+        const merged=cart[existingIndex>-1?existingIndex:cart.length-1];
+        showCartConfirmation(isBulkBlank?BlankHearts.repriceItem(merged):{ title, image, price, quantity: selectedQuantity }, btn);
     });
 }
 
