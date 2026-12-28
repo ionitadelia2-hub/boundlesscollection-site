@@ -881,7 +881,7 @@ ${prod.id === BUTTERFLY_ID ? `
   ${blankHearts.isBlankHeart(prod.id) ? `
   <form id="blankHeartOptions" data-variants="${esc(JSON.stringify(blankHearts.expandBlankVariants(prod)))}" style="text-align:left;margin:20px 0">
     <label for="blankHeartMaterial" style="display:block;font-weight:600;margin-bottom:8px">Material</label>
-    <select id="blankHeartMaterial" style="box-sizing:border-box;width:100%;padding:12px;border:1px solid #cdbdc2;border-radius:8px">${blankHearts.MATERIALS.map(m=>`<option value="${m.key}">${m.label}</option>`).join('')}</select>
+    <select id="blankHeartMaterial" style="box-sizing:border-box;width:100%;padding:12px;border:1px solid #cdbdc2;border-radius:8px">${blankHearts.materialsFor(prod.id).map(m=>`<option value="${m.key}">${m.label}</option>`).join('')}</select>
     <label for="blankHeartSize" style="display:block;font-weight:600;margin:18px 0 8px">Dimensiune (lățime × înălțime)</label>
     <select id="blankHeartSize" style="box-sizing:border-box;width:100%;padding:12px;border:1px solid #cdbdc2;border-radius:8px">${blankHearts.sizesFor(prod.id).map(s=>`<option value="${s.height}" ${s.height===6?'selected':''}>${s.width} × ${s.height} cm — ${s.price.toFixed(2).replace('.',',')} lei/buc.</option>`).join('')}</select>
     <p id="blankHeartSummary" role="status" aria-live="polite"></p>
@@ -1206,12 +1206,12 @@ ${prod.id === WOODEN_TREE_ID ? '<input type="hidden" id="productQuantity" value=
     <small>Realizat cu pasiune ✨</small>
   </div></footer>
 
-  ${blankHearts.isBlankHeart(prod.id) ? '<script src="/blank-heart-variants.js?v=bulk3" defer></script>' : ''}
+  ${blankHearts.isBlankHeart(prod.id) ? '<script src="/blank-heart-variants.js?v=lux1" defer></script>' : ''}
   <script src="/cart.js?v=bulk1" defer></script>
   ${heartModel ? '<script src="/heart-martisor-options.js" defer></script>' : ''}
   ${prod.id === BOW_MARTISOR_ID ? '<script src="/bow-martisor-options.js" defer></script>' : ''}
   ${prod.id === businessCards.ID ? '<script src="/business-card-personalization.js" defer></script><script src="/business-card-upload.js" defer></script>' : ''}
-  ${blankHearts.isBlankHeart(prod.id) ? '<script src="/blank-heart-options.js?v=bulk2" defer></script>' : ''}
+  ${blankHearts.isBlankHeart(prod.id) ? '<script src="/blank-heart-options.js?v=lux1" defer></script>' : ''}
   ${prod.id === partySets.ID ? '<script src="/party-set-variants.js" defer></script><script src="/party-set-options.js" defer></script>' : ''}
   ${prod.id === WAX_TREE_ID ? '<script src="/wax-tree-color-options.js" defer></script>' : ''}
   ${prod.id === WAX_GIFT_BOX_ID ? '<script src="/wax-gift-box-options.js" defer></script>' : ''}

@@ -14,7 +14,7 @@
   const unit=BlankHearts.discountedPrice(v.price,qty);
   button.disabled=false;if(price)price.textContent=money.format(unit)+' lei / buc.';
   form.querySelectorAll('[data-bulk-min]').forEach(cell=>{cell.textContent=money.format(BlankHearts.discountedPrice(v.price,Number(cell.dataset.bulkMin)))+' lei';});
-  summary.textContent='Dimensiune: aprox. '+v.blank_width+' × '+v.blank_height+' cm (lățime × înălțime). '+(v.blank_material==='lemn-natur'?'Imaginea variantei din lemn natur este orientativă.':'Model realizat în atelier, pe MDF alb.');
+  summary.textContent='Dimensiune: aprox. '+v.blank_width+' × '+v.blank_height+' cm (lățime × înălțime). '+(v.blank_material==='lemn-natur'?'Imaginea variantei din lemn natur este orientativă.':v.blank_luxury?'MDF alb. Imaginea este o prezentare digitală orientativă.':'Model realizat în atelier, pe MDF alb.');
   if(lastMaterial!==material.value){document.querySelectorAll('.g-thumb')[material.value==='mdf-alb'?0:1]?.click();lastMaterial=material.value;}
  }
  quantity?.addEventListener('input',update);quantity?.addEventListener('change',update);document.querySelector('.quantity-minus')?.addEventListener('click',update);document.querySelector('.quantity-plus')?.addEventListener('click',update);
