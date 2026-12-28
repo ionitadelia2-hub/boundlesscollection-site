@@ -706,12 +706,13 @@ if (PAGE_FILTER === 'stickere oglinda') {
       PRODUCTS = Array.isArray(data)
         ? data.filter(p => !p.paper_weight || p.paper_weight === 200).flatMap(p => {
             if(PAGE_FILTER !== 'blankuri din lemn' || !Array.isArray(p.blank_messages) || !p.blank_messages.length) return [p];
+            const shape=String(p.title).match(/^Blank (.+?) Luxury/i)?.[1] || 'decorativ';
             return p.blank_messages.map(m => ({
               ...p, id: p.id+'-catalog-'+m.key, blankMessage: m.key,
-              title: m.label+' – Blank fluture Luxury, MDF alb',
-              desc: 'Blank fluture Luxury pentru mărțișor, MDF alb, cu mesaj gravat „'+m.label+'”. Spațiu liber pentru flori uscate sau accesorii handmade.',
+              title: m.label+' – Blank '+shape+' Luxury, MDF alb',
+              desc: 'Blank '+shape+' Luxury pentru mărțișor, MDF alb, cu mesaj gravat „'+m.label+'”. Spațiu liber pentru flori uscate sau accesorii handmade.',
               images:[m.image],
-              tags:['blankuri din lemn','blankuri MDF','blank mărțișor','fluture','gravură laser','Luxury',m.label]
+              tags:['blankuri din lemn','blankuri MDF','blank mărțișor',shape,'gravură laser','Luxury',m.label]
             }));
           }).map((p) => {
             const tags = Array.isArray(p.tags) ? p.tags : [];
