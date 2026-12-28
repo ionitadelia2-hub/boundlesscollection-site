@@ -880,6 +880,8 @@ ${prod.id === BUTTERFLY_ID ? `
   </form>` : ""}
   ${blankHearts.isBlankHeart(prod.id) ? `
   <form id="blankHeartOptions" data-variants="${esc(JSON.stringify(blankHearts.expandBlankVariants(prod)))}" style="text-align:left;margin:20px 0">
+    ${blankHearts.messagesFor(prod.id).length?`<label for="blankHeartMessage" style="display:block;font-weight:600;margin-bottom:8px">Mesaj gravat</label>
+    <select id="blankHeartMessage" style="box-sizing:border-box;width:100%;padding:12px;border:1px solid #cdbdc2;border-radius:8px;margin-bottom:18px">${blankHearts.messagesFor(prod.id).map(m=>`<option value="${m.key}">${esc(m.label)}</option>`).join('')}</select>`:""}
     <label for="blankHeartMaterial" style="display:block;font-weight:600;margin-bottom:8px">Material</label>
     <select id="blankHeartMaterial" style="box-sizing:border-box;width:100%;padding:12px;border:1px solid #cdbdc2;border-radius:8px">${blankHearts.materialsFor(prod.id).map(m=>`<option value="${m.key}">${m.label}</option>`).join('')}</select>
     <label for="blankHeartSize" style="display:block;font-weight:600;margin:18px 0 8px">Dimensiune (lățime × înălțime)</label>
@@ -887,7 +889,7 @@ ${prod.id === BUTTERFLY_ID ? `
     <p id="blankHeartSummary" role="status" aria-live="polite"></p>
     <div style="background:#fff8fa;border:1px solid #edd5df;border-radius:12px;padding:14px;margin:12px 0">
       <strong>Reduceri la cantitate</strong>
-      <p style="font-size:.9rem;margin:6px 0">Pentru aceeași variantă de material și dimensiune. Prețurile sunt per bucată.</p>
+      <p style="font-size:.9rem;margin:6px 0">Pentru aceeași variantă de material și dimensiune${blankHearts.messagesFor(prod.id).length?' și același mesaj':''}. Prețurile sunt per bucată.</p>
       <table style="width:100%;border-collapse:collapse;font-size:.9rem"><thead><tr><th scope="col" style="text-align:left;padding:5px 0">Cantitate</th><th scope="col">Reducere</th><th scope="col" style="text-align:right">Preț/buc.</th></tr></thead><tbody>${blankHearts.BULK_TIERS.map(t=>`<tr><td style="padding:5px 0;border-top:1px solid #edd5df">${t.min}+ buc.</td><td style="text-align:center;border-top:1px solid #edd5df">−${t.percent}%</td><td data-bulk-min="${t.min}" style="text-align:right;border-top:1px solid #edd5df">${blankHearts.discountedPrice(blankHearts.sizesFor(prod.id).find(s=>s.height===6).price,t.min).toFixed(2).replace('.',',')} lei</td></tr>`).join('')}</tbody></table>
     </div>
     <p><strong>Blank gravat, fără flori uscate, șnur sau alte accesorii.</strong></p>
@@ -1206,12 +1208,12 @@ ${prod.id === WOODEN_TREE_ID ? '<input type="hidden" id="productQuantity" value=
     <small>Realizat cu pasiune ✨</small>
   </div></footer>
 
-  ${blankHearts.isBlankHeart(prod.id) ? '<script src="/blank-heart-variants.js?v=lux1" defer></script>' : ''}
+  ${blankHearts.isBlankHeart(prod.id) ? '<script src="/blank-heart-variants.js?v=msg1" defer></script>' : ''}
   <script src="/cart.js?v=bulk1" defer></script>
   ${heartModel ? '<script src="/heart-martisor-options.js" defer></script>' : ''}
   ${prod.id === BOW_MARTISOR_ID ? '<script src="/bow-martisor-options.js" defer></script>' : ''}
   ${prod.id === businessCards.ID ? '<script src="/business-card-personalization.js" defer></script><script src="/business-card-upload.js" defer></script>' : ''}
-  ${blankHearts.isBlankHeart(prod.id) ? '<script src="/blank-heart-options.js?v=lux1" defer></script>' : ''}
+  ${blankHearts.isBlankHeart(prod.id) ? '<script src="/blank-heart-options.js?v=msg1" defer></script>' : ''}
   ${prod.id === partySets.ID ? '<script src="/party-set-variants.js" defer></script><script src="/party-set-options.js" defer></script>' : ''}
   ${prod.id === WAX_TREE_ID ? '<script src="/wax-tree-color-options.js" defer></script>' : ''}
   ${prod.id === WAX_GIFT_BOX_ID ? '<script src="/wax-gift-box-options.js" defer></script>' : ''}

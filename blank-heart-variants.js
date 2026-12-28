@@ -98,6 +98,90 @@ const LUXURY={
   ]
  }
 };
+const BUTTERFLY_ID="blank-luxury-fluture-primavara";
+const BUTTERFLY_MESSAGES=[
+  {
+    "key": "primavara",
+    "label": "O primăvară frumoasă!",
+    "image": "/images/blankuri/luxury-fluture-primavara-mdf-alb.webp"
+  },
+  {
+    "key": "mama",
+    "label": "Cea mai bună mamă!",
+    "image": "/images/blankuri/luxury-fluture-mama-mdf-alb.webp"
+  },
+  {
+    "key": "bunica",
+    "label": "Cea mai bună bunică!",
+    "image": "/images/blankuri/luxury-fluture-bunica-mdf-alb.webp"
+  },
+  {
+    "key": "invatatoare",
+    "label": "Cea mai bună învățătoare!",
+    "image": "/images/blankuri/luxury-fluture-invatatoare-mdf-alb.webp"
+  },
+  {
+    "key": "educatoare",
+    "label": "Cea mai bună educatoare!",
+    "image": "/images/blankuri/luxury-fluture-educatoare-mdf-alb.webp"
+  },
+  {
+    "key": "profesoara",
+    "label": "Cea mai bună profesoară!",
+    "image": "/images/blankuri/luxury-fluture-profesoara-mdf-alb.webp"
+  },
+  {
+    "key": "diriginta",
+    "label": "Cea mai bună dirigintă!",
+    "image": "/images/blankuri/luxury-fluture-diriginta-mdf-alb.webp"
+  },
+  {
+    "key": "directoare",
+    "label": "Cea mai bună directoare!",
+    "image": "/images/blankuri/luxury-fluture-directoare-mdf-alb.webp"
+  },
+  {
+    "key": "director",
+    "label": "Cel mai bun director!",
+    "image": "/images/blankuri/luxury-fluture-director-mdf-alb.webp"
+  },
+  {
+    "key": "sora",
+    "label": "Cea mai bună soră!",
+    "image": "/images/blankuri/luxury-fluture-sora-mdf-alb.webp"
+  },
+  {
+    "key": "matusa",
+    "label": "Cea mai bună mătușă!",
+    "image": "/images/blankuri/luxury-fluture-matusa-mdf-alb.webp"
+  },
+  {
+    "key": "nasa",
+    "label": "Cea mai bună nașă!",
+    "image": "/images/blankuri/luxury-fluture-nasa-mdf-alb.webp"
+  },
+  {
+    "key": "prietena",
+    "label": "Cea mai bună prietenă!",
+    "image": "/images/blankuri/luxury-fluture-prietena-mdf-alb.webp"
+  },
+  {
+    "key": "colega",
+    "label": "Cea mai bună colegă!",
+    "image": "/images/blankuri/luxury-fluture-colega-mdf-alb.webp"
+  },
+  {
+    "key": "8-martie",
+    "label": "La mulți ani de 8 Martie!",
+    "image": "/images/blankuri/luxury-fluture-8-martie-mdf-alb.webp"
+  },
+  {
+    "key": "1-martie",
+    "label": "Cu drag, de 1 Martie!",
+    "image": "/images/blankuri/luxury-fluture-1-martie-mdf-alb.webp"
+  }
+];
+function messagesFor(id){return id===BUTTERFLY_ID?BUTTERFLY_MESSAGES:[];}
 function isLuxury(id){return Object.prototype.hasOwnProperty.call(LUXURY,id);}
 function isBlankHeart(id){return id===ID||id===TULIP_ID||isLuxury(id);}
 function slugFor(id){return isLuxury(id)?LUXURY[id].slug:id===TULIP_ID?TULIP_SLUG:SLUG;}
@@ -106,17 +190,21 @@ const MATERIALS=[{key:'mdf-alb',label:'MDF alb',imageIndex:0},{key:'lemn-natur',
 function materialsFor(id){return isLuxury(id)?MATERIALS.slice(0,1):MATERIALS;}
 function expandBlankVariants(product){
  if(!isBlankHeart(product.id))return [product];
- return materialsFor(product.id).flatMap(m=>sizesFor(product.id).map(s=>({...product,id:product.id+'-'+m.key+'-'+s.height+'cm',title:product.title+' — '+m.label+' — '+s.width+' × '+s.height+' cm',price:s.price,material:m.label,blank_material:m.key,blank_height:s.height,blank_width:s.width,blank_luxury:isLuxury(product.id),images:[product.images[m.imageIndex]||product.images[0]]})));
+ const messages=messagesFor(product.id);
+ return materialsFor(product.id).flatMap(m=>sizesFor(product.id).flatMap(s=>(messages.length?messages:[null]).map(msg=>({...product,id:product.id+(msg&&msg.key!=="primavara"?'-msg-'+msg.key:'')+'-'+m.key+'-'+s.height+'cm',title:product.title+(msg?' — '+msg.label:'')+' — '+m.label+' — '+s.width+' × '+s.height+' cm',price:s.price,material:m.label,blank_material:m.key,blank_height:s.height,blank_width:s.width,blank_luxury:isLuxury(product.id),blank_message:msg?.key||'',blank_message_label:msg?.label||'',images:[msg?.image||product.images[m.imageIndex]||product.images[0]]}))));
 }
 const BULK_TIERS=[{min:10,percent:5},{min:25,percent:10},{min:50,percent:15},{min:100,percent:20}];
 function discountPercent(quantity){return BULK_TIERS.reduce((percent,tier)=>Number(quantity)>=tier.min?tier.percent:percent,0);}
 function basePriceForVariant(id){
  const match=/^(.+)-(mdf-alb|lemn-natur)-([5-8])cm$/.exec(String(id));
- if(!match||!isBlankHeart(match[1])||!materialsFor(match[1]).some(m=>m.key===match[2]))return null;
- return sizesFor(match[1]).find(s=>s.height===Number(match[3]))?.price??null;
+ if(!match)return null;
+ let productId=match[1];const msgPrefix=BUTTERFLY_ID+'-msg-';
+ if(productId.startsWith(msgPrefix)){const key=productId.slice(msgPrefix.length);if(key==='primavara'||!BUTTERFLY_MESSAGES.some(m=>m.key===key))return null;productId=BUTTERFLY_ID;}
+ if(!isBlankHeart(productId)||!materialsFor(productId).some(m=>m.key===match[2]))return null;
+ return sizesFor(productId).find(s=>s.height===Number(match[3]))?.price??null;
 }
 function discountedPrice(base,quantity){return Math.round(Math.round(base*100)*(100-discountPercent(quantity))/100)/100;}
 function priceForVariant(id,quantity,fallback){const base=basePriceForVariant(id);return base==null?fallback:discountedPrice(base,quantity);}
 function repriceItem(item){const base=basePriceForVariant(item.id);return base==null?item:{...item,price:discountedPrice(base,item.quantity)};}
-return {ID,SLUG,SIZES,MATERIALS,isLuxury,materialsFor,isBlankHeart,slugFor,sizesFor,expandBlankVariants,BULK_TIERS,discountPercent,basePriceForVariant,discountedPrice,priceForVariant,repriceItem};
+return {ID,SLUG,SIZES,MATERIALS,isLuxury,materialsFor,messagesFor,isBlankHeart,slugFor,sizesFor,expandBlankVariants,BULK_TIERS,discountPercent,basePriceForVariant,discountedPrice,priceForVariant,repriceItem};
 });
