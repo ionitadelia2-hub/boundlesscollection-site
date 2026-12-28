@@ -25,9 +25,15 @@
   });
 
   function updateTotal() {
-    const price = Number(button.getAttribute('data-price'));
+    const basePrice = Number(button.getAttribute('data-price'));
     const minimum = Math.max(1, parseInt(button.getAttribute('data-min-quantity') || '1', 10) || 1);
-    const count = Math.max(minimum, parseInt(quantity.value || String(minimum), 10) || minimum);
+    const rawCount = Math.max(minimum, parseInt(quantity.value || String(minimum), 10) || minimum);
+    const count = quantity.max ? Math.min(Number(quantity.max), rawCount) : rawCount;
+    const id = button.getAttribute('data-id');
+    const bulk = globalThis.BlankHearts;
+    const isBulkBlank = bulk?.basePriceForVariant(id) != null;
+    const price = isBulkBlank ? bulk.priceForVariant(id, count, basePrice) : basePrice;
+    const percent = isBulkBlank ? bulk.discountPercent(count) : 0;
     const cents = Math.round(price * 100);
     if (!Number.isFinite(price) || price < 0 || !Number.isSafeInteger(cents * count)) {
       total.hidden = true;
@@ -39,7 +45,7 @@
     amount.textContent = money.format(cents * count / 100) + ' lei';
     calculation.textContent = button.dataset.pieces
       ? 'Primești ' + button.dataset.pieces + (button.dataset.pieces === '1' ? ' brăduț.' : ' brăduți.')
-      : count + ' ' + (button.dataset.unit || 'buc.') + ' × ' + money.format(cents / 100) + ' lei';
+      : count + ' ' + (button.dataset.unit || 'buc.') + ' × ' + money.format(cents / 100) + ' lei' + (percent ? ' (−' + percent + '% reducere la cantitate)' : '');
   }
 
   quantity.addEventListener('input', updateTotal);
@@ -52,7 +58,7 @@
   // Formatele, ramele și ambalajul caricaturilor actualizează data-price.
   new MutationObserver(updateTotal).observe(button, {
     attributes: true,
-    attributeFilter: ['data-price', 'data-min-quantity', 'data-unit', 'data-pieces']
+    attributeFilter: ['data-id', 'data-price', 'data-min-quantity', 'data-unit', 'data-pieces']
   });
   window.addEventListener('pageshow', updateTotal);
   updateTotal();

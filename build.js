@@ -50,7 +50,7 @@ const GOOGLE_TAG = `
 
 
 function versionCatalogAssets(html) {
-  return html.replace(/(href|src)=(["'])\/(order-flow\.css|order-summary\.js|checkout-validation\.js|order-confirmation\.js|style\.css|product-page\.css|category-page\.css|category-catalog\.js|heart-martisor-options\.js|script\.js|navigation\.js)(?:\?[^"']*)?\2/g, (match, attribute, quote, filename) => {
+  return html.replace(/(href|src)=(["'])\/(order-flow\.css|order-summary\.js|checkout-validation\.js|order-confirmation\.js|style\.css|product-page\.css|product-subtotal\.js|category-page\.css|category-catalog\.js|heart-martisor-options\.js|script\.js|navigation\.js)(?:\?[^"']*)?\2/g, (match, attribute, quote, filename) => {
     const source = path.join(ROOT, filename);
     if (!fs.existsSync(source)) return match;
     const version = crypto.createHash("sha256").update(fs.readFileSync(source)).digest("hex").slice(0, 12);
@@ -889,7 +889,6 @@ ${prod.id === BUTTERFLY_ID ? `
       <strong>Reduceri la cantitate</strong>
       <p style="font-size:.9rem;margin:6px 0">Pentru aceeași variantă de material și dimensiune. Prețurile sunt per bucată.</p>
       <table style="width:100%;border-collapse:collapse;font-size:.9rem"><thead><tr><th scope="col" style="text-align:left;padding:5px 0">Cantitate</th><th scope="col">Reducere</th><th scope="col" style="text-align:right">Preț/buc.</th></tr></thead><tbody>${blankHearts.BULK_TIERS.map(t=>`<tr><td style="padding:5px 0;border-top:1px solid #edd5df">${t.min}+ buc.</td><td style="text-align:center;border-top:1px solid #edd5df">−${t.percent}%</td><td data-bulk-min="${t.min}" style="text-align:right;border-top:1px solid #edd5df">${blankHearts.discountedPrice(blankHearts.sizesFor(prod.id).find(s=>s.height===6).price,t.min).toFixed(2).replace('.',',')} lei</td></tr>`).join('')}</tbody></table>
-      <p id="blankHeartBulkTotal" aria-live="polite" style="margin:10px 0 0;font-weight:600"></p>
     </div>
     <p><strong>Blank gravat, fără flori uscate, șnur sau alte accesorii.</strong></p>
   </form>` : ""}
@@ -1212,7 +1211,7 @@ ${prod.id === WOODEN_TREE_ID ? '<input type="hidden" id="productQuantity" value=
   ${heartModel ? '<script src="/heart-martisor-options.js" defer></script>' : ''}
   ${prod.id === BOW_MARTISOR_ID ? '<script src="/bow-martisor-options.js" defer></script>' : ''}
   ${prod.id === businessCards.ID ? '<script src="/business-card-personalization.js" defer></script><script src="/business-card-upload.js" defer></script>' : ''}
-  ${blankHearts.isBlankHeart(prod.id) ? '<script src="/blank-heart-options.js?v=bulk1" defer></script>' : ''}
+  ${blankHearts.isBlankHeart(prod.id) ? '<script src="/blank-heart-options.js?v=bulk2" defer></script>' : ''}
   ${prod.id === partySets.ID ? '<script src="/party-set-variants.js" defer></script><script src="/party-set-options.js" defer></script>' : ''}
   ${prod.id === WAX_TREE_ID ? '<script src="/wax-tree-color-options.js" defer></script>' : ''}
   ${prod.id === WAX_GIFT_BOX_ID ? '<script src="/wax-gift-box-options.js" defer></script>' : ''}
