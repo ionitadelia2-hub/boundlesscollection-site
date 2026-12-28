@@ -2,10 +2,10 @@
 'use strict';
 const ID="blank-inima-bujori-primavara";
 const SLUG="blank-inima-bujori-martisor-lemn-mdf-o-primavara-frumoasa";
-const SIZES=[{height:5,width:'5,8',price:4.99},{height:6,width:'7',price:6.99},{height:7,width:'8,1',price:7.99},{height:8,width:'9,3',price:8.99}];
+const SIZES=[{height:5,width:'5,8',price:4.99},{height:6,width:'7',price:5.99},{height:7,width:'8,1',price:6.99},{height:8,width:'9,3',price:7.99}];
 const TULIP_ID="blank-inima-lalele-primavara";
 const TULIP_SLUG="blank-inima-lalele-martisor-lemn-mdf-o-primavara-frumoasa";
-const TULIP_SIZES=[{height:5,width:'5,5',price:3.99},{height:6,width:'6,6',price:4.99},{height:7,width:'7,7',price:5.99},{height:8,width:'8,8',price:6.99}];
+const TULIP_SIZES=[{height:5,width:'5,5',price:3.49},{height:6,width:'6,6',price:3.99},{height:7,width:'7,7',price:4.49},{height:8,width:'8,8',price:4.99}];
 function isBlankHeart(id){return id===ID||id===TULIP_ID;}
 function slugFor(id){return id===TULIP_ID?TULIP_SLUG:SLUG;}
 function sizesFor(id){return id===TULIP_ID?TULIP_SIZES:SIZES;}
