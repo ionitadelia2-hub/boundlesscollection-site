@@ -6,6 +6,7 @@
  const variants=JSON.parse(form.dataset.variants),money=new Intl.NumberFormat('ro-RO',{minimumFractionDigits:2,maximumFractionDigits:2});
  const message=document.getElementById('blankHeartMessage');
  const quantity=document.getElementById('productQuantity');
+ if(message){const requested=new URLSearchParams(window.location.search).get('mesaj');if(variants.some(v=>v.blank_message===requested))message.value=requested;}
  let lastMaterial;
  function update(){
   const v=variants.find(x=>x.blank_material===material.value&&x.blank_height===Number(size.value)&&(!message||x.blank_message===message.value));

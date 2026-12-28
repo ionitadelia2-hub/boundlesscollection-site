@@ -539,11 +539,15 @@ if (filterKey === 'tricouri scolare') {
 
   // ===== Card produs =====
   const escapeCard = (value) => String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+  function productHref(p) {
+    const base = '/p/'+encodeURIComponent(p.slug || slug(p.title));
+    return p.blankMessage ? base+'?mesaj='+encodeURIComponent(p.blankMessage) : base+'.html';
+  }
   function card(p) {
     const title = escapeCard(p.title);
     const imgs = Array.isArray(p.images) && p.images.length ? p.images : ['/images/preview.jpg'];
     const hasMany = imgs.length > 1;
-    const href = `/p/${encodeURIComponent(p.slug || slug(p.title))}.html`;
+    const href = escapeCard(productHref(p));
     const hasPrice = Number.isFinite(p.price) && p.price > 0;
     const colorChoice = ['martisor-trandafir-mini-aranjament-001', 'martisor-margareta-variat-001', 'martisor-fluturas-celofan-001', 'vedere-craciun-wax-melt-bradut'].includes(p.id);
     const action = p.heart_material_options ? 'Alege varianta' : p.id === 'martisor-floral-aranjament-vas-001' ? 'Alege modelul' : colorChoice ? 'Alege culoarea' : /personalizat/i.test(p.title) ? 'Personalizează' : 'Vezi produsul';
@@ -646,7 +650,7 @@ if (PAGE_FILTER === 'stickere oglinda') {
         const p = PRODUCTS.find((x) => x.id === id);
         if (!p) return;
 
-        if (btn.dataset.act === 'share') share(p.title, p.slug);
+        if (btn.dataset.act === 'share') share(p.title, p.slug, p.blankMessage);
         if (btn.dataset.act === 'inquire') inquire(p.title, p.slug);
       });
     });
@@ -700,7 +704,16 @@ if (PAGE_FILTER === 'stickere oglinda') {
 
       const data = await res.json();
       PRODUCTS = Array.isArray(data)
-        ? data.filter(p => !p.paper_weight || p.paper_weight === 200).map((p) => {
+        ? data.filter(p => !p.paper_weight || p.paper_weight === 200).flatMap(p => {
+            if(PAGE_FILTER !== 'blankuri din lemn' || !Array.isArray(p.blank_messages) || !p.blank_messages.length) return [p];
+            return p.blank_messages.map(m => ({
+              ...p, id: p.id+'-catalog-'+m.key, blankMessage: m.key,
+              title: m.label+' – Blank fluture Luxury, MDF alb',
+              desc: 'Blank fluture Luxury pentru mărțișor, MDF alb, cu mesaj gravat „'+m.label+'”. Spațiu liber pentru flori uscate sau accesorii handmade.',
+              images:[m.image],
+              tags:['blankuri din lemn','blankuri MDF','blank mărțișor','fluture','gravură laser','Luxury',m.label]
+            }));
+          }).map((p) => {
             const tags = Array.isArray(p.tags) ? p.tags : [];
             return {
               id: p.id || String(Math.random()).slice(2),
@@ -713,6 +726,7 @@ if (PAGE_FILTER === 'stickere oglinda') {
               slug: p.slug || slug(p.title),
               tags,
               tagsKey: tags.map(key),
+              blankMessage: p.blankMessage || '',
             };
           })
         : [];
@@ -731,8 +745,8 @@ if (PAGE_FILTER === 'stickere oglinda') {
     window.open(wa, '_blank', 'noopener');
   }
 
-  async function share(title, slug) {
-    const url = `${location.origin}/p/${slug}.html`;
+  async function share(title, slug, blankMessage) {
+    const url = location.origin + productHref({title,slug,blankMessage});
     const data = { title: 'Boundless Collection', text: `Îți recomand: ${title}`, url };
     try {
       if (navigator.share) await navigator.share(data);

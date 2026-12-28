@@ -1213,7 +1213,7 @@ ${prod.id === WOODEN_TREE_ID ? '<input type="hidden" id="productQuantity" value=
   ${heartModel ? '<script src="/heart-martisor-options.js" defer></script>' : ''}
   ${prod.id === BOW_MARTISOR_ID ? '<script src="/bow-martisor-options.js" defer></script>' : ''}
   ${prod.id === businessCards.ID ? '<script src="/business-card-personalization.js" defer></script><script src="/business-card-upload.js" defer></script>' : ''}
-  ${blankHearts.isBlankHeart(prod.id) ? '<script src="/blank-heart-options.js?v=msg1" defer></script>' : ''}
+  ${blankHearts.isBlankHeart(prod.id) ? '<script src="/blank-heart-options.js?v=msg2" defer></script>' : ''}
   ${prod.id === partySets.ID ? '<script src="/party-set-variants.js" defer></script><script src="/party-set-options.js" defer></script>' : ''}
   ${prod.id === WAX_TREE_ID ? '<script src="/wax-tree-color-options.js" defer></script>' : ''}
   ${prod.id === WAX_GIFT_BOX_ID ? '<script src="/wax-gift-box-options.js" defer></script>' : ''}
@@ -1597,6 +1597,7 @@ function main() {
       material,
       ...(heartMaterials.isHeart(id) ? {heart_material_options:true,material:"Lemn natur / MDF alb"} : {}),
       min_quantity,
+      ...(blankHearts.messagesFor(id).length ? { blank_messages: blankHearts.messagesFor(id) } : {}),
       ...topperPersonalization.settings({ id, title, desc: r.desc || "" }),
       ...(heartMartisors.getModel(id)?.custom ? {personalization_required:true,personalization_label:"Nume",personalization_max_length:40} : {}),
       ...(id === businessCards.ID ? {personalization_required:true,personalization_label:"Date pentru imprimare",personalization_max_length:1000} : {}),
