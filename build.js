@@ -4,6 +4,7 @@ const heartMartisors = require("./heart-martisor-catalog.js");
 const { BOW_MARTISOR_ID, BOW_COLORS, expandBowMartisorVariants } = require("./bow-martisor-variants.js");
 const businessCards = require("./business-card-personalization.js");
 const partySets = require("./party-set-variants.js");
+const blankHearts = require("./blank-heart-variants.js");
 const { WAX_GIFT_BOX_ID, WAX_GIFT_BOX_COLORS, expandWaxGiftBoxes } = require("./wax-gift-boxes.js");
 const { MINI_FLORAL_ID, MINI_FLORAL_COLORS, expandMiniFloralColors } = require("./mini-floral-colors.js");
 const { FRAGRANCES, hasSelectableScent } = require("./freshener-scents.js");
@@ -877,6 +878,15 @@ ${prod.id === BUTTERFLY_ID ? `
     <p id="businessUploadStatus" role="status" aria-live="polite">Încarcă logoul și codul QR pentru a continua.</p>
     <small>Forma și dimensiunea închisă se adaptează modelului logoului. Pentru un alt design, adaugă un set separat.</small>
   </form>` : ""}
+  ${prod.id === blankHearts.ID ? `
+  <form id="blankHeartOptions" data-variants="${esc(JSON.stringify(blankHearts.expandBlankVariants(prod)))}" style="text-align:left;margin:20px 0">
+    <label for="blankHeartMaterial" style="display:block;font-weight:600;margin-bottom:8px">Material</label>
+    <select id="blankHeartMaterial" style="box-sizing:border-box;width:100%;padding:12px;border:1px solid #cdbdc2;border-radius:8px">${blankHearts.MATERIALS.map(m=>`<option value="${m.key}">${m.label}</option>`).join('')}</select>
+    <label for="blankHeartSize" style="display:block;font-weight:600;margin:18px 0 8px">Dimensiune (lățime × înălțime)</label>
+    <select id="blankHeartSize" style="box-sizing:border-box;width:100%;padding:12px;border:1px solid #cdbdc2;border-radius:8px">${blankHearts.SIZES.map(s=>`<option value="${s.height}" ${s.height===6?'selected':''}>${s.width} × ${s.height} cm — ${s.price.toFixed(2).replace('.',',')} lei/buc.</option>`).join('')}</select>
+    <p id="blankHeartSummary" role="status" aria-live="polite"></p>
+    <p><strong>Blank gravat, fără flori uscate, șnur sau alte accesorii.</strong></p>
+  </form>` : ""}
   ${prod.id === partySets.ID ? `
   <form id="partySetOptions" data-variants="${esc(JSON.stringify(partySets.expandPartySets(prod)))}" style="text-align:left;margin:20px 0">
     <label for="partyGuests">Număr invitați</label><select id="partyGuests" style="width:100%;padding:12px;margin:8px 0 16px">${partySets.PACKS.map(p=>`<option value="${p.guests}">${p.guests} invitați — ${p.price.toFixed(2).replace('.',',')} lei / set</option>`).join('')}</select>
@@ -1136,6 +1146,7 @@ ${prod.id === WOODEN_TREE_ID ? '<input type="hidden" id="productQuantity" value=
             ${prod.id === FLORAL_POT_ID ? 'data-options-form="floralPotModels"' : ''}
             ${prod.id === DAISY_ID ? 'data-options-form="daisyColors"' : ''}
             ${prod.id === BUTTERFLY_ID ? 'data-options-form="butterflyColors"' : ''}
+            ${prod.id === blankHearts.ID ? 'data-options-form="blankHeartOptions" disabled' : ''}
             ${prod.id === partySets.ID ? 'data-options-form="partySetOptions" disabled' : ''}
             ${prod.id === businessCards.ID ? 'data-options-form="businessCardOptions" disabled' : ''}
             ${prod.id === BOW_MARTISOR_ID ? 'data-options-form="bowMartisorOptions" disabled' : ''}
@@ -1193,6 +1204,7 @@ ${prod.id === WOODEN_TREE_ID ? '<input type="hidden" id="productQuantity" value=
   ${heartModel ? '<script src="/heart-martisor-options.js" defer></script>' : ''}
   ${prod.id === BOW_MARTISOR_ID ? '<script src="/bow-martisor-options.js" defer></script>' : ''}
   ${prod.id === businessCards.ID ? '<script src="/business-card-personalization.js" defer></script><script src="/business-card-upload.js" defer></script>' : ''}
+  ${prod.id === blankHearts.ID ? '<script src="/blank-heart-options.js" defer></script>' : ''}
   ${prod.id === partySets.ID ? '<script src="/party-set-variants.js" defer></script><script src="/party-set-options.js" defer></script>' : ''}
   ${prod.id === WAX_TREE_ID ? '<script src="/wax-tree-color-options.js" defer></script>' : ''}
   ${prod.id === WAX_GIFT_BOX_ID ? '<script src="/wax-gift-box-options.js" defer></script>' : ''}
@@ -1294,6 +1306,7 @@ ${prod.id === WOODEN_TREE_ID ? '<input type="hidden" id="productQuantity" value=
       else if(ref.includes("/wax-melts")) back="/wax-melts.html";
       else if(ref.includes("/lumanari-decorative")) back="/lumanari-decorative.html";
       else if(ref.includes("/craciun")) back="/craciun.html";
+      else if(ref.includes("/blankuri-din-lemn")) back="/blankuri-din-lemn";
       else if(ref.includes("/cadouri-din-lemn")) back="/cadouri-din-lemn.html";
       else if(ref.includes("/tablouri-personalizate")) back="/tablouri-personalizate.html";
       else if(ref.includes("/tablouri-luminoase")) back="/tablouri-luminoase.html";
@@ -1535,6 +1548,7 @@ function main() {
       : heartMartisors.getModel(id) ? heartMartisors.getModel(id).slug
       : id === BOW_MARTISOR_ID ? "martisor-fetita-set-2-fundite-par-elastic"
       : id === businessCards.ID ? "carti-de-vizita-pliabile-personalizate-set-50"
+      : id === blankHearts.ID ? blankHearts.SLUG
       : id === partySets.ID ? "set-aniversar-personalizat-gabby-farfurii-pahare"
       : id === "martisor-fluturas-celofan-001"
         ? "martisor-fluturas-din-ceara-in-ambalaj-celofan-martisor"
