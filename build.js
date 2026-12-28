@@ -216,6 +216,7 @@ const jsTagIfExists  = (filename) => exists(ROOT, filename)
 
 // ---- map categorii pentru breadcrumbs ----
 const CATEGORY_MAP = {
+  "blankuri din lemn": { name: "Blankuri din lemn și MDF", url: "/blankuri-din-lemn" },
   "simboluri de primavara": {name:"Simboluri de primăvară",url:"/simboluri-de-primavara.html"},
   "martisoare pentru copii": {name:"Mărțișoare pentru copii",url:"/martisoare-pentru-copii.html"},
   "inimi cu poveste": {name:"Inimi cu poveste",url:"/inimi-cu-poveste.html"},
@@ -321,6 +322,7 @@ const PRODUCTS_DROPDOWN_HTML = `
 
   <li class="menu-group" role="none">
     <div class="menu-title">Decor & accesorii</div>
+    <a role="menuitem" href="/blankuri-din-lemn">Blankuri din lemn și MDF</a>
     <a role="menuitem" href="/aranjamente-florale.html">Aranjamente florale</a>
     <a role="menuitem" href="/stickere-nume.html">Stickere cu nume</a>
     <a role="menuitem" href="/stickere-oglinda.html">Stickere oglinda</a>
@@ -1721,6 +1723,7 @@ const staticPagesForSitemap = [
   "/tricouri-scolare-elevi.html",
 
   // Decor & accesorii
+  "/blankuri-din-lemn",
   "/aranjamente-florale.html",
   "/stickere-oglinda.html",
   "/stickere-auto.html",
@@ -1761,7 +1764,7 @@ const staticPagesForSitemap = [
 const existingStaticPages = staticPagesForSitemap.filter((url) => {
   if (url === "/") return true;
 
-  const filename = url.replace(/^\//, "") + (url === "/placute-lunare-bebelusi" ? ".html" : "");
+  const filename = url.replace(/^\//, "") + (["/placute-lunare-bebelusi", "/blankuri-din-lemn"].includes(url) ? ".html" : "");
   const fullPath = path.join(OUT, filename);
 
   return fs.existsSync(fullPath);
