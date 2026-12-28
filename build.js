@@ -1208,7 +1208,7 @@ ${prod.id === WOODEN_TREE_ID ? '<input type="hidden" id="productQuantity" value=
     <small>Realizat cu pasiune ✨</small>
   </div></footer>
 
-  ${blankHearts.isBlankHeart(prod.id) ? '<script src="/blank-heart-variants.js?v=msg4" defer></script>' : ''}
+  ${blankHearts.isBlankHeart(prod.id) ? '<script src="/blank-heart-variants.js?v=msg5" defer></script>' : ''}
   <script src="/cart.js?v=bulk1" defer></script>
   ${heartModel ? '<script src="/heart-martisor-options.js" defer></script>' : ''}
   ${prod.id === BOW_MARTISOR_ID ? '<script src="/bow-martisor-options.js" defer></script>' : ''}

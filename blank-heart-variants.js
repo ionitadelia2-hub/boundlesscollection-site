@@ -347,7 +347,90 @@ const FLOWER_MESSAGES=[
     "image": "/images/blankuri/luxury-floare-1-martie-mdf-alb.webp"
   }
 ];
-function messagesFor(id){return id===BUTTERFLY_ID?BUTTERFLY_MESSAGES:id===CIRCLE_ID?CIRCLE_MESSAGES:id===FLOWER_ID?FLOWER_MESSAGES:[];}
+const BASKET_ID="blank-luxury-cosulet-primavara";
+const BASKET_MESSAGES=[
+  {
+    "key": "primavara",
+    "label": "O primăvară frumoasă!",
+    "image": "/images/blankuri/luxury-cosulet-primavara-mdf-alb.webp"
+  },
+  {
+    "key": "mama",
+    "label": "Cea mai bună mamă!",
+    "image": "/images/blankuri/luxury-cosulet-mama-mdf-alb.webp"
+  },
+  {
+    "key": "bunica",
+    "label": "Cea mai bună bunică!",
+    "image": "/images/blankuri/luxury-cosulet-bunica-mdf-alb.webp"
+  },
+  {
+    "key": "invatatoare",
+    "label": "Cea mai bună învățătoare!",
+    "image": "/images/blankuri/luxury-cosulet-invatatoare-mdf-alb.webp"
+  },
+  {
+    "key": "educatoare",
+    "label": "Cea mai bună educatoare!",
+    "image": "/images/blankuri/luxury-cosulet-educatoare-mdf-alb.webp"
+  },
+  {
+    "key": "profesoara",
+    "label": "Cea mai bună profesoară!",
+    "image": "/images/blankuri/luxury-cosulet-profesoara-mdf-alb.webp"
+  },
+  {
+    "key": "diriginta",
+    "label": "Cea mai bună dirigintă!",
+    "image": "/images/blankuri/luxury-cosulet-diriginta-mdf-alb.webp"
+  },
+  {
+    "key": "directoare",
+    "label": "Cea mai bună directoare!",
+    "image": "/images/blankuri/luxury-cosulet-directoare-mdf-alb.webp"
+  },
+  {
+    "key": "director",
+    "label": "Cel mai bun director!",
+    "image": "/images/blankuri/luxury-cosulet-director-mdf-alb.webp"
+  },
+  {
+    "key": "sora",
+    "label": "Cea mai bună soră!",
+    "image": "/images/blankuri/luxury-cosulet-sora-mdf-alb.webp"
+  },
+  {
+    "key": "matusa",
+    "label": "Cea mai bună mătușă!",
+    "image": "/images/blankuri/luxury-cosulet-matusa-mdf-alb.webp"
+  },
+  {
+    "key": "nasa",
+    "label": "Cea mai bună nașă!",
+    "image": "/images/blankuri/luxury-cosulet-nasa-mdf-alb.webp"
+  },
+  {
+    "key": "prietena",
+    "label": "Cea mai bună prietenă!",
+    "image": "/images/blankuri/luxury-cosulet-prietena-mdf-alb.webp"
+  },
+  {
+    "key": "colega",
+    "label": "Cea mai bună colegă!",
+    "image": "/images/blankuri/luxury-cosulet-colega-mdf-alb.webp"
+  },
+  {
+    "key": "8-martie",
+    "label": "La mulți ani de 8 Martie!",
+    "image": "/images/blankuri/luxury-cosulet-8-martie-mdf-alb.webp"
+  },
+  {
+    "key": "1-martie",
+    "label": "Cu drag, de 1 Martie!",
+    "image": "/images/blankuri/luxury-cosulet-1-martie-mdf-alb.webp"
+  }
+];
+function messagesFor(id){return id===BUTTERFLY_ID?BUTTERFLY_MESSAGES:id===CIRCLE_ID?CIRCLE_MESSAGES:id===FLOWER_ID?FLOWER_MESSAGES:id===BASKET_ID?BASKET_MESSAGES:[];}
 function isLuxury(id){return Object.prototype.hasOwnProperty.call(LUXURY,id);}
 function isBlankHeart(id){return id===ID||id===TULIP_ID||isLuxury(id);}
 function slugFor(id){return isLuxury(id)?LUXURY[id].slug:id===TULIP_ID?TULIP_SLUG:SLUG;}
