@@ -20,9 +20,9 @@ const COLLECTIONS={
     "name": "Bucurii de primăvară",
     "tag": "martisoare pentru copii",
     "url": "/martisoare-pentru-copii.html",
-    "title": "Mărțișoare pentru copii din lemn – Bucurii de primăvară",
-    "intro": "Animăluțe zâmbitoare, o floricică și un fluturaș: 12 mărțișoare din lemn pentru copii, pe cartonaș cu mesajul „O primăvară cu bucurii!”.",
-    "guide": "Alege dintre cele 12 modele. Fiecare mărțișor costă 9,90 lei/bucată și include broșa din lemn, cartonașul de prezentare și șnurul fin alb-roșu. Poți comanda modelele individual sau combina mai multe modele în aceeași comandă."
+    "title": "Mărțișoare pentru copii din lemn și MDF alb – Bucurii de primăvară",
+    "intro": "Animăluțe zâmbitoare, o floricică și un fluturaș: 12 modele de mărțișoare pentru copii, disponibile în lemn natur sau MDF alb, pe cartonaș cu mesajul „O primăvară cu bucurii!”.",
+    "guide": "Alege dintre cele 12 modele și cele două materiale: lemn natur sau MDF alb. Fiecare mărțișor costă 9,90 lei/bucată și include broșa cu ac pe spate, cartonașul de prezentare și șnurul fin alb-roșu. Pentru modele sau materiale diferite, adaugă fiecare variantă separat în coș."
   },
   "simboluri-de-primavara": {
     "name": "Simboluri de primăvară",
@@ -614,6 +614,8 @@ const MODELS=[
     "label": "Albinuță cu floricică",
     "position": "rândul 1, coloana 1",
     "image": "/images/martisoare-copii/martisor-copii-brosa-lemn-albinuta-snur-fin.webp",
+    "whiteImage": "/images/martisoare-copii/martisor-copii-brosa-mdf-alb-albinuta-snur-fin.webp",
+    "materialOptions": true,
     "collection": "martisoare-pentru-copii",
     "collections": [
       "martisoare-pentru-copii"
@@ -628,6 +630,8 @@ const MODELS=[
     "label": "Buburuză cu inimioare",
     "position": "rândul 1, coloana 2",
     "image": "/images/martisoare-copii/martisor-copii-brosa-lemn-buburuza-snur-fin.webp",
+    "whiteImage": "/images/martisoare-copii/martisor-copii-brosa-mdf-alb-buburuza-snur-fin.webp",
+    "materialOptions": true,
     "collection": "martisoare-pentru-copii",
     "collections": [
       "martisoare-pentru-copii"
@@ -642,6 +646,8 @@ const MODELS=[
     "label": "Fluturaș",
     "position": "rândul 1, coloana 3",
     "image": "/images/martisoare-copii/martisor-copii-brosa-lemn-fluturas-snur-fin.webp",
+    "whiteImage": "/images/martisoare-copii/martisor-copii-brosa-mdf-alb-fluturas-snur-fin.webp",
+    "materialOptions": true,
     "collection": "martisoare-pentru-copii",
     "collections": [
       "martisoare-pentru-copii"
@@ -656,6 +662,8 @@ const MODELS=[
     "label": "Floricică zâmbitoare",
     "position": "rândul 1, coloana 4",
     "image": "/images/martisoare-copii/martisor-copii-brosa-lemn-floricica-snur-fin.webp",
+    "whiteImage": "/images/martisoare-copii/martisor-copii-brosa-mdf-alb-floricica-snur-fin.webp",
+    "materialOptions": true,
     "collection": "martisoare-pentru-copii",
     "collections": [
       "martisoare-pentru-copii"
@@ -670,6 +678,8 @@ const MODELS=[
     "label": "Arici cu frunză",
     "position": "rândul 2, coloana 1",
     "image": "/images/martisoare-copii/martisor-copii-brosa-lemn-arici-snur-fin.webp",
+    "whiteImage": "/images/martisoare-copii/martisor-copii-brosa-mdf-alb-arici-snur-fin.webp",
+    "materialOptions": true,
     "collection": "martisoare-pentru-copii",
     "collections": [
       "martisoare-pentru-copii"
@@ -684,6 +694,8 @@ const MODELS=[
     "label": "Iepuraș cu lalea",
     "position": "rândul 2, coloana 2",
     "image": "/images/martisoare-copii/martisor-copii-brosa-lemn-iepuras-snur-fin.webp",
+    "whiteImage": "/images/martisoare-copii/martisor-copii-brosa-mdf-alb-iepuras-snur-fin.webp",
+    "materialOptions": true,
     "collection": "martisoare-pentru-copii",
     "collections": [
       "martisoare-pentru-copii"
@@ -698,6 +710,8 @@ const MODELS=[
     "label": "Pisicuță cu floricică",
     "position": "rândul 2, coloana 3",
     "image": "/images/martisoare-copii/martisor-copii-brosa-lemn-pisicuta-snur-fin.webp",
+    "whiteImage": "/images/martisoare-copii/martisor-copii-brosa-mdf-alb-pisicuta-snur-fin.webp",
+    "materialOptions": true,
     "collection": "martisoare-pentru-copii",
     "collections": [
       "martisoare-pentru-copii"
@@ -712,6 +726,8 @@ const MODELS=[
     "label": "Vulpiță",
     "position": "rândul 2, coloana 4",
     "image": "/images/martisoare-copii/martisor-copii-brosa-lemn-vulpita-snur-fin.webp",
+    "whiteImage": "/images/martisoare-copii/martisor-copii-brosa-mdf-alb-vulpita-snur-fin.webp",
+    "materialOptions": true,
     "collection": "martisoare-pentru-copii",
     "collections": [
       "martisoare-pentru-copii"
@@ -726,6 +742,8 @@ const MODELS=[
     "label": "Ursuleț cu papion",
     "position": "rândul 3, coloana 1",
     "image": "/images/martisoare-copii/martisor-copii-brosa-lemn-ursulet-snur-fin.webp",
+    "whiteImage": "/images/martisoare-copii/martisor-copii-brosa-mdf-alb-ursulet-snur-fin.webp",
+    "materialOptions": true,
     "collection": "martisoare-pentru-copii",
     "collections": [
       "martisoare-pentru-copii"
@@ -740,6 +758,8 @@ const MODELS=[
     "label": "Elefănțel cu floricică",
     "position": "rândul 3, coloana 2",
     "image": "/images/martisoare-copii/martisor-copii-brosa-lemn-elefantel-snur-fin.webp",
+    "whiteImage": "/images/martisoare-copii/martisor-copii-brosa-mdf-alb-elefantel-snur-fin.webp",
+    "materialOptions": true,
     "collection": "martisoare-pentru-copii",
     "collections": [
       "martisoare-pentru-copii"
@@ -754,6 +774,8 @@ const MODELS=[
     "label": "Dinozaur prietenos",
     "position": "rândul 3, coloana 3",
     "image": "/images/martisoare-copii/martisor-copii-brosa-lemn-dinozaur-snur-fin.webp",
+    "whiteImage": "/images/martisoare-copii/martisor-copii-brosa-mdf-alb-dinozaur-snur-fin.webp",
+    "materialOptions": true,
     "collection": "martisoare-pentru-copii",
     "collections": [
       "martisoare-pentru-copii"
@@ -768,6 +790,8 @@ const MODELS=[
     "label": "Girafă zâmbitoare",
     "position": "rândul 3, coloana 4",
     "image": "/images/martisoare-copii/martisor-copii-brosa-lemn-girafa-snur-fin.webp",
+    "whiteImage": "/images/martisoare-copii/martisor-copii-brosa-mdf-alb-girafa-snur-fin.webp",
+    "materialOptions": true,
     "collection": "martisoare-pentru-copii",
     "collections": [
       "martisoare-pentru-copii"
