@@ -33,7 +33,7 @@
     const bulk = globalThis.BlankHearts;
     const isBulkBlank = bulk?.basePriceForVariant(id) != null;
     const price = isBulkBlank ? bulk.priceForVariant(id, count, basePrice) : basePrice;
-    const percent = isBulkBlank ? bulk.discountPercent(count) : 0;
+    const hasDiscount = isBulkBlank && bulk.discountCents(id,count)>0;
     const cents = Math.round(price * 100);
     if (!Number.isFinite(price) || price < 0 || !Number.isSafeInteger(cents * count)) {
       total.hidden = true;
@@ -45,7 +45,7 @@
     amount.textContent = money.format(cents * count / 100) + ' lei';
     calculation.textContent = button.dataset.pieces
       ? 'Primești ' + button.dataset.pieces + (button.dataset.pieces === '1' ? ' brăduț.' : ' brăduți.')
-      : count + ' ' + (button.dataset.unit || 'buc.') + ' × ' + money.format(cents / 100) + ' lei' + (percent ? ' (−' + percent + '% reducere la cantitate)' : '');
+      : count + ' ' + (button.dataset.unit || 'buc.') + ' × ' + money.format(cents / 100) + ' lei' + (hasDiscount ? ' (preț de cantitate)' : '');
   }
 
   quantity.addEventListener('input', updateTotal);

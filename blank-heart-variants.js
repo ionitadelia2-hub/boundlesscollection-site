@@ -2,10 +2,10 @@
 'use strict';
 const ID="blank-inima-bujori-primavara";
 const SLUG="blank-inima-bujori-martisor-lemn-mdf-o-primavara-frumoasa";
-const SIZES=[{height:5,width:'5,8',price:4.99},{height:6,width:'7',price:5.99},{height:7,width:'8,1',price:6.99},{height:8,width:'9,3',price:7.99}];
+const SIZES=[{height:5,width:'5,8',price:3.49},{height:6,width:'7',price:4.49},{height:7,width:'8,1',price:5.49},{height:8,width:'9,3',price:6.49}];
 const TULIP_ID="blank-inima-lalele-primavara";
 const TULIP_SLUG="blank-inima-lalele-martisor-lemn-mdf-o-primavara-frumoasa";
-const TULIP_SIZES=[{height:5,width:'5,5',price:3.49},{height:6,width:'6,6',price:3.99},{height:7,width:'7,7',price:4.49},{height:8,width:'8,8',price:4.99}];
+const TULIP_SIZES=[{height:5,width:'5,5',price:2.99},{height:6,width:'6,6',price:3.49},{height:7,width:'7,7',price:3.99},{height:8,width:'8,8',price:4.49}];
 const LUXURY={
  "blank-luxury-inima-mama": {
   "slug": "blank-luxury-inima-mama-martisor-mdf-alb",
@@ -442,8 +442,10 @@ function expandBlankVariants(product){
  const messages=messagesFor(product.id);
  return materialsFor(product.id).flatMap(m=>sizesFor(product.id).flatMap(s=>(messages.length?messages:[null]).map(msg=>({...product,id:product.id+(msg&&msg.key!==messages[0].key?'-msg-'+msg.key:'')+'-'+m.key+'-'+s.height+'cm',title:product.title+(msg?' — '+msg.label:'')+' — '+m.label+' — '+s.width+' × '+s.height+' cm',price:s.price,material:m.label,blank_material:m.key,blank_height:s.height,blank_width:s.width,blank_luxury:isLuxury(product.id),blank_message:msg?.key||'',blank_message_label:msg?.label||'',images:[msg?.image||product.images[m.imageIndex]||product.images[0]]}))));
 }
-const BULK_TIERS=[{min:10,percent:5},{min:25,percent:10},{min:50,percent:15},{min:100,percent:20}];
-function discountPercent(quantity){return BULK_TIERS.reduce((percent,tier)=>Number(quantity)>=tier.min?tier.percent:percent,0);}
+// Discount amounts are fixed in bani; the 6 cm prices match the customer catalogue exactly.
+const BULK_TIERS=[{min:10,tulip:10,premium:20},{min:25,tulip:20,premium:50},{min:50,tulip:30,premium:70},{min:100,tulip:50,premium:100}];
+function isTulip(id){return id===TULIP_ID||String(id).startsWith(TULIP_ID+'-');}
+function discountCents(id,quantity){const key=isTulip(id)?'tulip':'premium';return BULK_TIERS.reduce((amount,tier)=>Number(quantity)>=tier.min?tier[key]:amount,0);}
 function basePriceForVariant(id){
  const match=/^(.+)-(mdf-alb|lemn-natur)-([5-8])cm$/.exec(String(id));
  if(!match)return null;
@@ -453,8 +455,8 @@ function basePriceForVariant(id){
  if(!isBlankHeart(productId)||!materialsFor(productId).some(m=>m.key===match[2]))return null;
  return sizesFor(productId).find(s=>s.height===Number(match[3]))?.price??null;
 }
-function discountedPrice(base,quantity){return Math.round(Math.round(base*100)*(100-discountPercent(quantity))/100)/100;}
-function priceForVariant(id,quantity,fallback){const base=basePriceForVariant(id);return base==null?fallback:discountedPrice(base,quantity);}
-function repriceItem(item){const base=basePriceForVariant(item.id);return base==null?item:{...item,price:discountedPrice(base,item.quantity)};}
-return {ID,SLUG,SIZES,MATERIALS,isLuxury,materialsFor,messagesFor,isBlankHeart,slugFor,sizesFor,expandBlankVariants,BULK_TIERS,discountPercent,basePriceForVariant,discountedPrice,priceForVariant,repriceItem};
+function discountedPrice(base,quantity,id){return Math.max(0,Math.round(base*100)-discountCents(id,quantity))/100;}
+function priceForVariant(id,quantity,fallback){const base=basePriceForVariant(id);return base==null?fallback:discountedPrice(base,quantity,id);}
+function repriceItem(item){const base=basePriceForVariant(item.id);return base==null?item:{...item,price:discountedPrice(base,item.quantity,item.id)};}
+return {ID,SLUG,SIZES,MATERIALS,isLuxury,materialsFor,messagesFor,isBlankHeart,slugFor,sizesFor,expandBlankVariants,BULK_TIERS,discountCents,basePriceForVariant,discountedPrice,priceForVariant,repriceItem};
 });

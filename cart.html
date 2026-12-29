@@ -296,7 +296,7 @@ if (item.quantity < minQuantity) {
                     <img src="${escapeCartText(OrderSummary.safeImage(item.image))}" alt="${escapeCartText(item.title)}">
                     <div class="item-details">
                         <div class="item-title">${escapeCartText(OrderSummary.title(item))}</div>
-                        <div class="item-price">${OrderSummary.money(item.price)} / buc.${BlankHearts.basePriceForVariant(item.id)!=null&&BlankHearts.discountPercent(item.quantity)>0?` <span style="color:#28703e;font-weight:600"> (−${BlankHearts.discountPercent(item.quantity)}% cantitate)</span>`:""}</div><ul class="order-details">${OrderSummary.details(item).map(text => `<li>${escapeCartText(text)}</li>`).join('')}</ul><div class="item-price"><strong>Total: ${OrderSummary.money(Math.round(item.price * 100) * item.quantity / 100)}</strong></div>
+                        <div class="item-price">${OrderSummary.money(item.price)} / buc.${BlankHearts.basePriceForVariant(item.id)!=null&&BlankHearts.discountCents(item.id,item.quantity)>0?` <span style="color:#28703e;font-weight:600"> (preț de cantitate)</span>`:""}</div><ul class="order-details">${OrderSummary.details(item).map(text => `<li>${escapeCartText(text)}</li>`).join('')}</ul><div class="item-price"><strong>Total: ${OrderSummary.money(Math.round(item.price * 100) * item.quantity / 100)}</strong></div>
                         ${minQuantity > 1
     ? `<div style="font-size:0.82rem;color:#777;margin-top:4px;">
          Comandă minimă: <strong>${minQuantity} buc.</strong>
