@@ -21,8 +21,8 @@ const COLLECTIONS={
     "tag": "martisoare pentru copii",
     "url": "/martisoare-pentru-copii.html",
     "title": "Mărțișoare pentru copii din lemn și MDF alb – Bucurii de primăvară",
-    "intro": "Animăluțe zâmbitoare, flori și simboluri norocoase: 18 modele de mărțișoare pentru copii, disponibile în lemn natur sau MDF alb, pe cartonaș cu mesajul „O primăvară cu bucurii!”.",
-    "guide": "Alege dintre cele 18 modele și cele două materiale: lemn natur sau MDF alb. Fiecare mărțișor costă 9,90 lei/bucată și include broșa cu ac pe spate, cartonașul de prezentare cu decor alb-roșu (șnur fizic sau imprimat, conform modelului). Pentru modele sau materiale diferite, adaugă fiecare variantă separat în coș."
+    "intro": "Animăluțe zâmbitoare, flori și simboluri norocoase: 23 modele de mărțișoare pentru copii, disponibile în lemn natur sau MDF alb, pe cartonaș cu mesajul „O primăvară cu bucurii!”.",
+    "guide": "Alege dintre cele 23 modele și cele două materiale: lemn natur sau MDF alb. Fiecare mărțișor costă 9,90 lei/bucată și include broșa cu ac pe spate, cartonașul de prezentare cu decor alb-roșu (șnur fizic sau imprimat, conform modelului). Pentru modele sau materiale diferite, adaugă fiecare variantă separat în coș."
   },
   "simboluri-de-primavara": {
     "name": "Simboluri de primăvară",
@@ -798,6 +798,91 @@ const MODELS=[
     ],
     "custom": false,
     "message": "O primăvară cu bucurii!"
+  },
+  {
+    "id": "martisor-copii-pitic-cu-potcoava",
+    "slug": "martisor-copii-brosa-lemn-pitic-cu-potcoava",
+    "key": "pitic-cu-potcoava",
+    "label": "Pitic cu potcoavă",
+    "image": "/images/martisoare-copii/martisor-copii-brosa-lemn-pitic-cu-potcoava-snur-imprimat.webp",
+    "whiteImage": "/images/martisoare-copii/martisor-copii-brosa-mdf-alb-pitic-cu-potcoava-snur-imprimat.webp",
+    "materialOptions": true,
+    "printedCord": true,
+    "collection": "martisoare-pentru-copii",
+    "collections": [
+      "martisoare-pentru-copii"
+    ],
+    "custom": false,
+    "message": "O primăvară cu bucurii!",
+    "engraving": "Mult noroc!"
+  },
+  {
+    "id": "martisor-copii-pitic-cu-inimioara",
+    "slug": "martisor-copii-brosa-lemn-pitic-cu-inimioara",
+    "key": "pitic-cu-inimioara",
+    "label": "Pitic cu inimioară",
+    "image": "/images/martisoare-copii/martisor-copii-brosa-lemn-pitic-cu-inimioara-snur-imprimat.webp",
+    "whiteImage": "/images/martisoare-copii/martisor-copii-brosa-mdf-alb-pitic-cu-inimioara-snur-imprimat.webp",
+    "materialOptions": true,
+    "printedCord": true,
+    "collection": "martisoare-pentru-copii",
+    "collections": [
+      "martisoare-pentru-copii"
+    ],
+    "custom": false,
+    "message": "O primăvară cu bucurii!",
+    "engraving": "O primăvară frumoasă!"
+  },
+  {
+    "id": "martisor-copii-pitic-cu-trifoi",
+    "slug": "martisor-copii-brosa-lemn-pitic-cu-trifoi",
+    "key": "pitic-cu-trifoi",
+    "label": "Pitic cu trifoi",
+    "image": "/images/martisoare-copii/martisor-copii-brosa-lemn-pitic-cu-trifoi-snur-imprimat.webp",
+    "whiteImage": "/images/martisoare-copii/martisor-copii-brosa-mdf-alb-pitic-cu-trifoi-snur-imprimat.webp",
+    "materialOptions": true,
+    "printedCord": true,
+    "collection": "martisoare-pentru-copii",
+    "collections": [
+      "martisoare-pentru-copii"
+    ],
+    "custom": false,
+    "message": "O primăvară cu bucurii!",
+    "engraving": ""
+  },
+  {
+    "id": "martisor-copii-pitic-cu-purcelus",
+    "slug": "martisor-copii-brosa-lemn-pitic-cu-purcelus",
+    "key": "pitic-cu-purcelus",
+    "label": "Pitic cu purceluș",
+    "image": "/images/martisoare-copii/martisor-copii-brosa-lemn-pitic-cu-purcelus-snur-imprimat.webp",
+    "whiteImage": "/images/martisoare-copii/martisor-copii-brosa-mdf-alb-pitic-cu-purcelus-snur-imprimat.webp",
+    "materialOptions": true,
+    "printedCord": true,
+    "collection": "martisoare-pentru-copii",
+    "collections": [
+      "martisoare-pentru-copii"
+    ],
+    "custom": false,
+    "message": "O primăvară cu bucurii!",
+    "engraving": ""
+  },
+  {
+    "id": "martisor-copii-pitic-cu-placuta",
+    "slug": "martisor-copii-brosa-lemn-pitic-cu-placuta",
+    "key": "pitic-cu-placuta",
+    "label": "Pitic cu plăcuță",
+    "image": "/images/martisoare-copii/martisor-copii-brosa-lemn-pitic-cu-placuta-snur-imprimat.webp",
+    "whiteImage": "/images/martisoare-copii/martisor-copii-brosa-mdf-alb-pitic-cu-placuta-snur-imprimat.webp",
+    "materialOptions": true,
+    "printedCord": true,
+    "collection": "martisoare-pentru-copii",
+    "collections": [
+      "martisoare-pentru-copii"
+    ],
+    "custom": false,
+    "message": "O primăvară cu bucurii!",
+    "engraving": "Noroc și bucurii!"
   },
   {
     "id": "martisor-copii-purcelus-norocos",
