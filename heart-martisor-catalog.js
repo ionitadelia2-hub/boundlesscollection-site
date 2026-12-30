@@ -21,8 +21,8 @@ const COLLECTIONS={
     "tag": "martisoare pentru copii",
     "url": "/martisoare-pentru-copii.html",
     "title": "Mărțișoare pentru copii din lemn și MDF alb – Bucurii de primăvară",
-    "intro": "Animăluțe zâmbitoare, o floricică și un fluturaș: 12 modele de mărțișoare pentru copii, disponibile în lemn natur sau MDF alb, pe cartonaș cu mesajul „O primăvară cu bucurii!”.",
-    "guide": "Alege dintre cele 12 modele și cele două materiale: lemn natur sau MDF alb. Fiecare mărțișor costă 9,90 lei/bucată și include broșa cu ac pe spate, cartonașul de prezentare și șnurul fin alb-roșu. Pentru modele sau materiale diferite, adaugă fiecare variantă separat în coș."
+    "intro": "Animăluțe zâmbitoare, flori și simboluri norocoase: 18 modele de mărțișoare pentru copii, disponibile în lemn natur sau MDF alb, pe cartonaș cu mesajul „O primăvară cu bucurii!”.",
+    "guide": "Alege dintre cele 18 modele și cele două materiale: lemn natur sau MDF alb. Fiecare mărțișor costă 9,90 lei/bucată și include broșa cu ac pe spate, cartonașul de prezentare cu decor alb-roșu (șnur fizic sau imprimat, conform modelului). Pentru modele sau materiale diferite, adaugă fiecare variantă separat în coș."
   },
   "simboluri-de-primavara": {
     "name": "Simboluri de primăvară",
@@ -792,6 +792,102 @@ const MODELS=[
     "image": "/images/martisoare-copii/martisor-copii-brosa-lemn-girafa-snur-fin.webp",
     "whiteImage": "/images/martisoare-copii/martisor-copii-brosa-mdf-alb-girafa-snur-fin.webp",
     "materialOptions": true,
+    "collection": "martisoare-pentru-copii",
+    "collections": [
+      "martisoare-pentru-copii"
+    ],
+    "custom": false,
+    "message": "O primăvară cu bucurii!"
+  },
+  {
+    "id": "martisor-copii-purcelus-norocos",
+    "slug": "martisor-copii-brosa-lemn-purcelus-norocos",
+    "key": "purcelus-norocos",
+    "label": "Purceluș norocos",
+    "image": "/images/martisoare-copii/martisor-copii-brosa-lemn-purcelus-norocos-snur-imprimat.webp",
+    "whiteImage": "/images/martisoare-copii/martisor-copii-brosa-mdf-alb-purcelus-norocos-snur-imprimat.webp",
+    "materialOptions": true,
+    "printedCord": true,
+    "collection": "martisoare-pentru-copii",
+    "collections": [
+      "martisoare-pentru-copii"
+    ],
+    "custom": false,
+    "message": "O primăvară cu bucurii!"
+  },
+  {
+    "id": "martisor-copii-trifoi-norocos",
+    "slug": "martisor-copii-brosa-lemn-trifoi-norocos",
+    "key": "trifoi-norocos",
+    "label": "Trifoi norocos",
+    "image": "/images/martisoare-copii/martisor-copii-brosa-lemn-trifoi-norocos-snur-imprimat.webp",
+    "whiteImage": "/images/martisoare-copii/martisor-copii-brosa-mdf-alb-trifoi-norocos-snur-imprimat.webp",
+    "materialOptions": true,
+    "printedCord": true,
+    "collection": "martisoare-pentru-copii",
+    "collections": [
+      "martisoare-pentru-copii"
+    ],
+    "custom": false,
+    "message": "O primăvară cu bucurii!"
+  },
+  {
+    "id": "martisor-copii-potcoava-norocoasa",
+    "slug": "martisor-copii-brosa-lemn-potcoava-norocoasa",
+    "key": "potcoava-norocoasa",
+    "label": "Potcoavă norocoasă",
+    "image": "/images/martisoare-copii/martisor-copii-brosa-lemn-potcoava-norocoasa-snur-imprimat.webp",
+    "whiteImage": "/images/martisoare-copii/martisor-copii-brosa-mdf-alb-potcoava-norocoasa-snur-imprimat.webp",
+    "materialOptions": true,
+    "printedCord": true,
+    "collection": "martisoare-pentru-copii",
+    "collections": [
+      "martisoare-pentru-copii"
+    ],
+    "custom": false,
+    "message": "O primăvară cu bucurii!"
+  },
+  {
+    "id": "martisor-copii-cosar-norocos",
+    "slug": "martisor-copii-brosa-lemn-cosar-norocos",
+    "key": "cosar-norocos",
+    "label": "Coșar norocos",
+    "image": "/images/martisoare-copii/martisor-copii-brosa-lemn-cosar-norocos-snur-imprimat.webp",
+    "whiteImage": "/images/martisoare-copii/martisor-copii-brosa-mdf-alb-cosar-norocos-snur-imprimat.webp",
+    "materialOptions": true,
+    "printedCord": true,
+    "collection": "martisoare-pentru-copii",
+    "collections": [
+      "martisoare-pentru-copii"
+    ],
+    "custom": false,
+    "message": "O primăvară cu bucurii!"
+  },
+  {
+    "id": "martisor-copii-ciupercuta",
+    "slug": "martisor-copii-brosa-lemn-ciupercuta",
+    "key": "ciupercuta",
+    "label": "Ciupercuță",
+    "image": "/images/martisoare-copii/martisor-copii-brosa-lemn-ciupercuta-snur-imprimat.webp",
+    "whiteImage": "/images/martisoare-copii/martisor-copii-brosa-mdf-alb-ciupercuta-snur-imprimat.webp",
+    "materialOptions": true,
+    "printedCord": true,
+    "collection": "martisoare-pentru-copii",
+    "collections": [
+      "martisoare-pentru-copii"
+    ],
+    "custom": false,
+    "message": "O primăvară cu bucurii!"
+  },
+  {
+    "id": "martisor-copii-buburuza-cu-buline",
+    "slug": "martisor-copii-brosa-lemn-buburuza-cu-buline",
+    "key": "buburuza-cu-buline",
+    "label": "Buburuză cu buline",
+    "image": "/images/martisoare-copii/martisor-copii-brosa-lemn-buburuza-cu-buline-snur-imprimat.webp",
+    "whiteImage": "/images/martisoare-copii/martisor-copii-brosa-mdf-alb-buburuza-cu-buline-snur-imprimat.webp",
+    "materialOptions": true,
+    "printedCord": true,
     "collection": "martisoare-pentru-copii",
     "collections": [
       "martisoare-pentru-copii"

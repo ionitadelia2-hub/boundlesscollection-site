@@ -794,7 +794,7 @@ function pageTemplate(prod) {
 
   ${heartModel ? `
   <form id="heartMartisorOptions" ${heartMaterials.isHeart(prod.id) ? `data-material-variants="${esc(JSON.stringify(heartCards.expandHeartCardVariants(prod).flatMap(heartMaterials.expandHeartMaterialVariants)))}"` : ''} ${heartCards.isTeacherHeart(prod.id) ? `data-card-variants="${esc(JSON.stringify(heartCards.expandHeartCardVariants(prod)))}"` : ''} style="text-align:left;margin:20px 0">
-    <p><strong>Broșă cu ac pe spate · Cartonaș și șnur incluse</strong></p>
+    <p><strong>${heartModel.printedCord ? "Broșă cu ac pe spate · Cartonaș cu șnur imprimat" : "Broșă cu ac pe spate · Cartonaș și șnur incluse"}</strong></p>
     <label for="heartMartisorModel" style="display:block;font-weight:600;margin-bottom:8px">Model din colecția ${esc(heartMartisors.COLLECTIONS[heartModel.collection].name)}</label>
     <select id="heartMartisorModel" style="box-sizing:border-box;width:100%;padding:12px;border:1px solid #cdbdc2;border-radius:8px;background:#fff">${heartMartisors.getModels(heartModel.collection).map(m=>`<option value="/p/${m.slug}.html"${m.id===prod.id?' selected':''}>${esc(m.label)}</option>`).join('')}</select>
     ${heartMaterials.isHeart(prod.id) ? `<label for="heartMartisorMaterial" style="display:block;font-weight:600;margin:18px 0 8px">Material</label><select id="heartMartisorMaterial" style="box-sizing:border-box;width:100%;padding:12px;border:1px solid #cdbdc2;border-radius:8px;background:#fff"><option value="natur">Lemn natur</option><option value="mdf-alb">MDF alb</option></select>` : ''}
