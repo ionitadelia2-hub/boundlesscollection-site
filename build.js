@@ -816,7 +816,7 @@ function pageTemplate(prod) {
   <form id="bowMartisorOptions" data-variants="${esc(JSON.stringify(expandBowMartisorVariants(prod)))}" style="text-align:left;margin:20px 0">
     <label for="bowMartisorColor" style="display:block;font-weight:600;margin-bottom:8px">Culoarea fundițelor</label>
     <select id="bowMartisorColor" required style="box-sizing:border-box;width:100%;padding:12px;border:1px solid #cdbdc2;border-radius:8px;background:#fff">${BOW_COLORS.map(c=>`<option value="${c.value}">${c.label}</option>`).join('')}</select>
-    <p>Un set conține două fundițe de aceeași culoare, cu elastic, pe cartonașul ilustrat cu mesajul „O primăvară frumoasă!”.</p>
+    <p>Un set conține două fundițe de aceeași culoare, cu clămiță, pe cartonașul ilustrat cu mesajul „O primăvară frumoasă!”.</p>
   </form>` : ""}
   ${prod.id === DAISY_ID ? `
   <style>
@@ -1556,7 +1556,7 @@ function main() {
     const slug  = id === "umeras-bebe-norisor-personalizat" ? "umeras-bebe-norisor-personalizat" : id === "umeras-bebe-ghinda-personalizat" ? "umeras-bebe-ghinda-personalizat" : id === "umeras-bebe-fluture-personalizat" ? "umeras-bebe-fluture-personalizat" : id === 'lumanare-brad-straturi-craciun-001'
       ? 'lumanare-brad-craciun-straturi-ondulate'
       : heartMartisors.getModel(id) ? heartMartisors.getModel(id).slug
-      : id === BOW_MARTISOR_ID ? "martisor-fetita-set-2-fundite-par-elastic"
+      : id === BOW_MARTISOR_ID ? "martisor-fetita-set-2-fundite-par-clamita"
       : id === businessCards.ID ? "carti-de-vizita-pliabile-personalizate-set-50"
       : blankHearts.isBlankHeart(id) ? blankHearts.slugFor(id)
       : id === partySets.ID ? "set-aniversar-personalizat-gabby-farfurii-pahare"

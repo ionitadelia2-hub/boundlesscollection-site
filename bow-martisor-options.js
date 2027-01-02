@@ -12,6 +12,6 @@
  }
  select.addEventListener('change',()=>update(true));form.addEventListener('submit',event=>event.preventDefault());window.addEventListener('pageshow',()=>update(true));
  const track=document.querySelector('.gallery-track');
- if(track)new MutationObserver(()=>{const active=document.querySelector('.g-slide.is-active'),variant=variants.find(v=>v.images[0]===active?.getAttribute('src'));if(variant){select.value=variant.bow_color;update(false);}}).observe(track,{subtree:true,attributes:true,attributeFilter:['class']});
+ if(track)new MutationObserver(()=>{const active=document.querySelector('.g-slide.is-active'),variant=variants.find(v=>v.images.includes(active?.getAttribute('src')));if(variant){select.value=variant.bow_color;update(false);}}).observe(track,{subtree:true,attributes:true,attributeFilter:['class']});
  update(false);
 })();
